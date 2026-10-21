@@ -1,0 +1,205 @@
+# Middle East and the Caucasus
+
+## 792 Turkey
+1 geo | Which Turkish city straddles two continents, Europe and Asia? | Istanbul | Ankara | Izmir | Antalya
+1 land | Which Istanbul landmark was built as a cathedral in 537 and later became a mosque? | Hagia Sophia | Blue Mosque | Topkapı Palace | Süleymaniye Mosque
+1 food | Which sweet pastry of filo layers, chopped nuts and syrup is a Turkish favourite? | Baklava | Strudel | Churros | Halva
+2 geo | Which region of central Turkey is famous for "fairy chimney" rock spires and hot-air balloon rides? | Cappadocia | Thrace | Lycia | Pontus
+2 people | Who founded the modern Republic of Turkey in 1923? | Mustafa Kemal Atatürk | İsmet İnönü | Suleiman the Magnificent | Mehmed the Conqueror
+2 geo | What is the capital of Turkey? | Ankara | Istanbul | Izmir | Bursa
+3 land | Which site of white travertine terraces is called "Cotton Castle" in Turkish? | Pamukkale | Ephesus | Göreme | Nemrut
+3 hist | Which ancient city near the Dardanelles is the setting of Homer's Iliad? | Troy | Ephesus | Pergamon | Miletus
+4 hist | Which hilltop site in southeastern Turkey, about 11,000 years old, has the oldest known megaliths? | Göbekli Tepe | Çatalhöyük | Hattusa | Nemrut Dağı
+4 geo | Which strait through Istanbul connects the Black Sea to the Sea of Marmara? | Bosphorus | Dardanelles | Strait of Otranto | Kerch Strait
+
+## 364 Iran
+1 hist | By what name was Iran generally known in the West until 1935? | Persia | Mesopotamia | Babylon | Arabia
+1 cult | Iran is world-famous for which hand-knotted textiles? | Carpets | Kimonos | Tapestries | Quilts
+1 food | Iran produces the great majority of the world's supply of which costly red spice? | Saffron | Paprika | Sumac | Cayenne
+2 land | Which ceremonial capital of the Achaemenid Persian Empire was burned by Alexander the Great? | Persepolis | Babylon | Susa | Ctesiphon
+2 people | Which Persian poet-mathematician is credited with the "Rubaiyat"? | Omar Khayyam | Rumi | Hafez | Ferdowsi
+2 geo | Which body of water, the world's largest lake, lies on Iran's northern border? | Caspian Sea | Aral Sea | Black Sea | Lake Urmia
+3 hist | Which Persian king's clay "Cylinder" is sometimes called an early charter of human rights? | Cyrus the Great | Darius I | Xerxes I | Shah Abbas
+3 land | Which grand square in Isfahan is one of the largest city squares in the world? | Naqsh-e Jahan Square | Azadi Square | Registan | Tahrir Square
+4 people | Which poet wrote the Shahnameh, Iran's national epic of kings? | Ferdowsi | Hafez | Saadi | Nizami
+4 geo | What is Iran's highest mountain, a dormant volcano northeast of Tehran? | Mount Damavand | Mount Ararat | Mount Sabalan | Kuh-e Taftan
+
+## 368 Iraq
+1 geo | Which two great rivers flow through Iraq? | Tigris and Euphrates | Nile and Jordan | Indus and Ganges | Amu Darya and Syr Darya
+1 hist | The ancient land between Iraq's rivers, called the "cradle of civilisation", is known as what? | Mesopotamia | Anatolia | The Levant | Bactria
+1 geo | What is the capital of Iraq? | Baghdad | Basra | Mosul | Damascus
+2 land | Which ancient city's legendary "Hanging Gardens" were one of the Seven Wonders? | Babylon | Nineveh | Ur | Uruk
+2 hist | Which Babylonian king issued one of the earliest written law codes, around 1750 BC? | Hammurabi | Nebuchadnezzar II | Sargon of Akkad | Ashurbanipal
+2 lang | Which writing system of wedge-shaped marks on clay was invented in Mesopotamia? | Cuneiform | Hieroglyphics | Linear B | Phoenician alphabet
+3 cult | Which Mesopotamian poem about a king of Uruk is one of the oldest surviving works of literature? | Epic of Gilgamesh | The Iliad | Mahabharata | Book of the Dead
+3 land | Which massive stepped temple near Nasiriyah is one of the best-preserved in Mesopotamia? | Great Ziggurat of Ur | Tower of Babel | Pyramid of Djoser | Temple of Bel
+4 geo | What is the river formed where the Tigris and Euphrates join? | Shatt al-Arab | Karun | Diyala | Khabur
+4 nature | The Mesopotamian Marshes of southern Iraq are the traditional home of which people? | Marsh Arabs (Ma'dan) | Bedouin | Yazidis | Assyrians
+
+## 376 Israel
+1 geo | Which salt lake on Israel's eastern border is the lowest point on dry land? | Dead Sea | Sea of Galilee | Red Sea | Lake Assal
+1 land | Which ancient retaining wall in Jerusalem is Judaism's holiest place of prayer? | Western Wall | Walls of Constantinople | Hadrian's Wall | Walls of Jericho
+1 food | Which chickpea-and-tahini dip is a staple of Israeli and Middle Eastern cuisine? | Hummus | Guacamole | Tzatziki | Pesto
+2 land | Which clifftop fortress near the Dead Sea was the site of a famous Roman siege in 73–74 AD? | Masada | Megiddo | Caesarea | Herodium
+2 econ | Israel is a world leader in which water-saving farming technology, commercialised there in the 1960s? | Drip irrigation | Sprinklers | Canal locks | Hydroponics
+2 lang | Which ancient language was revived as an everyday spoken language in the late 19th and 20th centuries? | Hebrew | Aramaic | Latin | Coptic
+3 hist | Which ancient manuscripts were discovered in caves at Qumran from 1947? | Dead Sea Scrolls | Nag Hammadi codices | Codex Sinaiticus | Amarna letters
+3 geo | Which Israeli resort city gives the country its only access to the Red Sea? | Eilat | Haifa | Ashdod | Tel Aviv
+4 people | Which famous scientist was offered the presidency of Israel in 1952 but declined? | Albert Einstein | Chaim Weizmann | Sigmund Freud | Niels Bohr
+4 land | Tel Aviv's "White City" is a UNESCO site for its thousands of buildings in which style? | Bauhaus (International Style) | Art Nouveau | Ottoman | Brutalist
+
+## 400 Jordan
+1 land | Which ancient city carved into rose-red sandstone cliffs is Jordan's most famous site? | Petra | Palmyra | Jerash | Baalbek
+1 geo | Jordan's only coastline, at Aqaba, is on which sea? | Red Sea | Mediterranean Sea | Persian Gulf | Caspian Sea
+1 food | Which dish of lamb cooked in fermented dried yogurt is Jordan's national dish? | Mansaf | Kabsa | Shawarma | Falafel
+2 nature | Which red desert valley in southern Jordan starred in "Lawrence of Arabia" and "The Martian"? | Wadi Rum | Wadi Mujib | Empty Quarter | Negev
+2 hist | Which ancient Arab people built Petra as their capital? | Nabataeans | Phoenicians | Romans | Assyrians
+2 land | Which Jordanian city has some of the best-preserved Roman ruins outside Italy? | Jerash | Amman | Madaba | Karak
+3 people | Which British officer fought alongside the Arab Revolt and became known as "Lawrence of Arabia"? | T. E. Lawrence | John Glubb | Edmund Allenby | Gertrude Bell
+3 land | Which Jordanian town is famous for a 6th-century mosaic map of the Holy Land? | Madaba | Jerash | As-Salt | Karak
+4 land | What is the name of Petra's most famous rock-cut facade, seen in "Indiana Jones and the Last Crusade"? | Al-Khazneh (The Treasury) | Ad Deir (The Monastery) | Royal Tombs | Qasr al-Bint
+4 hist | By what Greco-Roman name was Jordan's capital, Amman, once known? | Philadelphia | Gerasa | Decapolis | Antioch
+
+## 422 Lebanon
+1 pol | Which tree appears in the centre of Lebanon's flag? | Cedar | Palm | Olive | Oak
+1 food | Which parsley-and-bulgur salad is a classic of Lebanese cuisine? | Tabbouleh | Caesar salad | Couscous | Coleslaw
+1 geo | What is the capital of Lebanon? | Beirut | Damascus | Tripoli | Amman
+2 hist | Which ancient seafaring people from cities like Tyre and Sidon spread an influential alphabet around the Mediterranean? | Phoenicians | Assyrians | Hittites | Minoans
+2 land | Which Roman temple complex in the Beqaa Valley includes some of the largest temples ever built? | Baalbek | Palmyra | Byblos | Jerash
+2 people | Which Lebanese-American poet wrote "The Prophet" (1923)? | Kahlil Gibran | Amin Maalouf | Mahmoud Darwish | Adonis
+3 hist | Which ancient Lebanese port gave the Greeks their word for "book", the root of "Bible"? | Byblos | Tyre | Sidon | Baalbek
+3 hist | What stored chemical caused the massive Beirut port explosion of August 2020? | Ammonium nitrate | TNT | Liquefied gas | Gunpowder
+4 land | Which limestone cave system north of Beirut was a finalist in the New7Wonders of Nature? | Jeita Grotto | Postojna Cave | Blue Grotto | Reed Flute Cave
+4 geo | Which UNESCO-listed valley holds ancient monasteries and the Forest of the Cedars of God? | Qadisha Valley | Beqaa Valley | Wadi Rum | Litani Valley
+
+## 760 Syria
+1 geo | What is the capital of Syria? | Damascus | Aleppo | Beirut | Homs
+1 geo | Syria has a coastline on which sea? | Mediterranean Sea | Red Sea | Caspian Sea | Black Sea
+1 land | Which ancient desert city of grand colonnades was ruled by Queen Zenobia? | Palmyra | Petra | Baalbek | Jerash
+2 hist | Which Syrian city gave its name to a patterned steel used in legendary medieval swords? | Damascus | Aleppo | Homs | Hama
+2 econ | Aleppo is famous for a traditional soap made from olive oil and which other oil? | Laurel oil | Palm oil | Coconut oil | Sesame oil
+2 lang | Which ancient language, spoken by Jesus, survives in Syrian villages such as Maaloula? | Aramaic | Hebrew | Latin | Greek
+3 land | Which Crusader castle did T. E. Lawrence call "perhaps the best preserved and most wholly admirable castle in the world"? | Krak des Chevaliers | Kerak Castle | Citadel of Aleppo | Château Pèlerin
+3 land | Which early 8th-century Damascus mosque is among the oldest and largest in the world? | Umayyad Mosque | Al-Aqsa Mosque | Blue Mosque | Great Mosque of Kairouan
+4 land | What are the giant ancient wooden water wheels on the Orontes in Hama called? | Norias | Qanats | Shadufs | Falaj
+4 hist | Which ancient city near Latakia produced one of the world's earliest alphabets, written in cuneiform? | Ugarit | Ebla | Mari | Dura-Europos
+
+## 682 Saudi Arabia
+1 land | Which city, home to the Kaaba, is the holiest in Islam? | Mecca | Medina | Jerusalem | Riyadh
+1 econ | What is the name of Saudi Arabia's state-owned oil giant? | Saudi Aramco | ADNOC | Petrobras | Gazprom
+1 geo | Saudi Arabia covers most of which peninsula? | Arabian Peninsula | Sinai Peninsula | Anatolian Peninsula | Horn of Africa
+2 geo | What is the vast sand desert in southern Saudi Arabia, the largest continuous sand desert on Earth? | Rub' al Khali (Empty Quarter) | Sahara | Nafud | Kalahari
+2 cult | What is the pilgrimage to Mecca that every able Muslim should make once in their life? | Hajj | Umrah | Ramadan | Eid
+2 geo | What is the capital of Saudi Arabia? | Riyadh | Jeddah | Mecca | Dammam
+3 land | Which Nabataean tomb city near AlUla became Saudi Arabia's first UNESCO World Heritage Site? | Hegra (Mada'in Salih) | Petra | Diriyah | Jubbah
+3 hist | Which ruler founded the modern Kingdom of Saudi Arabia in 1932? | Abdulaziz ibn Saud | King Faisal | King Fahd | Muhammad ibn Abd al-Wahhab
+4 econ | Which Saudi oil field is the largest conventional oil field in the world? | Ghawar | Burgan | Safaniya | Rumaila
+4 hist | Which mud-brick town on the edge of Riyadh was the original seat of the House of Saud? | Diriyah | Ha'il | Unaizah | Taif
+
+## 784 United Arab Emirates
+1 land | Which Dubai skyscraper became the world's tallest building in 2010? | Burj Khalifa | Burj Al Arab | Shanghai Tower | Lotte World Tower
+1 land | Which palm-tree-shaped artificial island lies off the coast of Dubai? | Palm Jumeirah | The World | Yas Island | Saadiyat Island
+1 geo | How many emirates make up the UAE? | Seven | Five | Nine | Three
+2 geo | What is the capital of the United Arab Emirates? | Abu Dhabi | Dubai | Sharjah | Ajman
+2 land | Which vast white mosque in Abu Dhabi has one of the world's largest hand-knotted carpets? | Sheikh Zayed Grand Mosque | Jumeirah Mosque | Faisal Mosque | Hassan II Mosque
+2 econ | Which UAE spacecraft became the first Arab interplanetary mission when it reached Mars in 2021? | Hope (Al-Amal) | Mangalyaan | Tianwen-1 | Perseverance
+3 sport | Which Formula One race is held at the Yas Marina Circuit? | Abu Dhabi Grand Prix | Bahrain Grand Prix | Qatar Grand Prix | Saudi Arabian Grand Prix
+3 land | Which sail-shaped Dubai hotel stands on its own artificial island? | Burj Al Arab | Atlantis The Palm | Emirates Palace | Jumeirah Beach Hotel
+4 land | Which Abu Dhabi museum, designed by Jean Nouvel, sits under a vast lace-like dome? | Louvre Abu Dhabi | Museum of the Future | Guggenheim Abu Dhabi | Qasr Al Hosn
+4 hist | In which year did the UAE become an independent federation? | 1971 | 1961 | 1945 | 1981
+
+## 634 Qatar
+1 sport | Qatar hosted which global sporting event in 2022? | FIFA World Cup | Summer Olympics | Commonwealth Games | Rugby World Cup
+1 geo | Qatar is a peninsula jutting into which body of water? | Persian Gulf | Red Sea | Arabian Sea | Caspian Sea
+1 econ | Qatar's enormous wealth comes largely from exporting what? | Liquefied natural gas | Diamonds | Coffee | Timber
+2 geo | What is the capital of Qatar? | Doha | Manama | Abu Dhabi | Muscat
+2 econ | Which international news network is headquartered in Doha? | Al Jazeera | Al Arabiya | BBC Arabic | Sky News Arabia
+2 geo | Qatar's only land border is with which country? | Saudi Arabia | United Arab Emirates | Oman | Bahrain
+3 land | Which Doha museum, designed by Jean Nouvel, was inspired by the "desert rose" crystal? | National Museum of Qatar | Museum of Islamic Art | Mathaf | Qatar Olympic Museum
+3 econ | What was Qatar's main industry before oil, until it collapsed in the 1930s? | Pearl diving | Whaling | Date farming | Salt mining
+4 geo | What is the name of Qatar's "Inland Sea", where sand dunes meet the sea? | Khor Al Adaid | Al Zubarah | Dukhan | Ras Laffan
+4 hist | Which family has ruled Qatar since the mid-19th century? | Al Thani | Al Saud | Al Nahyan | Al Khalifa
+
+## 48 Bahrain
+1 geo | Bahrain is an island country in which body of water? | Persian Gulf | Red Sea | Mediterranean Sea | Arabian Sea
+1 sport | Which race in 2004 became the first Formula One Grand Prix held in the Middle East? | Bahrain Grand Prix | Abu Dhabi Grand Prix | Qatar Grand Prix | Saudi Arabian Grand Prix
+1 geo | What is the capital of Bahrain? | Manama | Doha | Muharraq | Riffa
+2 geo | What is the 25 km bridge-and-causeway link between Bahrain and Saudi Arabia called? | King Fahd Causeway | Sheikh Zayed Bridge | Øresund Bridge | Friendship Bridge
+2 hist | Which ancient civilisation centred on Bahrain was described in Sumerian texts as a paradise? | Dilmun | Magan | Meluhha | Sheba
+2 econ | In 1932 Bahrain became the first place on the Arab side of the Gulf to strike what? | Oil | Natural gas | Gold | Uranium
+3 nature | What is the name of the lone 400-year-old mesquite tree that survives in Bahrain's desert? | Tree of Life | Lone Pine | Tree of Ténéré | Methuselah
+3 econ | Bahrain was historically famed for which natural treasure, now honoured by a UNESCO-listed trail? | Pearls | Amber | Coral | Frankincense
+4 land | Which UNESCO-listed tell, once a capital of Dilmun, is crowned by a Portuguese fort? | Qal'at al-Bahrain | Arad Fort | Riffa Fort | Saar settlement
+4 hist | Which family has ruled Bahrain since 1783? | Al Khalifa | Al Thani | Al Sabah | Al Saud
+
+## 414 Kuwait
+1 geo | Kuwait sits at the northwestern tip of which body of water? | Persian Gulf | Red Sea | Arabian Sea | Gulf of Aden
+1 hist | Which neighbouring country invaded Kuwait in 1990, triggering the Gulf War? | Iraq | Iran | Saudi Arabia | Syria
+1 econ | Kuwait's economy depends overwhelmingly on which resource? | Oil | Tourism | Farming | Textiles
+2 land | Which cluster of three needle-like towers with blue-green spheres is Kuwait City's best-known landmark? | Kuwait Towers | Liberation Tower | Al Hamra Tower | Petronas Towers
+2 econ | Kuwait's currency holds which distinction? | Highest-valued currency unit in the world | Oldest currency still in use | First plastic banknotes | Backed entirely by gold
+2 geo | What is the capital of Kuwait? | Kuwait City | Doha | Manama | Basra
+3 econ | Which Kuwaiti field is often ranked the second-largest oil field in the world? | Burgan | Ghawar | Rumaila | Safaniya
+3 hist | Retreating Iraqi troops set fire to roughly how many Kuwaiti oil wells in 1991? | More than 600 | About 50 | About 10 | Over 5,000
+4 land | Which Kuwaiti island has ruins of a Greek settlement from the time of Alexander the Great? | Failaka | Bubiyan | Warbah | Kubbar
+4 hist | Which family has ruled Kuwait since the 18th century? | Al Sabah | Al Khalifa | Al Thani | Al Nahyan
+
+## 512 Oman
+1 geo | Oman lies on the southeastern coast of which peninsula? | Arabian Peninsula | Sinai Peninsula | Iberian Peninsula | Malay Peninsula
+1 econ | Oman's Dhofar region has been famed since antiquity for which aromatic tree resin? | Frankincense | Amber | Rubber | Maple syrup
+1 geo | What is the capital of Oman? | Muscat | Salalah | Sohar | Doha
+2 geo | Which mountainous Omani exclave overlooks the Strait of Hormuz? | Musandam | Madha | Dhofar | Masirah
+2 land | Which mosque in Muscat has one of the world's largest chandeliers and hand-woven carpets? | Sultan Qaboos Grand Mosque | Sheikh Zayed Grand Mosque | Faisal Mosque | Hassan II Mosque
+2 hist | Oman once ruled which East African island, moving its royal court there in the 1840s? | Zanzibar | Madagascar | Socotra | Mauritius
+3 people | Which legendary sailor of the "Arabian Nights" is said to have come from the Omani port of Sohar? | Sinbad | Aladdin | Ali Baba | Ibn Battuta
+3 land | In 2007 Oman's Arabian Oryx Sanctuary became the first site ever removed from which list? | UNESCO World Heritage List | Ramsar Wetlands List | IUCN Red List | New7Wonders
+4 land | What are Oman's ancient UNESCO-listed irrigation channels called? | Aflaj | Wadis | Shadufs | Norias
+4 geo | What is Oman's highest mountain? | Jebel Shams | Jebel Hafeet | Jebel Toubkal | Jebel Musa
+
+## 887 Yemen
+1 econ | Yemen's Red Sea port of Mocha gave its name to what? | A style of coffee | A spice blend | A type of cloth | A kind of boat
+1 geo | Yemen lies at the southwestern tip of which peninsula? | Arabian Peninsula | Sinai Peninsula | Horn of Africa | Iberian Peninsula
+1 geo | What is Yemen's historic capital, one of the oldest continuously inhabited cities in the world? | Sana'a | Aden | Muscat | Taiz
+2 nature | Which Yemeni island is famous for its umbrella-shaped "dragon's blood" trees? | Socotra | Masirah | Zanzibar | Perim
+2 land | Which walled Yemeni town is nicknamed the "Manhattan of the Desert" for its mud-brick tower houses? | Shibam | Sana'a | Zabid | Marib
+2 hist | Which legendary queen is linked by tradition to Yemen's ancient Kingdom of Saba? | Queen of Sheba | Cleopatra | Nefertiti | Zenobia
+3 geo | Which strait between Yemen and Djibouti links the Red Sea with the Gulf of Aden? | Bab-el-Mandeb | Strait of Hormuz | Strait of Tiran | Strait of Gibraltar
+3 land | Which ancient Sabaean dam was one of the great engineering marvels of the ancient world? | Great Dam of Marib | Aswan Dam | Jawa Dam | Kallanai Dam
+4 hist | In which year did North and South Yemen unify? | 1990 | 1967 | 1979 | 2001
+4 econ | Which mildly stimulant leaf is widely grown and chewed in Yemen? | Khat (qat) | Coca | Kratom | Yerba mate
+
+## 268 Georgia
+1 food | Which boat-shaped cheese bread, often topped with an egg, is a Georgian classic? | Khachapuri | Pizza | Pide | Börek
+1 geo | Georgia lies between the Black Sea and which mountain range? | Caucasus | Urals | Alps | Carpathians
+1 econ | Georgia claims to be the birthplace of which drink, with an 8,000-year history? | Wine | Beer | Tea | Coffee
+2 people | Which Soviet dictator was born in the Georgian town of Gori? | Joseph Stalin | Vladimir Lenin | Nikita Khrushchev | Leonid Brezhnev
+2 cult | What are the large clay vessels, buried underground, in which Georgian wine is traditionally made? | Qvevri | Amphorae | Dolia | Pithoi
+2 lang | Georgian is written in its own unique script. What is the modern script called? | Mkhedruli | Cyrillic | Armenian | Glagolitic
+3 geo | Ushguli, one of Europe's highest inhabited villages, is in which mountainous Georgian region? | Svaneti | Kakheti | Adjara | Imereti
+3 cult | What is the traditional Georgian feast called, led by a toastmaster known as a tamada? | Supra | Mezze | Iftar | Dastarkhan
+4 hist | Which 12th-century queen presided over medieval Georgia's golden age? | Tamar | Ketevan | Nino | Rusudan
+4 geo | Which Black Sea port city is the capital of the autonomous republic of Adjara? | Batumi | Sukhumi | Poti | Kutaisi
+
+## 51 Armenia
+1 geo | Which snow-capped mountain, now across the border in Turkey, is the national symbol of Armenia? | Mount Ararat | Mount Elbrus | Mount Aragats | Mount Kazbek
+1 hist | In 301 AD Armenia became the first state to adopt what as its official religion? | Christianity | Islam | Buddhism | Zoroastrianism
+1 geo | What is the capital of Armenia? | Yerevan | Tbilisi | Baku | Gyumri
+2 food | The scientific name of which fruit, Prunus armeniaca, refers to Armenia? | Apricot | Plum | Pomegranate | Cherry
+2 nature | What is Armenia's largest lake, one of the largest high-altitude lakes in the world? | Lake Sevan | Lake Van | Lake Urmia | Lake Ohrid
+2 people | Which French-Armenian singer was famous for songs like "La Bohème" and "She"? | Charles Aznavour | Édith Piaf | Serge Gainsbourg | Jacques Brel
+3 lang | Who created the Armenian alphabet around 405 AD? | Mesrop Mashtots | Gregory the Illuminator | Saints Cyril and Methodius | Tigranes the Great
+3 land | Which cableway in southern Armenia was listed by Guinness as the world's longest non-stop double-track aerial tramway? | Wings of Tatev | Peak 2 Peak Gondola | Sochi Skypark | Ba Na Hills Cable Car
+4 land | Which Ionic temple, from the 1st century AD, is the only standing Greco-Roman colonnaded building in the former Soviet Union? | Garni Temple | Geghard | Zvartnots | Khor Virap
+4 hist | Which Urartian fortress, founded in 782 BC, marks the origin of Yerevan? | Erebuni | Teishebaini | Ani | Tushpa
+
+## 31 Azerbaijan
+1 geo | Azerbaijan's capital, Baku, lies on the shore of which body of water? | Caspian Sea | Black Sea | Aral Sea | Persian Gulf
+1 pol | Azerbaijan is popularly nicknamed the "Land of..." what? | Fire | Mountains | Gold | Wind
+1 econ | Azerbaijan's economy is built mainly on which resources? | Oil and gas | Gold and silver | Cotton and silk | Copper and tin
+2 nature | Which hillside near Baku has been burning continuously from natural gas seeps for decades? | Yanar Dag | Darvaza | Chimaera | Eternal Flame Falls
+2 land | Which trio of flame-shaped skyscrapers dominates Baku's skyline? | Flame Towers | Fire Spires | Caspian Lights | Ateshgah Towers
+2 geo | Which exclave of Azerbaijan is separated from the rest of the country by Armenia? | Nakhchivan | Kaliningrad | Karabakh | Cabinda
+3 nature | Azerbaijan has roughly 300–400 of the world's what, around half of the global total? | Mud volcanoes | Geysers | Salt flats | Fjords
+3 cult | Which classical Azerbaijani improvised music genre is on UNESCO's intangible heritage list? | Mugham | Fado | Qawwali | Rebetiko
+4 land | Which UNESCO site southwest of Baku contains over 6,000 prehistoric rock carvings? | Gobustan | Sheki | Icherisheher | Shamakhi
+4 land | Which flowing, curve-filled Baku cultural centre was designed by Zaha Hadid? | Heydar Aliyev Center | Baku Crystal Hall | Maiden Tower | Flame Towers

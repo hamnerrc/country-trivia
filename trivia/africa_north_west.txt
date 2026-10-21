@@ -1,0 +1,253 @@
+# North and West Africa
+
+## 818 Egypt
+1 land | Which is the largest of the three pyramids at Giza? | Great Pyramid of Khufu | Pyramid of Khafre | Pyramid of Menkaure | Step Pyramid of Djoser
+1 geo | Which river, often called the world's longest, flows north through Egypt? | Nile | Congo | Niger | Euphrates
+1 land | Which limestone statue with a lion's body and a human head guards the Giza plateau? | Great Sphinx | Colossi of Memnon | Abu Simbel | Lamassu
+2 people | Whose nearly intact tomb was discovered by Howard Carter in 1922? | Tutankhamun | Ramesses II | Khufu | Akhenaten
+2 econ | Which canal, opened in 1869, links the Mediterranean with the Red Sea? | Suez Canal | Panama Canal | Corinth Canal | Kiel Canal
+2 lang | Which inscribed stone, found in 1799, unlocked the decipherment of hieroglyphs? | Rosetta Stone | Narmer Palette | Palermo Stone | Mesha Stele
+3 land | Which temples of Ramesses II were moved block by block in the 1960s to escape Lake Nasser's waters? | Abu Simbel | Karnak | Luxor Temple | Philae
+3 people | Who was the last active ruler of Ptolemaic Egypt before it became a Roman province? | Cleopatra VII | Nefertiti | Hatshepsut | Berenice II
+4 land | Which pharaoh's architect, Imhotep, designed the first pyramid, the Step Pyramid at Saqqara? | Djoser | Sneferu | Khufu | Narmer
+4 geo | Which oasis in Egypt's Western Desert was home to the famous Oracle of Amun visited by Alexander the Great? | Siwa | Bahariya | Kharga | Faiyum
+
+## 504 Morocco
+1 geo | Which mountain range runs through Morocco, separating the coast from the Sahara? | Atlas Mountains | Alps | Andes | Zagros
+1 food | What is the name of both the slow-cooked Moroccan stew and the conical clay pot it's cooked in? | Tagine | Couscous | Harira | Pastilla
+1 geo | Which narrow strait separates Morocco from Spain? | Strait of Gibraltar | Strait of Hormuz | Bosphorus | Strait of Messina
+2 land | Which Moroccan city is famous for its blue-painted streets in the Rif mountains? | Chefchaouen | Marrakesh | Fez | Essaouira
+2 land | What is the name of Marrakesh's huge main square, full of storytellers and food stalls? | Jemaa el-Fnaa | Place Hassan II | Tahrir Square | Bab Mansour
+2 cult | Which classic 1942 film is set in a Moroccan city of the same name? | Casablanca | Tangier | Marrakech Express | Lawrence of Arabia
+3 land | Which Casablanca mosque has one of the tallest minarets in the world and is partly built over the ocean? | Hassan II Mosque | Koutoubia Mosque | Kairouan Mosque | Al-Azhar Mosque
+3 econ | Morocco holds about 70% of the world's reserves of which mineral, used in fertilisers? | Phosphate | Potash | Bauxite | Cobalt
+4 hist | Which university in Fez, founded in 859 by Fatima al-Fihri, is often called the oldest existing university? | Al-Qarawiyyin | Al-Azhar | Zaytuna | Sankore
+4 econ | Which tree oil, produced by Berber women's cooperatives, is unique to southwestern Morocco? | Argan oil | Olive oil | Shea butter | Jojoba oil
+
+## 12 Algeria
+1 geo | Algeria is the largest country in which continent? | Africa | Asia | Europe | South America
+1 geo | Most of Algeria is covered by which desert? | Sahara | Kalahari | Namib | Gobi
+1 hist | From which country did Algeria win independence in 1962 after a long war? | France | Italy | Spain | United Kingdom
+2 people | Which French-Algerian footballer won the 1998 World Cup and later coached Real Madrid? | Zinedine Zidane | Riyad Mahrez | Karim Benzema | Rabah Madjer
+2 geo | What is the capital of Algeria? | Algiers | Oran | Constantine | Tunis
+2 land | What is the name of the old hillside medina of Algiers, a UNESCO site? | Casbah | Souk | Mellah | Ksar
+3 people | Which Nobel-winning author of "The Stranger" was born in French Algeria? | Albert Camus | Jean-Paul Sartre | Frantz Fanon | André Gide
+3 nature | Which Saharan plateau in Algeria is famous for thousands of prehistoric rock paintings? | Tassili n'Ajjer | Hoggar | Aïr | Tibesti
+4 people | Which 19th-century Algerian emir led resistance against the French conquest? | Abd al-Qadir | Ahmed Ben Bella | Houari Boumediene | Messali Hadj
+4 lang | What is the Berber language family called in its own language, now co-official in Algeria? | Tamazight | Tuareg | Kabyle | Chaoui
+
+## 788 Tunisia
+1 hist | Which ancient city near modern Tunis was Rome's great rival? | Carthage | Troy | Sparta | Alexandria
+1 geo | Tunisia is the northernmost country in which continent? | Africa | Europe | Asia | Oceania
+1 cult | Which famous film saga used the Tunisian desert to depict Luke Skywalker's home planet? | Star Wars | Dune | The Mummy | Gladiator
+2 people | Which Carthaginian general crossed the Alps with elephants to attack Rome? | Hannibal | Hamilcar | Scipio | Jugurtha
+2 hist | Which 2010–11 Tunisian uprising sparked the Arab Spring? | Jasmine Revolution | Cedar Revolution | Green Revolution | Lotus Revolution
+2 econ | Tunisia is one of the world's largest exporters of which food oil? | Olive oil | Palm oil | Coconut oil | Peanut oil
+3 land | Which huge Roman amphitheatre in Tunisia is one of the best preserved in the world? | El Jem | Dougga | Kerkouane | Sbeitla
+3 land | Matmata in Tunisia is known for traditional homes built how? | Dug underground into pits | On stilts over water | Inside caves of salt | From palm leaves
+4 land | Which Tunisian city, home to the Great Mosque of Uqba, is often called the fourth holiest city in Islam? | Kairouan | Sousse | Sfax | Monastir
+4 geo | What is Tunisia's large seasonal salt lake in the south called? | Chott el Djerid | Chott Melrhir | Lake Assal | Sebkha Tah
+
+## 434 Libya
+1 geo | Which desert covers over 90% of Libya? | Sahara | Kalahari | Gobi | Atacama
+1 econ | Libya has Africa's largest proven reserves of what? | Oil | Gold | Diamonds | Copper
+1 geo | Libya has a long coastline on which sea? | Mediterranean Sea | Red Sea | Atlantic Ocean | Arabian Sea
+2 people | Who ruled Libya from 1969 until 2011? | Muammar Gaddafi | Hosni Mubarak | Saddam Hussein | Zine El Abidine Ben Ali
+2 geo | What is the capital of Libya? | Tripoli | Benghazi | Tobruk | Misrata
+2 land | Which ancient Roman city east of Tripoli has some of the finest Roman ruins in the Mediterranean? | Leptis Magna | Carthage | Volubilis | Timgad
+3 econ | What is Libya's huge pipeline network bringing fossil water from the Sahara called? | Great Man-Made River | Nubian Canal | Saharan Aqueduct | Desert Stream
+3 hist | Which European country colonised Libya from 1911 until World War II? | Italy | France | United Kingdom | Spain
+4 nature | Libya's Al Aziziyah once held the record for the highest temperature ever recorded on Earth. Why was it withdrawn? | It was ruled a measurement error | The town was abandoned | It was beaten by Antarctica | It was found to be in Tunisia
+4 land | Which ancient Greek city in eastern Libya was home to a famous school of philosophy? | Cyrene | Sabratha | Ptolemais | Apollonia
+
+## 729 Sudan
+1 geo | Which two branches of the Nile meet at Khartoum? | White Nile and Blue Nile | Red Nile and Black Nile | Upper Nile and Lower Nile | Atbara and Sobat
+1 land | Sudan has more of which ancient structures than Egypt? | Pyramids | Ziggurats | Colosseums | Pagodas
+1 geo | Until 2011 Sudan was the largest country in Africa. Which country split from it? | South Sudan | Eritrea | Chad | Libya
+2 land | Which ancient Kushite city has over 200 steep-sided pyramids? | Meroë | Napata | Kerma | Aksum
+2 hist | Which ancient kingdom, centred in Sudan, conquered Egypt in the 8th century BC? | Kush | Aksum | Punt | Mali
+2 econ | Sudan is the world's leading producer of which natural gum used in food and drinks? | Gum arabic | Chicle | Shellac | Agar
+3 hist | Which 1898 battle near Khartoum saw British forces defeat the Mahdist army? | Battle of Omdurman | Battle of Isandlwana | Battle of Adwa | Battle of El Alamein
+3 geo | Which Red Sea port is Sudan's main gateway for trade? | Port Sudan | Suakin | Massawa | Djibouti
+4 people | Which Sudanese author wrote "Season of Migration to the North"? | Tayeb Salih | Naguib Mahfouz | Chinua Achebe | Ngũgĩ wa Thiong'o
+4 land | Which mountain near Karima, sacred to ancient Kushites, is a UNESCO site? | Jebel Barkal | Jebel Marra | Jebel Musa | Jebel Toubkal
+
+## 478 Mauritania
+1 geo | Most of Mauritania is covered by which desert? | Sahara | Kalahari | Namib | Arabian
+1 econ | Mauritania's longest and heaviest trains carry which mineral? | Iron ore | Gold | Coal | Copper
+1 geo | Mauritania has a coastline on which ocean? | Atlantic Ocean | Indian Ocean | Mediterranean Sea | Red Sea
+2 nature | What is the giant circular geological feature in the Mauritanian Sahara, visible from space? | Richat Structure (Eye of the Sahara) | Tassili Ring | Aïr Dome | Great Hole of Chad
+2 geo | What is the capital of Mauritania? | Nouakchott | Nouadhibou | Dakar | Bamako
+2 hist | In 1981, Mauritania became the last country in the world to do what? | Abolish slavery | Gain independence | Join the UN | Adopt a flag
+3 land | Which ancient caravan town is famous for its desert libraries of medieval manuscripts? | Chinguetti | Timbuktu | Agadez | Ghadames — Timbuktu is Mali
+3 nature | Which national park on the coast is a key wintering site for millions of migratory birds? | Banc d'Arguin | Djoudj | Niokolo-Koba | Kruger
+4 lang | What is the dialect of Arabic spoken in Mauritania? | Hassaniya | Darija | Maghrebi | Juba Arabic
+4 econ | Mauritania's iron-ore railway runs from Zouérat to which port? | Nouadhibou | Nouakchott | Dakar | Rabat
+
+## 686 Senegal
+1 geo | What is the capital of Senegal, the westernmost city in mainland Africa? | Dakar | Saint-Louis | Bamako | Banjul
+1 geo | Senegal almost completely surrounds which small country? | Gambia | Guinea-Bissau | Mali | Togo
+1 sport | Which long-distance rally, originally from Paris, used to finish in Dakar? | Dakar Rally | Monte Carlo Rally | Tour de France | Safari Rally
+2 hist | Which Senegalese island was a major symbol of the Atlantic slave trade, with its "Door of No Return"? | Gorée Island | Robben Island | Bunce Island | James Island
+2 nature | Which lake near Dakar is famous for its pink colour caused by algae? | Lake Retba (Lac Rose) | Lake Hillier | Lake Natron | Lake Nakuru
+2 people | Which poet became Senegal's first president in 1960? | Léopold Sédar Senghor | Abdou Diouf | Kwame Nkrumah | Abdoulaye Wade
+3 land | What is the huge bronze statue on a hill overlooking Dakar called? | African Renaissance Monument | Monument to the Revolution | Statue of Unity | Liberty Monument
+3 cult | Which West African music genre, popularised by Youssou N'Dour, comes from Senegal? | Mbalax | Highlife | Afrobeat | Soukous
+4 hist | Which Senegalese city was the capital of French West Africa until 1902? | Saint-Louis | Dakar | Thiès | Ziguinchor
+4 sport | Senegal won its first Africa Cup of Nations in which year? | 2022 | 2002 | 2019 | 2012
+
+## 270 Gambia
+1 geo | Gambia is the smallest country on mainland Africa. It is almost surrounded by which country? | Senegal | Guinea | Mali | Sierra Leone
+1 geo | The Gambia follows the course of which river? | Gambia River | Niger River | Senegal River | Volta River
+1 geo | Gambia has a short coastline on which ocean? | Atlantic Ocean | Indian Ocean | Mediterranean Sea | Red Sea
+2 geo | What is the capital of Gambia? | Banjul | Serrekunda | Dakar | Bissau
+2 cult | Which novel and TV series traced its author's ancestry to the Gambian village of Juffureh? | Roots | Things Fall Apart | Half of a Yellow Sun | The Color Purple
+2 econ | Which crop has long been Gambia's main export? | Peanuts (groundnuts) | Coffee | Cocoa | Rubber
+3 land | Which island in the Gambia River, linked with the slave trade, is a UNESCO site? | Kunta Kinteh Island | Gorée Island | Bunce Island | Elmina
+3 nature | Gambia's Kachikally pool is famous for its sacred population of what? | Crocodiles | Hippos | Turtles | Snakes
+4 land | Which UNESCO site in Gambia and Senegal consists of over 1,000 ancient standing stones? | Senegambian Stone Circles | Nabta Playa | Tiya Stones | Great Zimbabwe
+4 hist | In 2017 a regional military intervention removed which long-time Gambian president? | Yahya Jammeh | Dawda Jawara | Adama Barrow | Blaise Compaoré
+
+## 324 Guinea
+1 geo | Guinea is sometimes called the "water tower of West Africa" because it is the source of which major river? | Niger | Nile | Congo | Zambezi
+1 econ | Guinea has the world's largest reserves of which aluminium ore? | Bauxite | Iron ore | Copper | Tin
+1 geo | Guinea has a coastline on which ocean? | Atlantic Ocean | Indian Ocean | Pacific Ocean | Arctic Ocean
+2 geo | What is the capital of Guinea? | Conakry | Freetown | Bissau | Bamako
+2 hist | Guinea was the only French colony to reject the 1958 French community. Who led it to independence? | Ahmed Sékou Touré | Léopold Senghor | Félix Houphouët-Boigny | Modibo Keïta
+2 nature | Which mountain range in Guinea and Côte d'Ivoire is a UNESCO reserve with unique fauna? | Mount Nimba | Fouta Djallon | Atlas Mountains | Rwenzori
+3 geo | Which highland region in central Guinea is the source of many West African rivers? | Fouta Djallon | Adamawa | Jos Plateau | Bié Plateau
+3 cult | Which West African stringed instrument with a calabash body is central to Guinean griot music? | Kora | Banjo | Sitar | Oud
+4 nature | Which is the endangered great ape species, famous for using stone tools in Guinea's Bossou forest? | Chimpanzee | Gorilla | Bonobo | Orangutan
+4 hist | Which empire, centred near the Guinea-Mali border, was founded by Sundiata Keita? | Mali Empire | Songhai Empire | Ghana Empire | Kanem Empire
+
+## 624 Guinea-Bissau
+1 hist | Guinea-Bissau was a colony of which country? | Portugal | France | United Kingdom | Spain
+1 geo | Guinea-Bissau lies on which coast of Africa? | West coast | East coast | North coast | South coast
+1 econ | Guinea-Bissau's economy depends heavily on exports of which nut? | Cashew | Brazil nut | Macadamia | Hazelnut
+2 geo | What is the capital of Guinea-Bissau? | Bissau | Conakry | Banjul | Praia
+2 geo | Which archipelago off Guinea-Bissau is a UNESCO biosphere reserve? | Bijagós | Canary Islands | Cape Verde | Banc d'Arguin
+2 lang | What is the official language of Guinea-Bissau? | Portuguese | French | English | Spanish
+3 people | Which Bissau-Guinean revolutionary led the independence struggle but was assassinated in 1973? | Amílcar Cabral | Agostinho Neto | Samora Machel | Thomas Sankara
+3 nature | Guinea-Bissau's Bijagós islands are home to rare saltwater-dwelling what? | Hippos | Elephants | Lions | Gorillas
+4 lang | What is the widely spoken Portuguese-based creole of Guinea-Bissau called? | Kriol | Papiamento | Krio | Sango
+4 hist | In which year did Guinea-Bissau declare independence unilaterally? | 1973 | 1960 | 1975 | 1980
+
+## 694 Sierra Leone
+1 geo | What is the capital of Sierra Leone, founded for freed slaves? | Freetown | Monrovia | Libreville | Conakry
+1 econ | Which precious gems from Sierra Leone were linked to its civil war? | Diamonds | Rubies | Emeralds | Sapphires
+1 lang | Sierra Leone's official language is English. What is the widely spoken creole? | Krio | Kriol | Pidgin | Patois
+2 lang | What does "Sierra Leone" mean in Portuguese? | Lion Mountains | Golden Coast | Green Hills | Free Land
+2 hist | Which epidemic hit Sierra Leone severely in 2014–2016? | Ebola | Cholera | Malaria | Yellow fever
+2 cult | Which 2006 film starring Leonardo DiCaprio is set during Sierra Leone's civil war? | Blood Diamond | Hotel Rwanda | The Last King of Scotland | Tears of the Sun
+3 land | Which island near Freetown was a British slave-trading fort? | Bunce Island | Gorée Island | Robben Island | James Island
+3 nature | Which Tiwai Island sanctuary is famous for its density of what? | Primates | Elephants | Lions | Crocodiles
+4 hist | What was the name of the 1787 settlement for freed slaves that preceded Freetown? | Province of Freedom | Liberia | New Jerusalem | Clarkson's Landing
+4 hist | Which Sierra Leonean is famous for leading the 1839 revolt aboard the slave ship Amistad? | Sengbe Pieh (Joseph Cinqué) | Bai Bureh | Siaka Stevens | Milton Margai
+
+## 430 Liberia
+1 hist | Liberia was founded in the 1820s by freed slaves from which country? | United States | United Kingdom | Brazil | France
+1 geo | What is the capital of Liberia, named after a US president? | Monrovia | Freetown | Jamestown | Washington
+1 pol | Liberia's flag closely resembles which country's flag? | United States | Malaysia | Chile | Cuba
+2 people | Which Liberian became Africa's first elected female head of state in 2006? | Ellen Johnson Sirleaf | Leymah Gbowee | Graça Machel | Joyce Banda
+2 people | Which Liberian footballer won the Ballon d'Or and later became president? | George Weah | Samuel Eto'o | Didier Drogba | Abedi Pele
+2 econ | Liberia operates one of the world's largest ships registries. What is this called? | Flag of convenience | Open market | Free port | Tax haven
+3 econ | Which American tyre company ran a huge rubber plantation in Liberia from 1926? | Firestone | Goodyear | Michelin | Bridgestone
+3 hist | Liberia is one of two African countries never colonised by Europeans. What is the other? | Ethiopia | Morocco | Ghana | Egypt
+4 people | Which Liberian peace activist shared the 2011 Nobel Peace Prize? | Leymah Gbowee | Wangari Maathai | Graça Machel | Winnie Mandela
+4 nature | Which national park in Liberia protects the largest remaining area of Upper Guinean rainforest? | Sapo National Park | Taï National Park | Gola Forest | Kakum
+
+## 384 Ivory Coast
+1 econ | Ivory Coast is the world's largest producer of which crop? | Cocoa | Coffee | Tea | Vanilla
+1 lang | What is the official name of Ivory Coast in French? | Côte d'Ivoire | Côte d'Or | Terre d'Ivoire | République d'Ivoire
+1 people | Which Ivorian striker was a star for Chelsea and helped end his country's civil war? | Didier Drogba | Yaya Touré | Samuel Eto'o | Kolo Touré
+2 land | Which enormous basilica in Yamoussoukro is one of the largest churches in the world? | Basilica of Our Lady of Peace | St. Peter's Basilica | Notre-Dame de Paris | Sagrada Família
+2 geo | What is the official capital of Ivory Coast? | Yamoussoukro | Abidjan | Bouaké | Accra
+2 econ | What is Ivory Coast's largest city and economic hub? | Abidjan | Yamoussoukro | Dakar | Lagos
+3 hist | Who was Ivory Coast's first president, ruling from 1960 to 1993? | Félix Houphouët-Boigny | Laurent Gbagbo | Alassane Ouattara | Henri Konan Bédié
+3 nature | Which rainforest national park in Ivory Coast is a UNESCO site with pygmy hippos? | Taï National Park | Comoé National Park | Sapo National Park | Kakum National Park
+4 land | Which UNESCO-listed former colonial capital has many colonial buildings? | Grand-Bassam | Bingerville | San-Pédro | Korhogo
+4 cult | Which Ivorian music genre, with high-energy dance, became popular in the 2000s? | Coupé-décalé | Zouglou | Highlife | Makossa
+
+## 288 Ghana
+1 econ | Ghana is one of the world's top producers of which crop, used for chocolate? | Cocoa | Coffee | Tea | Sugarcane
+1 hist | In 1957, Ghana became the first sub-Saharan African country to gain independence from which power? | United Kingdom | France | Portugal | Belgium
+1 geo | Ghana's coast lies on which body of water? | Gulf of Guinea | Mediterranean Sea | Red Sea | Indian Ocean
+2 people | Who was Ghana's first president and a leader of Pan-Africanism? | Kwame Nkrumah | Jerry Rawlings | John Kufuor | Kofi Annan
+2 people | Which Ghanaian diplomat was UN Secretary-General from 1997 to 2006? | Kofi Annan | Boutros Boutros-Ghali | Ban Ki-moon | Javier Pérez de Cuéllar
+2 hist | What was Ghana's colonial name? | Gold Coast | Ivory Coast | Slave Coast | Pepper Coast
+3 geo | Which reservoir in Ghana is the largest artificial lake by surface area in the world? | Lake Volta | Lake Kariba | Lake Nasser | Lake Kainji
+3 cult | What is the name of the colourful woven silk and cotton cloth of the Ashanti? | Kente | Kanga | Adinkra | Mudcloth
+4 land | Which Ghanaian castle, built by the Portuguese in 1482, is the oldest European building south of the Sahara? | Elmina Castle | Cape Coast Castle | Christiansborg Castle | Fort Amsterdam
+4 hist | What is the sacred stool that symbolises the Ashanti nation called? | Golden Stool | Royal Throne | Stool of Kings | Akan Seat
+
+## 768 Togo
+1 geo | Togo is a narrow country lying between Ghana and which other country? | Benin | Nigeria | Burkina Faso | Ivory Coast
+1 geo | What is the capital of Togo? | Lomé | Cotonou | Accra | Porto-Novo
+1 lang | What is the official language of Togo? | French | English | Portuguese | German
+2 hist | Before World War I, Togo was a colony of which European country? | Germany | France | United Kingdom | Belgium
+2 econ | Togo is one of the world's leading producers of which mineral used in fertilisers? | Phosphate | Gold | Diamond | Copper
+2 people | Which Togolese footballer starred for Arsenal and Manchester City? | Emmanuel Adebayor | Didier Drogba | Samuel Eto'o | Yaya Touré
+3 land | Which UNESCO site in Togo is famous for its mud tower-houses? | Koutammakou | Djenné | Timbuktu | Ganvie
+3 cult | Which religion, practised in Togo and Benin, is related to Haitian Vodou? | Vodun | Santería | Candomblé | Rastafari
+4 nature | Which large lake near Lomé is linked to the ocean? | Lake Togo | Lake Volta | Lake Nokoué | Lake Chad
+4 land | Which huge market in Lomé is known for its traditional medicine and fetish stalls? | Akodessewa Fetish Market | Grand Marché | Dantokpa Market | Makola Market
+
+## 204 Benin
+1 hist | Which powerful West African kingdom, famed for its female warriors, was located in present-day Benin? | Kingdom of Dahomey | Kingdom of Ashanti | Kingdom of Benin | Mali Empire
+1 cult | Benin is considered the birthplace of which religion? | Vodun | Santería | Islam | Candomblé
+1 geo | Benin lies between Togo and which large country? | Nigeria | Ghana | Cameroon | Chad
+2 geo | What is the official capital of Benin? | Porto-Novo | Cotonou | Lomé | Abomey
+2 land | Which lake village in Benin is built entirely on stilts? | Ganvié | Kampong Ayer | Tonlé Sap | Lake Inle
+2 cult | Which 2022 film starring Viola Davis is about Dahomey's female warriors? | The Woman King | Black Panther | Hidden Figures | Harriet
+3 land | Which UNESCO-listed royal palaces were the seat of the Dahomey kings? | Royal Palaces of Abomey | Elmina Castle | Gorée Island | Kumasi Palace
+3 econ | Benin's largest city and economic capital is which port? | Cotonou | Porto-Novo | Lomé | Lagos
+4 nature | Which national park in northern Benin is part of the W-Arly-Pendjari complex? | Pendjari National Park | Comoé National Park | Taï National Park | Zakouma National Park
+4 hist | Which city in Benin was a major slave-trading port, now with the "Door of No Return" memorial? | Ouidah | Porto-Novo | Cotonou | Grand-Popo
+
+## 566 Nigeria
+1 geo | Nigeria is the most populous country in which continent? | Africa | Asia | Europe | South America
+1 cult | What is the nickname of Nigeria's huge film industry? | Nollywood | Bollywood | Hollywood | Kollywood
+1 geo | What is Nigeria's largest city? | Lagos | Abuja | Kano | Ibadan
+2 geo | What is Nigeria's capital, purpose-built in the 1980s? | Abuja | Lagos | Kano | Port Harcourt
+2 people | Which Nigerian author wrote "Things Fall Apart"? | Chinua Achebe | Wole Soyinka | Chimamanda Ngozi Adichie | Ben Okri
+2 cult | Which music genre was pioneered by Nigerian musician Fela Kuti? | Afrobeat | Highlife | Juju | Fuji
+3 people | Who became the first African to win the Nobel Prize in Literature, in 1986? | Wole Soyinka | Chinua Achebe | Naguib Mahfouz | Nadine Gordimer
+3 hist | Which sculptures, many looted by the British in 1897, are famous treasures of Nigeria's Kingdom of Benin? | Benin Bronzes | Ife Heads | Nok Terracottas | Igbo-Ukwu Bronzes
+4 hist | What was the name of the secessionist state in eastern Nigeria that fought a civil war in 1967–70? | Biafra | Ogoni | Ambazonia | Oyo
+4 nature | Which large river joins the Niger at Lokoja? | Benue | Kaduna | Sokoto | Cross
+
+## 466 Mali
+1 hist | Which legendary Malian city was a great center of Islamic learning in medieval times? | Timbuktu | Gao | Djenné | Bamako
+1 people | Which 14th-century Malian emperor is often called the richest person in history? | Mansa Musa | Sundiata Keita | Askia Muhammad | Sunni Ali
+1 geo | Which major river flows through Mali? | Niger | Nile | Congo | Zambezi
+2 land | Which mud-brick mosque in Mali is the largest of its kind in the world? | Great Mosque of Djenné | Djinguereber Mosque | Sankore Mosque | Hassan II Mosque
+2 geo | What is the capital of Mali? | Bamako | Timbuktu | Niamey | Ouagadougou
+2 people | Which Grammy-winning Malian guitarist was nicknamed "Africa's John Lee Hooker"? | Ali Farka Touré | Salif Keita | Youssou N'Dour | Fela Kuti
+3 land | Which escarpment in Mali is home to the Dogon people's cliff villages? | Bandiagara Escarpment | Great Rift Valley | Tassili n'Ajjer | Aïr Mountains
+3 hist | Which empire succeeded Mali as West Africa's greatest power in the 15th century? | Songhai Empire | Ghana Empire | Kanem Empire | Oyo Empire
+4 people | Which Malian singer was known as "the Golden Voice of Africa"? | Salif Keita | Ali Farka Touré | Toumani Diabaté | Oumou Sangaré
+4 cult | Which Malian music festival was held in the Sahara near Timbuktu? | Festival au Désert | Festival of the Sahara | Mawazine | Lake of Stars
+
+## 854 Burkina Faso
+1 geo | What is the capital of Burkina Faso? | Ouagadougou | Bamako | Niamey | Bobo-Dioulasso
+1 lang | What does "Burkina Faso" mean? | Land of upright people | Land of gold | Land of rivers | Land of the sun
+1 geo | Burkina Faso is a landlocked country in which region? | West Africa | East Africa | North Africa | Southern Africa
+2 hist | What was Burkina Faso's name until 1984? | Upper Volta | Lower Niger | Dahomey | Sudan
+2 people | Which revolutionary president, often called "Africa's Che Guevara", renamed the country? | Thomas Sankara | Blaise Compaoré | Kwame Nkrumah | Patrice Lumumba
+2 cult | Which biennial film festival, Africa's largest, is held in Ouagadougou? | FESPACO | Carthage Film Festival | Durban Film Festival | Zanzibar Film Festival
+3 econ | Burkina Faso's leading export is which mineral? | Gold | Copper | Diamonds | Oil
+3 land | Which UNESCO-listed ruins in Burkina Faso are the best-preserved stone fortifications in the region? | Ruins of Loropéni | Great Zimbabwe | Thimlich Ohinga | Mapungubwe
+4 cult | Which ethnic group is famous for its painted houses at Tiébélé? | Kassena | Mossi | Fulani | Dogon
+4 hist | The Mossi kingdoms' ruler, based in Ouagadougou, has what title? | Mogho Naba | Asantehene | Oba | Kabaka
+
+## 562 Niger
+1 geo | Which river gives Niger its name? | Niger River | Congo River | Nile River | Senegal River
+1 geo | Niger is a large landlocked country mostly covered by which desert? | Sahara | Kalahari | Namib | Gobi
+1 geo | What is the capital of Niger? | Niamey | Abuja | Bamako | N'Djamena
+2 land | Which historic Saharan trading city in Niger has a famous mud-brick minaret? | Agadez | Timbuktu | Zinder | Djenné
+2 econ | Niger is a major producer of which mineral used in nuclear power? | Uranium | Lithium | Cobalt | Gold
+2 cult | Which nomadic Berber people of the Sahara are known for their indigo veils? | Tuareg | Fulani | Hausa | Maasai
+3 nature | What was the name of the lone acacia tree in Niger's desert, knocked down by a truck in 1973? | Tree of Ténéré | Tree of Life | Baobab of Agadez | Great Acacia
+3 land | Which mountain range in northern Niger is part of a UNESCO site? | Aïr Mountains | Tibesti | Hoggar | Atlas
+4 cult | What is the Wodaabe festival where young men compete in beauty contests called? | Gerewol | Cure Salée | Durbar | Fantasia
+4 nature | Which giraffe subspecies' last wild population lives in Niger? | West African giraffe | Masai giraffe | Reticulated giraffe | Rothschild's giraffe

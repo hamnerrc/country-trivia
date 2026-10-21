@@ -1,0 +1,277 @@
+# North America, Central America and the Caribbean
+
+## 840 United States
+1 land | Which copper statue, a gift from France, stands in New York Harbor? | Statue of Liberty | Lady Justice | Columbia | Colossus of Rhodes
+1 geo | How many states make up the United States? | 50 | 48 | 52 | 13
+1 hist | In which year was the US Declaration of Independence adopted? | 1776 | 1789 | 1812 | 1492
+2 nature | Which was the world's first national park, established in 1872? | Yellowstone | Yosemite | Grand Canyon | Zion
+2 geo | Which river system is the longest in North America? | Missouri–Mississippi | Colorado | Rio Grande | Yukon
+2 land | Which mountain in South Dakota is carved with the faces of four presidents? | Mount Rushmore | Stone Mountain | Pikes Peak | Mount Whitney
+3 geo | What is the highest mountain in North America, in Alaska? | Denali | Mount Whitney | Mount Rainier | Mount Logan
+3 hist | Which document, in force since 1789, is the oldest written national constitution still in use? | US Constitution | Bill of Rights | Articles of Confederation | Federalist Papers
+4 geo | Which salt flat in Death Valley is the lowest point in North America? | Badwater Basin | Salton Sea | Dante's View | Bonneville Salt Flats
+4 hist | From which country did the US buy the Louisiana Territory in 1803? | France | Spain | United Kingdom | Mexico
+
+## 124 Canada
+1 pol | Which leaf appears on Canada's flag? | Maple leaf | Oak leaf | Birch leaf | Pine needle
+1 sport | Which sport is Canada's official national winter sport? | Ice hockey | Curling | Skiing | Lacrosse
+1 food | Which Québec dish combines fries, cheese curds and gravy? | Poutine | Tourtière | Nanaimo bar | Butter tart
+2 geo | What is the capital of Canada? | Ottawa | Toronto | Montreal | Vancouver
+2 geo | Canada has the longest what of any country in the world? | Coastline | Railway | Highway | Mountain range
+2 lang | Which two languages are official at Canada's federal level? | English and French | English and Spanish | French and Inuktitut | English and Cree
+3 geo | Which bay between New Brunswick and Nova Scotia has the highest tides in the world? | Bay of Fundy | Hudson Bay | Baffin Bay | James Bay
+3 pol | Which Canadian territory was created in 1999 as a homeland for the Inuit? | Nunavut | Yukon | Northwest Territories | Nunavik
+4 hist | Who was the first prime minister of Canada? | John A. Macdonald | Wilfrid Laurier | Pierre Trudeau | Robert Borden
+4 people | At which Canadian university was insulin discovered in 1921? | University of Toronto | McGill University | University of British Columbia | Queen's University
+
+## 484 Mexico
+1 land | Which ancient Maya city in Yucatán is famous for the pyramid known as El Castillo? | Chichén Itzá | Teotihuacán | Machu Picchu | Tikal
+1 cult | Which Mexican holiday on 1–2 November honours deceased loved ones? | Day of the Dead | Cinco de Mayo | Las Posadas | Independence Day
+1 food | Which Mexican spirit is distilled from blue agave around the state of Jalisco? | Tequila | Rum | Pisco | Cachaça
+2 hist | Which people built their capital, Tenochtitlan, on the site of modern Mexico City? | Aztecs (Mexica) | Maya | Inca | Olmecs
+2 people | Which Mexican painter is famous for her self-portraits and her "Blue House" in Coyoacán? | Frida Kahlo | Remedios Varo | Leonora Carrington | María Izquierdo
+2 land | Which ancient city near Mexico City has the Pyramids of the Sun and the Moon? | Teotihuacán | Chichén Itzá | Palenque | Monte Albán
+3 nature | Which buried impact crater on the Yucatán Peninsula is linked to the extinction of the dinosaurs? | Chicxulub | Meteor Crater | Vredefort | Sudbury
+3 nature | Each winter, millions of which insect gather in the forests of Michoacán? | Monarch butterflies | Locusts | Fireflies | Dragonflies
+4 hist | Cinco de Mayo commemorates an 1862 Mexican victory over which country's army? | France | Spain | United States | United Kingdom
+4 geo | What is Mexico's highest peak, a dormant volcano? | Pico de Orizaba | Popocatépetl | Iztaccíhuatl | Nevado de Toluca
+
+## 320 Guatemala
+1 land | Which ancient Maya city, deep in Guatemala's jungle, is famous for its towering temples? | Tikal | Chichén Itzá | Copán | Palenque
+1 econ | Guatemala is a major exporter of which drink crop? | Coffee | Tea | Wine grapes | Hops
+1 nature | Which colourful bird appears on Guatemala's flag and gives its name to the currency? | Quetzal | Toucan | Macaw | Condor
+2 geo | Which highland lake, ringed by three volcanoes, is one of Guatemala's top sights? | Lake Atitlán | Lake Titicaca | Lake Nicaragua | Lake Yojoa
+2 land | Which colonial former capital is famous for its Baroque churches and ruins? | Antigua Guatemala | Granada | Cartagena | Quito
+2 people | Which K'iche' Maya activist won the 1992 Nobel Peace Prize? | Rigoberta Menchú | Óscar Arias | Adolfo Pérez Esquivel | Malala Yousafzai
+3 cult | What is the name of the sacred K'iche' Maya book of creation myths? | Popol Vuh | Chilam Balam | Codex Mendoza | Rabinal Achí
+3 econ | Guatemala is the world's largest exporter of which spice? | Cardamom | Saffron | Vanilla | Cinnamon
+4 geo | What is the highest mountain in Central America, in western Guatemala? | Volcán Tajumulco | Volcán de Fuego | Cerro Chirripó | Volcán Barú
+4 nature | Which very active volcano near Antigua erupted catastrophically in June 2018? | Volcán de Fuego | Pacaya | Volcán de Agua | Santa María
+
+## 84 Belize
+1 lang | What is Belize's official language? | English | Spanish | French | Dutch
+1 hist | What was Belize called before 1973? | British Honduras | British Guiana | Spanish Honduras | New Granada
+1 geo | Belize's coast lies on which sea? | Caribbean Sea | Pacific Ocean | Gulf of California | Gulf of Panama
+2 land | Which giant circular marine sinkhole off Belize is a world-famous dive site? | Great Blue Hole | Dean's Blue Hole | Dragon Hole | Sailor's Hole
+2 geo | What is the capital of Belize, built inland after a 1961 hurricane? | Belmopan | Belize City | San Ignacio | Orange Walk
+2 nature | What is the name of Belize's sanctuary, the world's first set up for jaguars? | Cockscomb Basin | Chiquibul | Mountain Pine Ridge | Monkey Bay
+3 land | Which Belizean cave contains Maya skeletons, including the calcified "Crystal Maiden"? | Actun Tunichil Muknal | Barton Creek Cave | St. Herman's Cave | Loltun Cave
+3 land | What is the largest Maya site in Belize? | Caracol | Tikal | Xunantunich | Lamanai
+4 hist | Which neighbour has long claimed a large part of Belize's territory? | Guatemala | Mexico | Honduras | Nicaragua
+4 lang | What is the English-based creole widely spoken across Belize called? | Kriol | Papiamento | Garifuna | Sranan Tongo
+
+## 340 Honduras
+1 land | Which Maya site in western Honduras is famous for its carved stelae and Hieroglyphic Stairway? | Copán | Tikal | Palenque | Caracol
+1 econ | Honduras was the original "banana republic". Which crop dominated its economy? | Bananas | Pineapples | Mangoes | Oranges
+1 geo | What is the capital of Honduras? | Tegucigalpa | San Pedro Sula | Managua | San Salvador
+2 nature | Which Honduran islands are a top diving destination on the Mesoamerican Reef? | Bay Islands | Corn Islands | San Blas Islands | Cayman Islands
+2 hist | Which brief 1969 war between Honduras and El Salvador is nicknamed after a sport? | Football War | Baseball War | Boxing War | Cricket War
+2 econ | What is the Honduran currency, named after a 16th-century indigenous leader? | Lempira | Quetzal | Córdoba | Colón
+3 geo | Honduras's short Pacific coastline lies on which gulf? | Gulf of Fonseca | Gulf of Panama | Gulf of Mexico | Gulf of Nicoya
+3 cult | Which Afro-indigenous people live along the Caribbean coast of Honduras? | Garifuna | Lenca | Quechua | Mapuche
+4 land | Which vast rainforest reserve in the Mosquitia region is a UNESCO site? | Río Plátano Biosphere Reserve | Pico Bonito | Celaque | Cusuco
+4 hist | What is the name of the legendary lost "White City" said to be hidden in the Mosquitia jungle? | Ciudad Blanca | El Dorado | Paititi | Quivira
+
+## 222 El Salvador
+1 geo | El Salvador is the smallest country by area in which region? | Mainland Central America | South America | The Caribbean | Northern Europe
+1 food | Which thick stuffed corn tortilla is El Salvador's national dish? | Pupusa | Arepa | Taco | Empanada
+1 geo | El Salvador is the only Central American country without a coastline on which sea? | Caribbean Sea | Pacific Ocean | Gulf of Mexico | Mediterranean Sea
+2 econ | In 2021 El Salvador became the first country to make which cryptocurrency legal tender? | Bitcoin | Ethereum | Dogecoin | Litecoin
+2 geo | What is the capital of El Salvador? | San Salvador | Santa Ana | Tegucigalpa | San Miguel
+2 econ | Which currency did El Salvador adopt as its official money in 2001? | US dollar | Euro | Mexican peso | Guatemalan quetzal
+3 people | Which archbishop, assassinated while saying Mass in 1980, was declared a saint in 2018? | Óscar Romero | Ignacio Ellacuría | Juan Gerardi | Rutilio Grande
+3 land | Which Maya village, buried by volcanic ash, is called the "Pompeii of the Americas"? | Joya de Cerén | Tazumal | San Andrés | Copán
+4 geo | Which large caldera lake lies just east of San Salvador? | Lake Ilopango | Lake Yojoa | Lake Atitlán | Lake Güija
+4 nature | What is El Salvador's highest volcano, with a turquoise crater lake? | Santa Ana (Ilamatepec) | Izalco | San Miguel | San Vicente
+
+## 558 Nicaragua
+1 geo | Nicaragua is the largest country by area in which region? | Central America | The Caribbean | South America | Western Europe
+1 nature | Which huge freshwater lake in Nicaragua is famous for its bull sharks and volcanic islands? | Lake Nicaragua | Lake Titicaca | Lake Managua | Lake Atitlán
+1 geo | What is the capital of Nicaragua? | Managua | Granada | León | Tegucigalpa
+2 land | Which island in Lake Nicaragua is formed by two volcanoes joined by an isthmus? | Ometepe | Zapatera | Corn Island | Roatán
+2 land | Which colonial city on Lake Nicaragua is one of the oldest European cities on the American mainland? | Granada | León | Antigua | Cartagena
+2 hist | Which movement, named after a 1930s rebel leader, overthrew the Somoza dictatorship in 1979? | Sandinistas | Zapatistas | Contras | Shining Path
+3 people | Which Nicaraguan poet founded the Spanish-language literary movement modernismo? | Rubén Darío | Pablo Neruda | José Martí | Gabriela Mistral
+3 nature | On which young volcano near León can visitors sled down black ash slopes? | Cerro Negro | Masaya | Momotombo | Concepción
+4 nature | Which volcano near Managua, with a visible lava lake, was called the "mouth of hell" by the Spanish? | Masaya | Momotombo | Cerro Negro | San Cristóbal
+4 econ | Which long-proposed interoceanic waterway would cross Nicaragua as a rival to Panama's? | Nicaragua Canal | Darién Canal | Tehuantepec Canal | Honduras Canal
+
+## 188 Costa Rica
+1 pol | In 1948 Costa Rica abolished what? | Its army | Its monarchy | Its currency | Income tax
+1 lang | What does "Costa Rica" mean in English? | Rich Coast | Green Coast | Golden Coast | Beautiful Coast
+1 cult | What is Costa Rica's famous catchphrase, meaning "pure life"? | Pura vida | Hakuna matata | Aloha | Mabuhay
+2 nature | Which slow-moving tree-dwelling mammal is a symbol of Costa Rican wildlife? | Sloth | Armadillo | Koala | Tapir
+2 geo | What is the capital of Costa Rica? | San José | Limón | Managua | Panama City
+2 nature | Which reserve is famous worldwide for its misty cloud forest and biodiversity? | Monteverde | Tortuguero | Manuel Antonio | Palo Verde
+3 people | Which Costa Rican president won the 1987 Nobel Peace Prize for his Central American peace plan? | Óscar Arias | José Figueres | Laura Chinchilla | Rafael Calderón
+3 land | Costa Rica's Diquís Delta is famous for hundreds of mysterious pre-Columbian what? | Stone spheres | Pyramids | Cave paintings | Burial mounds
+4 nature | Tortuguero on the Caribbean coast is a key nesting site for which animal? | Green sea turtle | Flamingo | American crocodile | Manatee
+4 geo | Which remote Pacific island, 550 km off Costa Rica, is often said to have inspired "Jurassic Park"? | Cocos Island | Isla del Caño | Galápagos | Isla Gorgona
+
+## 591 Panama
+1 econ | Which canal, opened in 1914, links the Atlantic and Pacific through Panama? | Panama Canal | Suez Canal | Kiel Canal | Corinth Canal
+1 cult | The so-called "Panama hat" is actually made in which country? | Ecuador | Panama | Colombia | Mexico
+1 geo | The Isthmus of Panama links North America with which continent? | South America | Africa | Europe | Asia
+2 geo | What is the capital of Panama? | Panama City | Colón | David | San José
+2 econ | Which currency circulates in Panama alongside the balboa? | US dollar | Euro | Colombian peso | Mexican peso
+2 geo | Which roadless jungle on the Colombian border is the only break in the Pan-American Highway? | Darién Gap | Mosquitia | Gran Chaco | Petén
+3 hist | Which country controlled the Panama Canal Zone until 1999? | United States | United Kingdom | France | Colombia
+3 cult | Which indigenous people of the San Blas (Guna Yala) islands make colourful "mola" textiles? | Guna | Emberá | Ngäbe | Miskito
+4 hist | From which country did Panama separate in 1903? | Colombia | Mexico | Costa Rica | Spain
+4 people | Which French developer of the Suez Canal led the failed first attempt at a Panama canal? | Ferdinand de Lesseps | Gustave Eiffel | Philippe Bunau-Varilla | George Goethals
+
+## 192 Cuba
+1 geo | What is the capital of Cuba? | Havana | Santiago de Cuba | Kingston | San Juan
+1 people | Which revolutionary led Cuba from 1959 until 2008? | Fidel Castro | Che Guevara | Fulgencio Batista | Camilo Cienfuegos
+1 econ | Cuba is world-famous for which hand-rolled products? | Cigars | Carpets | Baskets | Hats
+2 hist | Which 1962 nuclear standoff between the US and USSR centred on Cuba? | Cuban Missile Crisis | Bay of Pigs Invasion | Berlin Blockade | Suez Crisis
+2 cult | Which 1997 album and group of veteran musicians revived Cuba's traditional son music worldwide? | Buena Vista Social Club | Gipsy Kings | Los Van Van | Orishas
+2 geo | Cuba is the largest island in which sea? | Caribbean Sea | Gulf of Mexico | Sargasso Sea | Mediterranean Sea
+3 people | Which Argentine-born doctor became one of the leaders of the Cuban Revolution? | Che Guevara | Camilo Cienfuegos | Raúl Castro | Frank País
+3 land | What is Havana's famous 8 km seafront promenade called? | Malecón | Copacabana | La Rambla | Corniche
+4 nature | Which bird, the smallest in the world, is native only to Cuba? | Bee hummingbird | Goldcrest | Sunbird | Pygmy owl
+4 hist | Which US naval base in southeastern Cuba has been leased since 1903? | Guantánamo Bay | Bay of Pigs | Cienfuegos | Matanzas
+
+## 388 Jamaica
+1 people | Which Jamaican sprinter holds the 100 m and 200 m world records? | Usain Bolt | Yohan Blake | Asafa Powell | Shelly-Ann Fraser-Pryce
+1 cult | Which music genre, spread worldwide by Bob Marley, originated in Jamaica? | Reggae | Calypso | Salsa | Merengue
+1 food | Which spicy Jamaican seasoning and cooking style is used on chicken and pork? | Jerk | Tandoori | Teriyaki | Piri-piri
+2 geo | What is the capital of Jamaica? | Kingston | Montego Bay | Spanish Town | Nassau
+2 econ | Which prized coffee is grown in Jamaica's eastern highlands? | Blue Mountain | Kona | Antigua | Sidamo
+2 sport | Jamaica's bobsleigh team at the 1988 Winter Olympics inspired which film? | Cool Runnings | Eddie the Eagle | Miracle | The Mighty Ducks
+3 food | What is Jamaica's national dish? | Ackee and saltfish | Rice and peas | Jerk chicken | Callaloo
+3 hist | Which pirate haven, partly sunk by a 1692 earthquake, was called the "wickedest city on earth"? | Port Royal | Tortuga | Nassau | Spanish Town
+4 cult | Which religious movement, founded in Jamaica in the 1930s, reveres Haile Selassie? | Rastafari | Santería | Vodou | Obeah
+4 people | Which Jamaican-born activist founded the Universal Negro Improvement Association in 1914? | Marcus Garvey | Paul Bogle | Michael Manley | Sam Sharpe
+
+## 332 Haiti
+1 hist | In 1804 Haiti became the first country founded as a result of what? | A successful slave revolt | Religious migration | A royal decree | A peace treaty
+1 geo | Haiti shares the island of Hispaniola with which country? | Dominican Republic | Cuba | Jamaica | Puerto Rico
+1 lang | Besides French, what is Haiti's official language? | Haitian Creole | Spanish | English | Portuguese
+2 people | Which former slave led the Haitian Revolution until his capture by the French in 1802? | Toussaint Louverture | Jean-Jacques Dessalines | Henri Christophe | Alexandre Pétion
+2 geo | What is the capital of Haiti? | Port-au-Prince | Cap-Haïtien | Santo Domingo | Kingston
+2 hist | In which year did a devastating earthquake near Port-au-Prince kill well over 100,000 people? | 2010 | 2004 | 1998 | 2015
+3 land | Which giant mountaintop fortress in northern Haiti was built after independence to repel the French? | Citadelle Laferrière | El Morro | Fortaleza Ozama | Brimstone Hill
+3 cult | Which religion, blending West African beliefs with Catholicism, is widely practised in Haiti? | Vodou | Santería | Candomblé | Rastafari
+4 people | Which Haitian dictator was known as "Papa Doc"? | François Duvalier | Jean-Claude Duvalier | Jean-Bertrand Aristide | Henri Christophe
+4 hist | To which country did Haiti agree in 1825 to pay a crippling "independence debt"? | France | Spain | United States | United Kingdom
+
+## 214 Dominican Republic
+1 geo | The Dominican Republic shares the island of Hispaniola with which country? | Haiti | Cuba | Jamaica | Puerto Rico
+1 sport | Which sport is a national passion, producing more MLB players than any country outside the US? | Baseball | Cricket | Football | Basketball
+1 cult | Which lively music and dance is the national dance of the Dominican Republic? | Merengue | Tango | Samba | Reggae
+2 geo | What is the capital of the Dominican Republic? | Santo Domingo | Santiago de los Caballeros | Punta Cana | Port-au-Prince
+2 hist | Santo Domingo is the oldest continuously inhabited European settlement in which region? | The Americas | Africa | Asia | Oceania
+2 cult | Which guitar-led romantic genre from the Dominican Republic is on UNESCO's heritage list? | Bachata | Salsa | Cumbia | Son
+3 geo | What is the highest mountain in the Caribbean, in the Dominican Republic? | Pico Duarte | Blue Mountain Peak | Pico Turquino | Mont Pelée
+3 people | Which dictator ruled the Dominican Republic from 1930 until his assassination in 1961? | Rafael Trujillo | Joaquín Balaguer | Fulgencio Batista | Anastasio Somoza
+4 geo | Which hypersaline lake, home to crocodiles, is the lowest point in the Caribbean? | Lake Enriquillo | Lake Assal | Laguna Oviedo | Étang Saumâtre
+4 nature | The bay of which northeastern peninsula draws thousands of humpback whales each winter? | Samaná | Barahona | Punta Cana | Puerto Plata
+
+## 44 Bahamas
+1 geo | The Bahamas is an archipelago in which ocean? | Atlantic Ocean | Pacific Ocean | Indian Ocean | Arctic Ocean
+1 nature | Which uninhabited Bahamian cay is famous for its swimming pigs? | Big Major Cay | Andros | Grand Bahama | Eleuthera
+1 geo | What is the capital of the Bahamas? | Nassau | Freeport | Kingston | Bridgetown
+2 hist | On which Bahamian island is Columbus believed to have first landed in 1492? | San Salvador | Andros | Abaco | Exuma
+2 geo | What is the largest island in the Bahamas? | Andros | Grand Bahama | New Providence | Eleuthera
+2 econ | Besides tourism, which industry is a pillar of the Bahamian economy? | Offshore banking | Oil refining | Mining | Car manufacturing
+3 nature | Which blue hole off Long Island is one of the deepest marine sinkholes in the world? | Dean's Blue Hole | Great Blue Hole | Dragon Hole | Gador Blue Hole
+3 hist | Which infamous pirate used Nassau as a base in the early 1700s? | Blackbeard | Captain Kidd | Henry Morgan | Francis Drake
+4 nature | What is the national bird of the Bahamas? | Caribbean flamingo | Roseate spoonbill | Scarlet ibis | Frigatebird
+4 land | Which Bahamian island is famous for its pink-sand beaches? | Harbour Island | Bimini | Andros | Cat Island
+
+## 52 Barbados
+1 people | Which pop superstar, famous for "Umbrella", is from Barbados? | Rihanna | Beyoncé | Nicki Minaj | Shakira
+1 sport | Which bat-and-ball sport is a national passion in Barbados? | Cricket | Baseball | Rugby | Lacrosse
+1 geo | Barbados is the easternmost island of which region? | The Caribbean | Polynesia | The Mediterranean | Melanesia
+2 geo | What is the capital of Barbados? | Bridgetown | Kingstown | Castries | Speightstown
+2 pol | In 2021 Barbados removed the British monarch as head of state and became what? | A republic | An absolute monarchy | A US territory | A federation
+2 food | Barbados claims to be the birthplace of which spirit? | Rum | Gin | Vodka | Tequila
+3 people | Which future US president visited Barbados in 1751 — his only journey outside mainland North America? | George Washington | Thomas Jefferson | John Adams | James Madison
+3 food | What is Barbados's national dish? | Cou-cou and flying fish | Ackee and saltfish | Roti | Pepperpot
+4 nature | Which citrus fruit first appeared in Barbados in the 18th century, as a natural hybrid? | Grapefruit | Lime | Lemon | Tangerine
+4 sport | Which Barbadian cricketer, one of the greatest all-rounders ever, is a National Hero? | Garfield Sobers | Brian Lara | Viv Richards | Shivnarine Chanderpaul
+
+## 780 Trinidad and Tobago
+1 cult | Which musical instrument made from oil drums was invented in Trinidad? | Steelpan | Bongo | Marimba | Conga
+1 cult | What is Trinidad's huge pre-Lent street festival called? | Carnival | Crop Over | Junkanoo | Diwali
+1 geo | Trinidad lies just off the coast of which South American country? | Venezuela | Brazil | Colombia | Guyana
+2 geo | What is the capital of Trinidad and Tobago? | Port of Spain | San Fernando | Scarborough | Georgetown
+2 nature | What is Trinidad's famous natural lake of asphalt called? | Pitch Lake | La Brea Tar Pits | Black Lake | Tar Lake
+2 cult | Which witty, topical song genre originated in Trinidad? | Calypso | Reggae | Salsa | Merengue
+3 people | Which Trinidad-born writer won the 2001 Nobel Prize in Literature? | V. S. Naipaul | Derek Walcott | Sam Selvon | Earl Lovelace
+3 econ | Trinidad and Tobago's economy is based mainly on what? | Oil and natural gas | Tourism | Sugar | Banking
+4 people | Which Trinidadian batsman holds the record for the highest individual Test score, 400 not out? | Brian Lara | Garfield Sobers | Viv Richards | Chris Gayle
+4 nature | Which brilliant red wading bird flocks to roost in the Caroni Swamp at dusk? | Scarlet ibis | Roseate spoonbill | Flamingo | Cocrico
+
+## 308 Grenada
+1 econ | Grenada is nicknamed the "Isle of..." what? | Spice | Rum | Sugar | Coffee
+1 econ | Which spice appears on Grenada's flag? | Nutmeg | Cinnamon | Vanilla | Clove
+1 geo | Grenada lies in which sea? | Caribbean Sea | Mediterranean Sea | Red Sea | Coral Sea
+2 geo | What is the capital of Grenada? | St. George's | Kingstown | Castries | Roseau
+2 hist | Which country led a military invasion of Grenada in 1983? | United States | Cuba | United Kingdom | Venezuela
+2 land | Grenada created the world's first underwater what, off Molinere Bay? | Sculpture park | Hotel | Post office | Restaurant
+3 geo | Which two smaller islands are also part of Grenada? | Carriacou and Petite Martinique | Bequia and Mustique | Nevis and Anguilla | Tobago and Bonaire
+3 land | What is Grenada's famous 3 km white-sand beach? | Grand Anse | Seven Mile Beach | Eagle Beach | Reduit Beach
+4 people | Which revolutionary prime minister of Grenada was executed in 1983? | Maurice Bishop | Eric Gairy | Bernard Coard | Keith Mitchell
+4 sport | Which Grenadian won his country's first Olympic gold medal, in the 400 m in 2012? | Kirani James | Wayde van Niekerk | LaShawn Merritt | Steven Gardiner
+
+## 662 Saint Lucia
+1 land | Which twin volcanic peaks are the symbol of Saint Lucia? | The Pitons | The Twins | Les Deux Mamelles | The Sisters
+1 geo | Saint Lucia lies in which sea? | Caribbean Sea | Coral Sea | Red Sea | North Sea
+1 geo | What is the capital of Saint Lucia? | Castries | Bridgetown | Roseau | Kingstown
+2 people | Which Saint Lucian poet won the 1992 Nobel Prize in Literature? | Derek Walcott | V. S. Naipaul | Kamau Brathwaite | Aimé Césaire
+2 hist | Saint Lucia changed hands 14 times between Britain and which country? | France | Spain | Netherlands | Portugal
+2 land | Saint Lucia's Sulphur Springs are marketed as the world's only "drive-in" what? | Volcano | Waterfall | Coral reef | Rainforest
+3 people | Besides Derek Walcott, which Saint Lucian won a Nobel Prize, in Economics in 1979? | W. Arthur Lewis | V. S. Naipaul | Amartya Sen | Joseph Stiglitz
+3 lang | Besides English, which French-based creole is widely spoken in Saint Lucia? | Kwéyòl | Papiamento | Sranan Tongo | Krio
+4 econ | Which crop, nicknamed "green gold", was long Saint Lucia's main export? | Bananas | Sugar | Cocoa | Nutmeg
+4 sport | Which Saint Lucian sprinter won the women's 100 m at the 2024 Paris Olympics? | Julien Alfred | Shericka Jackson | Sha'Carri Richardson | Elaine Thompson-Herah
+
+## 670 Saint Vincent and the Grenadines
+1 geo | Saint Vincent and the Grenadines lies in which sea? | Caribbean Sea | Mediterranean Sea | Arabian Sea | Coral Sea
+1 cult | Which film series was partly shot at Wallilabou Bay on Saint Vincent? | Pirates of the Caribbean | James Bond | Jurassic Park | Jaws
+1 geo | What is the capital of Saint Vincent and the Grenadines? | Kingstown | Kingston | Castries | Bridgetown
+2 nature | Which volcano on Saint Vincent erupted explosively in April 2021? | La Soufrière | Mont Pelée | Soufrière Hills | Kick 'em Jenny
+2 land | Which private Grenadine island is famous as a hideaway for royals and celebrities? | Mustique | Bequia | Canouan | Union Island
+2 nature | Which marine park of small uninhabited islands is a famous snorkelling spot with turtles? | Tobago Cays | Bay Islands | Exuma Cays | Virgin Islands
+3 hist | Which people, known to the British as "Black Caribs", were deported from Saint Vincent in 1797? | Garifuna | Taíno | Arawak | Miskito
+3 nature | Captain Bligh brought which plant to Saint Vincent's botanical garden in 1793? | Breadfruit | Coffee | Banana | Nutmeg
+4 people | Who is the national hero of Saint Vincent, a Garifuna chief killed in 1795? | Joseph Chatoyer | Toussaint Louverture | Marcus Garvey | Tacky
+4 geo | What is the largest of the Grenadine islands belonging to Saint Vincent? | Bequia | Mustique | Carriacou | Canouan
+
+## 659 Saint Kitts and Nevis
+1 geo | Saint Kitts and Nevis is the smallest sovereign state in which part of the world? | The Western Hemisphere | Europe | Africa | Asia
+1 geo | What is the capital of Saint Kitts and Nevis? | Basseterre | Charlestown | Roseau | St. John's
+1 econ | Which crop dominated Saint Kitts's economy until the industry closed in 2005? | Sugarcane | Bananas | Coffee | Cotton
+2 people | Which US founding father, later on the $10 bill, was born on Nevis? | Alexander Hamilton | George Washington | John Adams | Benjamin Franklin
+2 land | Which hilltop British fortress on Saint Kitts is a UNESCO World Heritage Site? | Brimstone Hill Fortress | Citadelle Laferrière | El Morro | Fort Charlotte
+2 econ | In 1984 Saint Kitts and Nevis pioneered the sale of what to foreign investors? | Citizenship | Private islands | Postage stamps | Fishing rights
+3 nature | Which monkeys, brought from Africa centuries ago, are said to rival Saint Kitts's human population? | Green vervet monkeys | Capuchins | Howler monkeys | Spider monkeys
+3 hist | Saint Kitts was the first Caribbean island colonised jointly by which two nations? | England and France | Spain and Portugal | Netherlands and Denmark | England and Spain
+4 land | Saint Kitts has a narrow-gauge railway originally built for what purpose? | Hauling sugarcane | Carrying troops | Mining salt | Moving mail
+4 geo | What is the 3 km strait between Saint Kitts and Nevis called? | The Narrows | The Gut | Nevis Passage | Kittitian Sound
+
+## 28 Antigua and Barbuda
+1 geo | Antigua is said to have how many beaches, "one for every day of the year"? | 365 | 52 | 100 | 1,000
+1 geo | What is the capital of Antigua and Barbuda? | St. John's | Basseterre | Bridgetown | Castries
+1 sport | Which sport is the national passion of Antigua and Barbuda? | Cricket | Baseball | Basketball | Ice hockey
+2 land | Which restored Georgian naval yard, once Horatio Nelson's base, is a UNESCO site? | Nelson's Dockyard | Port Royal | Fort Charlotte | Brimstone Hill
+2 nature | Barbuda has one of the world's largest colonies of which seabird? | Frigatebird | Albatross | Penguin | Puffin
+2 people | Which Antiguan batsman, nicknamed the "Master Blaster", is a West Indies legend? | Viv Richards | Brian Lara | Garfield Sobers | Curtly Ambrose
+3 hist | In which year did Antigua and Barbuda become independent? | 1981 | 1962 | 1966 | 1974
+3 nature | Which 2017 hurricane damaged around 90% of buildings on Barbuda? | Irma | Maria | Katrina | Dorian
+4 land | Which lookout above English Harbour is famous for its Sunday-evening parties? | Shirley Heights | Signal Hill | Fig Tree Drive | Devil's Bridge
+4 geo | What is the name of the tiny uninhabited rock that forms the third part of Antigua and Barbuda? | Redonda | Montserrat | Sombrero | Saba
+
+## 212 Dominica
+1 nature | Dominica markets itself as the "Nature Island of..." where? | The Caribbean | The World | The Atlantic | The Tropics
+1 geo | Dominica is often confused with which larger, unrelated country? | Dominican Republic | Grenada | Jamaica | Cuba
+1 geo | What is the capital of Dominica? | Roseau | Castries | Basseterre | Kingstown
+2 nature | What is Dominica's flooded fumarole, the world's second-largest hot lake, called? | Boiling Lake | Pitch Lake | Frying Pan Lake | Crater Lake
+2 pol | Which parrot appears on Dominica's flag? | Sisserou (imperial amazon) | Scarlet macaw | Grey parrot | Kea
+2 cult | Dominica has the Caribbean's only remaining territory of which indigenous people? | Kalinago | Taíno | Arawak | Garifuna
+3 land | Which volcanic national park in Dominica is a UNESCO World Heritage Site? | Morne Trois Pitons | Pitons Management Area | Grand Etang | Brimstone Hill
+3 nature | Dominica is one of the few places where which whales live year-round close to shore? | Sperm whales | Blue whales | Orcas | Narwhals
+4 hist | Which Category 5 hurricane devastated Dominica in September 2017? | Maria | Irma | Katrina | Dorian
+4 geo | What is Dominica's highest mountain? | Morne Diablotins | Morne Trois Pitons | Mont Pelée | Pico Duarte

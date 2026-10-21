@@ -1,0 +1,241 @@
+# Central, Eastern and South-Eastern Europe
+
+## 643 Russia
+1 geo | How many time zones does Russia span? | 11 | 7 | 9 | 14
+1 land | Which colourful onion-domed cathedral stands at the southern end of Moscow's Red Square? | St. Basil's Cathedral | Cathedral of Christ the Saviour | St. Isaac's Cathedral | Hagia Sophia
+1 people | Who became the first human to travel into space, in 1961? | Yuri Gagarin | Valentina Tereshkova | Alexei Leonov | Sergei Korolev
+2 geo | Which Siberian lake is the deepest in the world? | Lake Baikal | Lake Ladoga | Lake Onega | Caspian Sea
+2 hist | Which tsar founded St. Petersburg in 1703? | Peter the Great | Ivan the Terrible | Catherine the Great | Alexander I
+2 cult | Which Russian author wrote "War and Peace"? | Leo Tolstoy | Fyodor Dostoevsky | Anton Chekhov | Ivan Turgenev
+3 geo | Europe's highest mountain is in Russia's Caucasus. What is it called? | Mount Elbrus | Mount Kazbek | Mont Blanc | Dykh-Tau
+3 geo | Which Russian exclave lies on the Baltic coast between Poland and Lithuania? | Kaliningrad | Murmansk | Pskov | Vyborg
+4 hist | In which year did the United States purchase Alaska from Russia? | 1867 | 1812 | 1898 | 1903
+4 nature | Which 1908 airburst flattened about 2,000 km² of Siberian forest? | Tunguska event | Chelyabinsk meteor | Sikhote-Alin fall | Kyshtym disaster
+
+## 804 Ukraine
+1 hist | Which Ukrainian nuclear power plant suffered a catastrophic accident in 1986? | Chernobyl | Zaporizhzhia | Rivne | Fukushima
+1 food | Which beetroot soup, central to Ukrainian cuisine, was added to UNESCO's heritage list in 2022? | Borscht | Goulash | Solyanka | Okroshka
+1 pol | What two colours make up the flag of Ukraine? | Blue and yellow | Red and white | Green and white | Blue and white
+2 geo | Which major river flows through Kyiv? | Dnipro | Danube | Don | Dniester
+2 econ | Ukraine's farmland is famous for its exceptionally fertile black soil. What is it called? | Chernozem | Loess | Laterite | Podzol
+2 land | Which Black Sea port is famous for its monumental Potemkin Stairs? | Odesa | Mykolaiv | Kherson | Mariupol
+3 hist | What name is given to the man-made famine of 1932–33 in Soviet Ukraine? | Holodomor | Euromaidan | Hetmanate | Ruina
+3 cult | What are Ukraine's intricately decorated Easter eggs called? | Pysanky | Matryoshky | Vyshyvanky | Korovai
+4 hist | Which Cossack hetman led the great 1648 uprising against the Polish–Lithuanian Commonwealth? | Bohdan Khmelnytsky | Ivan Mazepa | Petro Sahaidachny | Ivan Sirko
+4 land | What is the name of Kyiv's UNESCO-listed "Monastery of the Caves"? | Kyiv Pechersk Lavra | St. Michael's Golden-Domed Monastery | Vydubychi Monastery | Pochaiv Lavra
+
+## 616 Poland
+1 people | Which Warsaw-born scientist was the first person to win Nobel Prizes in two different sciences? | Marie Curie | Nicolaus Copernicus | Irène Joliot-Curie | Lise Meitner
+1 food | Which filled dumplings are one of Poland's best-loved dishes? | Pierogi | Pelmeni | Gyoza | Ravioli
+1 hist | Germany's invasion of Poland on 1 September of which year began World War II in Europe? | 1939 | 1938 | 1940 | 1941
+2 people | Which astronomer from Toruń proposed that the Earth orbits the Sun? | Nicolaus Copernicus | Johannes Kepler | Tycho Brahe | Galileo Galilei
+2 people | Which Romantic composer and pianist, famous for his mazurkas and polonaises, was born near Warsaw in 1810? | Frédéric Chopin | Franz Liszt | Ignacy Paderewski | Antonín Dvořák
+2 econ | Which trade union, led by Lech Wałęsa, was born at the Gdańsk shipyard in 1980? | Solidarity | Unity | Freedom | Workers' Front
+3 land | Which salt mine near Kraków contains chapels and chandeliers carved from rock salt? | Wieliczka | Khewra | Hallstatt | Turda
+3 hist | Which Polish king led the relief army that broke the Ottoman siege of Vienna in 1683? | Jan III Sobieski | Casimir the Great | Sigismund III Vasa | Stephen Báthory
+4 hist | In which year did the Third Partition wipe Poland off the map for over a century? | 1795 | 1772 | 1815 | 1863
+4 geo | What is Poland's highest peak, in the Tatra Mountains? | Rysy | Gerlachovský štít | Śnieżka | Kasprowy Wierch
+
+## 203 Czech Republic
+1 food | The Czech city of Plzeň gave its name to which style of beer? | Pilsner | Stout | Bock | Porter
+1 land | Which statue-lined medieval bridge crosses the Vltava in Prague? | Charles Bridge | Tower Bridge | Chain Bridge | Rialto Bridge
+1 hist | In which year did Czechoslovakia peacefully split into the Czech Republic and Slovakia? | 1993 | 1989 | 1968 | 2004
+2 land | What is the name of Prague's medieval astronomical clock? | Orloj | Zytglogge | Glockenspiel | Horologion
+2 hist | What name was given to the peaceful 1989 protests that ended communist rule in Czechoslovakia? | Velvet Revolution | Carnation Revolution | Singing Revolution | Rose Revolution
+2 people | Which dissident playwright became the first president of the Czech Republic? | Václav Havel | Alexander Dubček | Tomáš Masaryk | Václav Klaus
+3 cult | Which Czech writer introduced the word "robot" in his 1920 play R.U.R.? | Karel Čapek | Franz Kafka | Milan Kundera | Jaroslav Hašek
+3 hist | What was the brief 1968 period of liberal reform in Czechoslovakia called? | Prague Spring | Velvet Revolution | Hungarian Thaw | Bohemian Summer
+4 people | Which friar, experimenting with pea plants in Brno, founded the science of genetics? | Gregor Mendel | Jan Evangelista Purkyně | Johannes Kepler | Tycho Brahe
+4 hist | Which 1618 incident in Prague, when officials were thrown from a castle window, helped start the Thirty Years' War? | Defenestration of Prague | Hussite Revolt | Battle of White Mountain | Prague Uprising
+
+## 703 Slovakia
+1 geo | Slovakia's capital Bratislava sits on which river? | Danube | Vltava | Elbe | Tisza
+1 hist | Until 1993 Slovakia was part of which country? | Czechoslovakia | Hungary | Yugoslavia | Austria
+1 geo | Which mountain range along the Polish border is the highest part of the Carpathians? | Tatras | Alps | Balkans | Sudetes
+2 geo | Bratislava is the only national capital that borders how many other countries? | Two | Three | Four | Zero
+2 land | Which hilltop ruin in eastern Slovakia is one of the largest castle complexes in Central Europe? | Spiš Castle | Bratislava Castle | Bojnice Castle | Devín Castle
+2 food | What is Slovakia's national dish of potato dumplings with sheep cheese? | Bryndzové halušky | Pierogi | Knedlíky | Lángos
+3 people | Which 18th-century outlaw is Slovakia's legendary "Robin Hood"? | Juraj Jánošík | Ľudovít Štúr | Milan Rastislav Štefánik | Andrej Hlinka
+3 geo | What is the highest peak in Slovakia and the entire Carpathians? | Gerlachovský štít | Rysy | Kriváň | Lomnický štít
+4 people | Which 19th-century scholar codified the basis of the modern Slovak literary language? | Ľudovít Štúr | Pavol Országh Hviezdoslav | Ján Kollár | Juraj Jánošík
+4 hist | For nearly a thousand years before 1918, most of Slovakia was part of which kingdom? | Kingdom of Hungary | Kingdom of Poland | Kingdom of Bohemia | Kingdom of Serbia
+
+## 348 Hungary
+1 food | Which paprika-spiced soup-stew is Hungary's national dish? | Goulash | Borscht | Paella | Moussaka
+1 people | Which Hungarian architecture professor invented a famous 3D puzzle in 1974? | Ernő Rubik | Ferenc Puskás | Franz Liszt | László Bíró
+1 geo | What is the largest lake in Central Europe, in western Hungary? | Lake Balaton | Lake Neusiedl | Lake Bled | Lake Ohrid
+2 geo | Budapest was created in 1873 by merging Buda, Óbuda and which town? | Pest | Győr | Szeged | Eger
+2 hist | In which year did Hungarians rise up against Soviet rule, before being crushed by Soviet tanks? | 1956 | 1968 | 1981 | 1945
+2 people | Which Hungarian-born inventor's name is a common word for the ballpoint pen? | László Bíró | Ernő Rubik | John von Neumann | Edward Teller
+3 lang | Hungarian belongs to which language family? | Uralic | Slavic | Germanic | Turkic
+3 land | Which neo-Gothic building on the Danube is Hungary's largest? | Hungarian Parliament Building | Buda Castle | St. Stephen's Basilica | Fisherman's Bastion
+4 people | Which star of the 1950s "Magical Magyars" has FIFA's goal-of-the-year award named after him? | Ferenc Puskás | Sándor Kocsis | Flórián Albert | Nándor Hidegkuti
+4 hist | Which 1526 battle against the Ottomans led to the collapse of the medieval Kingdom of Hungary? | Battle of Mohács | Battle of Varna | Battle of Kosovo | Siege of Belgrade
+
+## 642 Romania
+1 people | Which fictional vampire count is associated with Romania's Transylvania region? | Dracula | Count Orlok | Lestat | Carmilla
+1 geo | Which major river forms much of Romania's southern border before reaching the Black Sea? | Danube | Dniester | Prut | Tisza
+1 sport | Which Romanian gymnast scored the first perfect 10 in Olympic history in 1976? | Nadia Comăneci | Simona Halep | Olga Korbut | Simone Biles
+2 hist | Which 15th-century Wallachian prince, "the Impaler", inspired the Dracula legend? | Vlad III | Stephen the Great | Michael the Brave | Mircea the Elder
+2 land | Which castle near Brașov is marketed to tourists as "Dracula's Castle"? | Bran Castle | Peleș Castle | Corvin Castle | Hunyad Castle
+2 geo | Which mountain range arcs through the centre of Romania? | Carpathians | Balkans | Alps | Urals
+3 land | The Palace of the Parliament in Bucharest is often cited as the world's heaviest what? | Building | Bell | Statue | Dam
+3 lang | Unlike most of its neighbours' languages, Romanian belongs to which family? | Romance | Slavic | Uralic | Baltic
+4 hist | Which Romanian communist dictator was executed on Christmas Day 1989? | Nicolae Ceaușescu | Gheorghe Gheorghiu-Dej | Ion Iliescu | Todor Zhivkov
+4 people | Which Romanian sculptor created "The Endless Column" in Târgu Jiu? | Constantin Brâncuși | Ion Jalea | Dimitrie Paciurea | George Enescu
+
+## 100 Bulgaria
+1 food | The bacterium Lactobacillus bulgaricus is used to make which food? | Yogurt | Cheese | Bread | Sauerkraut
+1 geo | Bulgaria's eastern coast lies on which sea? | Black Sea | Adriatic Sea | Aegean Sea | Caspian Sea
+1 econ | Bulgaria's Kazanlak valley is one of the world's top sources of which perfume oil? | Rose oil | Lavender oil | Jasmine oil | Ylang-ylang oil
+2 lang | Which alphabet, now used from Serbia to Siberia, was developed in the First Bulgarian Empire? | Cyrillic | Latin | Armenian | Greek
+2 land | Which monastery in the Rila Mountains is Bulgaria's most famous? | Rila Monastery | Bachkovo Monastery | Troyan Monastery | Ostrog Monastery
+2 cult | In Bulgaria, a traditional nod of the head means what? | No | Yes | Hello | Thank you
+3 land | Which gold-domed Sofia cathedral is named after a Russian saint? | Alexander Nevsky Cathedral | St. Sofia Church | Boyana Church | St. Nedelya Church
+3 hist | Bulgaria regained its statehood in 1878 after centuries under which empire? | Ottoman Empire | Russian Empire | Austro-Hungarian Empire | Byzantine Empire
+4 cult | What are the red-and-white tassels Bulgarians exchange on 1 March called? | Martenitsa | Pysanka | Kukeri | Survachka
+4 people | Which Bulgarian-born artist, with his partner Jeanne-Claude, wrapped the Reichstag in fabric? | Christo | Jules Pascin | Boris Christoff | Elias Canetti
+
+## 688 Serbia
+1 people | Which Serbian tennis player holds the record for the most men's Grand Slam singles titles? | Novak Djokovic | Janko Tipsarević | Viktor Troicki | Nenad Zimonjić
+1 people | Which inventor, a pioneer of alternating current, was born to Serbian parents in 1856? | Nikola Tesla | Thomas Edison | Mihajlo Pupin | George Westinghouse
+1 geo | Belgrade stands where the Danube meets which river? | Sava | Drava | Morava | Tisza
+2 land | What is the name of the fortress park overlooking Belgrade's river confluence? | Kalemegdan | Petrovaradin | Golubac | Smederevo
+2 hist | Which Bosnian Serb student shot Archduke Franz Ferdinand in 1914? | Gavrilo Princip | Josip Broz Tito | Nedeljko Čabrinović | Dragutin Dimitrijević
+2 cult | Which music festival is held each summer in the Petrovaradin Fortress at Novi Sad? | EXIT | Guča | Sziget | Tomorrowland
+3 hist | Which 1389 battle against the Ottomans is central to Serbian national identity? | Battle of Kosovo | Battle of Mohács | Battle of Varna | Battle of Nicopolis
+3 cult | The famous festival in the village of Guča celebrates which kind of music? | Brass bands | Opera | Jazz | Accordion polka
+4 food | What is the Serbian name for a large, flat grilled patty of spiced minced meat? | Pljeskavica | Sarma | Burek | Gibanica
+4 hist | Which medieval prince-monk won independence for the Serbian Orthodox Church in 1219? | Saint Sava | Stefan Nemanja | Stefan Dušan | Prince Lazar
+
+## 191 Croatia
+1 cult | Which spotted dog breed is named after a Croatian coastal region? | Dalmatian | Beagle | Great Dane | Pointer
+1 land | Which walled Adriatic city served as King's Landing in "Game of Thrones"? | Dubrovnik | Split | Zadar | Rovinj
+1 sport | In which year did Croatia reach the final of the FIFA World Cup? | 2018 | 2014 | 2010 | 1998
+2 nature | Which Croatian national park is famous for 16 terraced lakes linked by waterfalls? | Plitvice Lakes | Krka | Mljet | Kornati
+2 land | Which Roman emperor's retirement palace forms the heart of Split's old town? | Diocletian | Augustus | Hadrian | Constantine
+2 cult | Which item of clothing is believed to come from scarves worn by 17th-century Croatian soldiers? | Necktie (cravat) | Waistcoat | Beret | Tuxedo
+3 econ | Which Croatian company builds record-breaking electric hypercars? | Rimac | Koenigsegg | Pagani | Lotus
+3 geo | Croatia's coastline is interrupted by a short strip belonging to which country, at Neum? | Bosnia and Herzegovina | Slovenia | Montenegro | Serbia
+4 land | Which bridge, opened in 2022, links southern Dalmatia to the rest of Croatia, bypassing Neum? | Pelješac Bridge | Krk Bridge | Maslenica Bridge | Franjo Tuđman Bridge
+4 hist | From 1102 Croatia was joined in a personal union with which kingdom? | Hungary | Venice | Bulgaria | Serbia
+
+## 705 Slovenia
+1 nature | Which Alpine lake in Slovenia has a tiny island topped by a church? | Lake Bled | Lake Bohinj | Lake Como | Lake Hallstatt
+1 people | Which US First Lady was born in Slovenia? | Melania Trump | Jill Biden | Michelle Obama | Laura Bush
+1 geo | What is the capital of Slovenia? | Ljubljana | Maribor | Bratislava | Zagreb
+2 land | Which Slovenian karst cave is so large that visitors tour it by underground train? | Postojna Cave | Škocjan Caves | Dobšinská Ice Cave | Blue Grotto
+2 cult | Which famous white horse breed is named after a stud farm in Slovenia? | Lipizzaner | Andalusian | Arabian | Friesian
+2 hist | In 1991 Slovenia declared independence from which federation? | Yugoslavia | Soviet Union | Czechoslovakia | Austria-Hungary
+3 geo | What is Slovenia's highest mountain, shown on its coat of arms? | Triglav | Grossglockner | Stol | Mangart
+3 nature | Which blind cave salamander, nicknamed the "human fish", lives in Slovenia's caves? | Olm | Axolotl | Hellbender | Fire salamander
+4 sport | Slovenia's giant ski-flying hills, where world records are set, are in which valley? | Planica | Kitzbühel | Holmenkollen | Oberstdorf
+4 geo | Roughly how long is Slovenia's Adriatic coastline? | About 47 km | About 150 km | About 300 km | About 8 km
+
+## 70 Bosnia and Herzegovina
+1 land | Which rebuilt 16th-century Ottoman bridge spans the Neretva in Mostar? | Stari Most | Mehmed Paša Sokolović Bridge | Latin Bridge | Charles Bridge
+1 food | Which small grilled minced-meat fingers, served in somun flatbread, are Sarajevo's signature dish? | Ćevapi | Pierogi | Shawarma | Kofta
+1 hist | Sarajevo hosted which major international event in 1984? | Winter Olympics | Summer Olympics | FIFA World Cup | Eurovision
+2 hist | In which city was Archduke Franz Ferdinand assassinated in 1914? | Sarajevo | Mostar | Banja Luka | Belgrade
+2 hist | Which 1995 agreement, negotiated in Ohio, ended the Bosnian War? | Dayton Agreement | Oslo Accords | Camp David Accords | Treaty of Belgrade
+2 geo | Bosnia and Herzegovina's only stretch of coastline is around which town? | Neum | Kotor | Split | Bar
+3 land | Which Ottoman bridge at Višegrad inspired Ivo Andrić's Nobel-winning novel? | Mehmed Paša Sokolović Bridge | Stari Most | Arslanagić Bridge | Kozja Ćuprija
+3 pol | Bosnia has a three-member presidency representing Bosniaks, Croats and which other people? | Serbs | Albanians | Slovenes | Montenegrins
+4 hist | Which empire occupied Bosnia in 1878 and formally annexed it in 1908? | Austria-Hungary | Ottoman Empire | Russian Empire | Kingdom of Serbia
+4 pol | Alongside the Federation of Bosnia and Herzegovina, which entity makes up the country? | Republika Srpska | Herceg-Bosna | Krajina | Sandžak
+
+## 499 Montenegro
+1 lang | What does the name "Montenegro" mean? | Black Mountain | Green Valley | White River | Red Coast
+1 geo | Montenegro has a coastline on which sea? | Adriatic Sea | Black Sea | Aegean Sea | Caspian Sea
+1 econ | Although it is not in the EU, which currency does Montenegro use? | Euro | Dinar | Lek | Kuna
+2 land | Which fjord-like bay on Montenegro's coast is a UNESCO World Heritage Site? | Bay of Kotor | Bay of Biscay | Bay of Naples | Bay of Piran
+2 hist | From which country did Montenegro split by referendum in 2006? | Serbia | Croatia | Albania | Bosnia and Herzegovina
+2 land | Which Orthodox monastery is built into a sheer cliff face high above the Bjelopavlići plain? | Ostrog Monastery | Cetinje Monastery | Studenica Monastery | Rila Monastery
+3 nature | Which river canyon in Montenegro is the deepest in Europe? | Tara River Canyon | Vikos Gorge | Verdon Gorge | Rugova Canyon
+3 geo | Which town is Montenegro's historic "Old Royal Capital"? | Cetinje | Podgorica | Nikšić | Budva
+4 land | Which tiny islet near Budva, linked to the shore by a causeway, became a luxury hotel? | Sveti Stefan | Sveti Nikola | Our Lady of the Rocks | Mamula
+4 nature | Which lake, the largest in the Balkans, is shared by Montenegro and Albania? | Lake Skadar | Lake Ohrid | Lake Prespa | Lake Balaton
+
+## 807 North Macedonia
+1 people | Which Catholic nun, famous for her work in Calcutta, was born in Skopje? | Mother Teresa | Teresa of Ávila | Thérèse of Lisieux | Saint Bernadette
+1 pol | The country added "North" to its name in 2019 to settle a dispute with which neighbour? | Greece | Bulgaria | Albania | Serbia
+1 nature | Which ancient lake, shared with Albania, is one of the oldest and deepest in Europe? | Lake Ohrid | Lake Prespa | Lake Skadar | Lake Doiran
+2 land | A giant statue in central Skopje, officially "Warrior on a Horse", depicts which ancient king? | Alexander the Great | Philip II | Leonidas | Darius
+2 geo | North Macedonia is landlocked. Which of these countries does NOT border it? | Montenegro | Albania | Bulgaria | Greece
+2 food | Which roasted red-pepper relish is a beloved autumn tradition in North Macedonia? | Ajvar | Hummus | Tzatziki | Pesto
+3 pol | What was the 2018 agreement with Greece that resolved the country's naming dispute? | Prespa Agreement | Ohrid Agreement | Dayton Agreement | Skopje Accord
+3 land | Legend says the lakeside town of Ohrid once had how many churches, one for each day of the year? | 365 | 52 | 100 | 1,000
+4 hist | Which 1903 uprising against Ottoman rule is commemorated on 2 August? | Ilinden Uprising | Kresna Uprising | April Uprising | Razlovci Uprising
+4 geo | Which is North Macedonia's main river, flowing through Skopje into Greece? | Vardar | Struma | Drin | Morava
+
+## 8 Albania
+1 pol | Which creature appears in black on Albania's red flag? | Double-headed eagle | Phoenix | Lion | Wolf
+1 geo | Albania's coast lies on the Adriatic Sea and which other sea? | Ionian Sea | Aegean Sea | Black Sea | Tyrrhenian Sea
+1 land | Communist Albania built roughly 170,000 of what across its landscape? | Concrete bunkers | Statues of Lenin | Watchtowers | Radio masts
+2 people | Which 15th-century nobleman led Albanian resistance against the Ottomans for 25 years? | Skanderbeg | Ali Pasha of Ioannina | Enver Hoxha | Ismail Qemali
+2 land | Which UNESCO-listed Albanian town is known as the "City of a Thousand Windows"? | Berat | Gjirokastër | Shkodër | Durrës
+2 hist | Which communist dictator ruled Albania from 1944 until his death in 1985? | Enver Hoxha | Josip Broz Tito | Nicolae Ceaușescu | Todor Zhivkov
+3 lang | Albanians call their country Shqipëria, popularly translated as what? | Land of the Eagles | Land of Mountains | Land of the Free | Land of the Sea
+3 lang | Where does Albanian sit within the Indo-European language family? | It forms its own branch | It is a Slavic language | It is a Romance language | It is a dialect of Greek
+4 land | Which ancient city near Sarandë, inhabited since prehistoric times, is a UNESCO site? | Butrint | Apollonia | Byllis | Antigonea
+4 hist | In 1967 Albania proclaimed itself the world's first officially what? | Atheist state | Socialist republic | Neutral state | Federal republic
+
+## 498 Moldova
+1 econ | Moldova's Mileștii Mici cellars hold the Guinness record for the world's largest what? | Wine collection | Salt mine | Cheese store | Bread oven
+1 geo | Moldova lies between Romania and which other country? | Ukraine | Hungary | Bulgaria | Belarus
+1 lang | Moldova's official language is essentially the same as which language? | Romanian | Russian | Ukrainian | Hungarian
+2 pol | What is the name of the unrecognised breakaway region on Moldova's eastern bank of the Dniester? | Transnistria | Abkhazia | South Ossetia | Crimea
+2 cult | Moldovan band O-Zone had a worldwide hit in 2003 with which song? | Dragostea Din Tei | Despacito | Gangnam Style | Macarena
+2 geo | Which river forms Moldova's western border with Romania? | Prut | Dniester | Danube | Siret
+3 hist | Moldova takes its name from which historic principality, once ruled by Stephen the Great? | Moldavia | Wallachia | Transylvania | Dobruja
+3 food | What is the traditional cornmeal porridge eaten in Moldova and Romania? | Mămăligă | Couscous | Kasha | Tsampa
+4 pol | What is the capital of Gagauzia, the autonomous Turkic-speaking region in southern Moldova? | Comrat | Tiraspol | Bălți | Bender
+4 hist | In which year did Moldova declare independence from the Soviet Union? | 1991 | 1989 | 1990 | 1992
+
+## 112 Belarus
+1 geo | What is the capital of Belarus? | Minsk | Vilnius | Grodno | Kyiv
+1 nature | Which huge mammal roams Białowieża Forest on the Belarus–Poland border? | European bison | Polar bear | Moose | Elk deer
+1 food | Belarus's beloved draniki are pancakes made mainly from what? | Potatoes | Buckwheat | Beetroot | Cabbage
+2 geo | Belarus is landlocked. Which of these countries does NOT border it? | Estonia | Poland | Latvia | Lithuania
+2 land | Which fortress was the scene of a famous defence when Germany invaded the USSR in 1941? | Brest Fortress | Mir Castle | Nesvizh Castle | Peter and Paul Fortress
+2 people | Which painter of dreamlike floating figures was born near Vitebsk in 1887? | Marc Chagall | Kazimir Malevich | Wassily Kandinsky | El Lissitzky
+3 land | Which red-brick castle in Belarus is a UNESCO World Heritage Site along with Nesvizh? | Mir Castle | Trakai Castle | Malbork Castle | Bran Castle
+3 econ | Which Belarusian company builds some of the world's largest mining dump trucks? | BelAZ | KAMAZ | Caterpillar | Komatsu
+4 hist | Which medieval state, covering much of today's Belarus, used Ruthenian as a chancery language? | Grand Duchy of Lithuania | Golden Horde | Duchy of Courland | Kingdom of Hungary
+4 nature | What is the name of the vast wetland and forest region in southern Belarus? | Polesia | Masuria | Puszta | Camargue
+
+## 440 Lithuania
+1 sport | Which sport is often called Lithuania's "second religion"? | Basketball | Ice hockey | Football | Handball
+1 geo | Lithuania is the largest and southernmost of which trio of countries? | Baltic states | Nordic countries | Benelux | Visegrád Group
+1 pol | What are the colours of Lithuania's flag? | Yellow, green and red | Red, white and red | Blue, black and white | Green, white and red
+2 land | Which red-brick castle stands on an island in Lake Galvė near Vilnius? | Trakai Island Castle | Malbork Castle | Bran Castle | Turaida Castle
+2 geo | Which narrow sand spit, shared with Russia, has some of Europe's highest dunes? | Curonian Spit | Hel Peninsula | Spurn Head | Jutland Spit
+2 land | What is the pilgrimage site near Šiauliai covered with over 100,000 crosses? | Hill of Crosses | Gediminas Hill | Calvary Hill | Mount Križevac
+3 hist | In March 1990 Lithuania became the first Soviet republic to do what? | Declare independence | Join NATO | Adopt the euro | Leave the UN
+3 hist | Which 1410 battle saw Polish and Lithuanian forces crush the Teutonic Knights? | Battle of Grunwald | Battle of Vienna | Battle of Lake Peipus | Battle of Poltava
+4 lang | Lithuanian is prized by linguists for preserving many features of which reconstructed language? | Proto-Indo-European | Latin | Old Norse | Gothic
+4 hist | What was the 1989 human chain of two million people linking Vilnius, Riga and Tallinn called? | Baltic Way | Iron Curtain | Solidarity Chain | Amber Road
+
+## 428 Latvia
+1 geo | What is the capital of Latvia? | Riga | Tallinn | Vilnius | Kaunas
+1 pol | Latvia's flag has a white stripe on which distinctive colour? | Carmine red | Navy blue | Forest green | Orange
+1 geo | Latvia has a long coastline on which sea? | Baltic Sea | North Sea | Black Sea | White Sea
+2 land | Riga has one of the world's greatest concentrations of buildings in which style? | Art Nouveau | Brutalism | Baroque | Gothic Revival
+2 cult | Latvia's huge Song and Dance Festival, with tens of thousands of singers, is held about how often? | Every five years | Every year | Every two years | Every ten years
+2 food | What is the name of Latvia's famous black herbal liqueur? | Riga Black Balsam | Becherovka | Jägermeister | Unicum
+3 geo | What is Latvia's longest river, which flows through Riga? | Daugava | Gauja | Neman | Venta
+3 land | Which Gauja valley town, home to Turaida Castle, is nicknamed the "Switzerland of Latvia"? | Sigulda | Jūrmala | Kuldīga | Ventspils
+4 nature | The Ventas Rumba at Kuldīga is said to be Europe's widest what? | Waterfall | River delta | Sand dune | Canyon
+4 hist | Which crusading order controlled much of Latvia in the Middle Ages? | Livonian Order | Knights Templar | Order of Calatrava | Knights Hospitaller
+
+## 233 Estonia
+1 econ | Which internet-calling software was developed by Estonian engineers? | Skype | Zoom | WhatsApp | Viber
+1 geo | Tallinn lies across the Gulf of Finland from which capital? | Helsinki | Stockholm | Riga | Oslo
+1 pol | Estonia is famous for being one of the world's most advanced what? | Digital societies | Oil exporters | Space powers | Car manufacturers
+2 hist | What name is given to Estonia's 1987–91 independence movement, built around mass singing? | Singing Revolution | Velvet Revolution | Carnation Revolution | Orange Revolution
+2 pol | What is the name of Estonia's digital ID that lets foreigners run companies online? | e-Residency | Global Pass | Digital Visa | Cyber Citizenship
+2 geo | What is Estonia's largest island? | Saaremaa | Hiiumaa | Gotland | Muhu
+3 land | On which Tallinn hill do the castle and the Tall Hermann tower stand? | Toompea | Gediminas Hill | Kalemegdan | Wawel Hill
+3 cult | What is the name of Estonia's national epic? | Kalevipoeg | Kalevala | Lāčplēsis | Edda
+4 econ | In 2005 Estonia became the first country to allow what nationwide? | Online voting in elections | Bitcoin as legal tender | Free public transport | Paperless tax returns
+4 geo | What is the highest point in Estonia and the Baltic states? | Suur Munamägi | Gaiziņkalns | Aukštojas Hill | Rysy
