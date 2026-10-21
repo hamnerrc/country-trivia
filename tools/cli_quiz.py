@@ -4,7 +4,7 @@ from pathlib import Path
 
 
 def play_quiz():
-    file_path = Path("questions.json")
+    file_path = Path(__file__).resolve().parent.parent / "data" / "questions.json"
 
     if not file_path.exists():
         print("Error: questions.json not found. Run your generator script first!")
@@ -36,7 +36,7 @@ def play_quiz():
         country, q_data = random.choice(all_questions)
 
         print(f"COUNTRY: {country}")
-        print(f"QUESTION: {q_data['q']}")
+        print(f"QUESTION ({q_data.get('difficulty', '?')}/4): {q_data['q']}")
         for i, choice in enumerate(q_data["choices"]):
             print(f"  {i}) {choice}")
 
