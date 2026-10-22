@@ -4,10 +4,11 @@ Build data/questions.json from the hand-written trivia sources in trivia/*.txt.
 Source format (one file per region):
 
     ## 643 Russia
-    1 geo | Question text? | Correct answer | Wrong 1 | Wrong 2 | Wrong 3
+    1 geo | Question text? | Correct answer | Wrong 1 | Wrong 2 | Wrong 3 | Optional fun fact.
 
   - "## <id> <name>" starts a country (id = ISO 3166-1 numeric, see data/countries.json)
-  - each question line: <difficulty> <category> | question | correct | 3 wrong answers
+  - each question line: <difficulty> <category> | question | correct | 3 wrong answers | fact
+    (the fact is optional; players see it after answering)
   - the correct answer is always written first; the build shuffles choices
     deterministically so the output is stable between builds
   - lines starting with "#" (single) are comments
@@ -68,9 +69,10 @@ def parse_file(path, errors):
             errors.append(f"{where}: question before any country header")
             continue
         parts = [p.strip() for p in line.split("|")]
-        if len(parts) != 6:
-            errors.append(f"{where}: expected 6 '|' fields, got {len(parts)}")
+        if len(parts) not in (6, 7):
+            errors.append(f"{where}: expected 6 or 7 '|' fields, got {len(parts)}")
             continue
+        fact = parts.pop() if len(parts) == 7 else ""
         meta, q, correct, *wrong = parts
         try:
             diff, cat = meta.split()
@@ -86,7 +88,7 @@ def parse_file(path, errors):
         if len({c.lower() for c in choices}) != 4 or not all(choices):
             errors.append(f"{where}: choices must be 4 distinct non-empty strings")
         countries[current]["questions"].append(
-            {"q": q, "correct": correct, "wrong": wrong, "difficulty": diff, "category": cat}
+            {"q": q, "correct": correct, "wrong": wrong, "difficulty": diff, "category": cat, "fact": fact}
         )
     return countries
 
@@ -143,7 +145,8 @@ def main():
 
     total = sum(len(d["questions"]) for d in bank.values())
     by_diff = {d: sum(q["difficulty"] == d for v in bank.values() for q in v["questions"]) for d in (1, 2, 3, 4)}
-    print(f"{len(bank)}/{len(known)} countries, {total} questions, by difficulty {by_diff}")
+    facts = sum(bool(q["fact"]) for v in bank.values() for q in v["questions"])
+    print(f"{len(bank)}/{len(known)} countries, {total} questions, by difficulty {by_diff}, {facts} with facts")
 
     if errors:
         sys.exit(1)
@@ -156,10 +159,11 @@ def main():
         questions = []
         for q in sorted(data["questions"], key=lambda q: q["difficulty"]):
             choices, answer = shuffled(q)
-            questions.append(
-                {"q": q["q"], "choices": choices, "answer": answer,
-                 "difficulty": q["difficulty"], "category": q["category"]}
-            )
+            out_q = {"q": q["q"], "choices": choices, "answer": answer,
+                     "difficulty": q["difficulty"], "category": q["category"]}
+            if q["fact"]:
+                out_q["fact"] = q["fact"]
+            questions.append(out_q)
         out[cid] = {"name": data["name"], "questions": questions}
     OUT_FILE.write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"wrote {OUT_FILE.relative_to(ROOT)}")

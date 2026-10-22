@@ -1,157 +1,157 @@
 # South and Central Asia
 
 ## 356 India
-1 land | Which white marble mausoleum in Agra was built by Shah Jahan for his wife? | Taj Mahal | Red Fort | Qutub Minar | Humayun's Tomb
-1 sport | Which bat-and-ball sport is by far India's most popular? | Cricket | Field hockey | Kabaddi | Badminton
-1 people | Which leader of India's independence movement championed non-violent resistance? | Mahatma Gandhi | Jawaharlal Nehru | Subhas Chandra Bose | B. R. Ambedkar
-2 geo | Which river, sacred to Hindus, flows past the holy city of Varanasi? | Ganges | Indus | Brahmaputra | Godavari
-2 cult | Mumbai's Hindi-language film industry is popularly known as what? | Bollywood | Tollywood | Kollywood | Nollywood
-2 hist | In which year did India gain independence from Britain? | 1947 | 1950 | 1919 | 1962
-3 econ | Which Indian state, crossed by the Brahmaputra, gives its name to a strong black tea? | Assam | Kerala | Punjab | Goa
-3 nature | Which forest in Gujarat is the last wild home of the Asiatic lion? | Gir Forest | Sundarbans | Kaziranga | Ranthambore
-4 econ | Which Indian mission made the first landing near the Moon's south pole in 2023? | Chandrayaan-3 | Mangalyaan | Gaganyaan | Aditya-L1
-4 geo | Which village in Meghalaya is often cited as the wettest inhabited place on Earth? | Mawsynram | Shillong | Leh | Jaisalmer
+1 land | Which white marble mausoleum in Agra was built by Shah Jahan for his wife? | Taj Mahal | Red Fort | Qutub Minar | Humayun's Tomb | The Taj Mahal took about 20 years and 20,000 workers to build.
+1 sport | Which bat-and-ball sport is by far India's most popular? | Cricket | Field hockey | Kabaddi | Badminton | India's cricket matches regularly draw TV audiences in the hundreds of millions.
+1 people | Which leader of India's independence movement championed non-violent resistance? | Mahatma Gandhi | Jawaharlal Nehru | Subhas Chandra Bose | B. R. Ambedkar | Gandhi's 1930 Salt March covered about 385 km.
+2 geo | Which river, sacred to Hindus, flows past the holy city of Varanasi? | Ganges | Indus | Brahmaputra | Godavari | Hindus believe bathing in the Ganges washes away sins.
+2 cult | Mumbai's Hindi-language film industry is popularly known as what? | Bollywood | Tollywood | Kollywood | Nollywood | Bollywood releases more films each year than Hollywood.
+2 hist | In which year did India gain independence from Britain? | 1947 | 1950 | 1919 | 1962 | Independence came at midnight on 15 August 1947.
+3 econ | Which Indian state, crossed by the Brahmaputra, gives its name to a strong black tea? | Assam | Kerala | Punjab | Goa | Assam has one of the largest tea-growing areas in the world.
+3 nature | Which forest in Gujarat is the last wild home of the Asiatic lion? | Gir Forest | Sundarbans | Kaziranga | Ranthambore | The Asiatic lion population has grown from about 20 in the early 1900s to over 600.
+4 econ | Which Indian mission made the first landing near the Moon's south pole in 2023? | Chandrayaan-3 | Mangalyaan | Gaganyaan | Aditya-L1 | India became the fourth country to land on the Moon.
+4 geo | Which village in Meghalaya is often cited as the wettest inhabited place on Earth? | Mawsynram | Shillong | Leh | Jaisalmer | Mawsynram gets about 11,800 mm of rain a year.
 
 ## 586 Pakistan
-1 geo | What is the world's second-highest mountain, on the Pakistan–China border? | K2 | Nanga Parbat | Kangchenjunga | Broad Peak
-1 sport | Which captain led Pakistan to the 1992 Cricket World Cup title and later became prime minister? | Imran Khan | Wasim Akram | Javed Miandad | Inzamam-ul-Haq
-1 geo | Which great river runs the length of Pakistan to the Arabian Sea? | Indus | Ganges | Jhelum | Sutlej
-2 people | Which Pakistani education activist became the youngest Nobel Peace Prize laureate in 2014? | Malala Yousafzai | Benazir Bhutto | Asma Jahangir | Abdul Sattar Edhi
-2 hist | Which Bronze Age city of the Indus Valley Civilisation in Sindh is a UNESCO World Heritage Site? | Mohenjo-daro | Harappa | Taxila | Lothal
-2 people | Who is honoured as Quaid-e-Azam ("Great Leader"), the founder of Pakistan? | Muhammad Ali Jinnah | Liaquat Ali Khan | Allama Iqbal | Ayub Khan
-3 land | Which vast mosque in Islamabad, designed to resemble a Bedouin tent, was named after a Saudi king? | Faisal Mosque | Badshahi Mosque | Wazir Khan Mosque | Shah Jahan Mosque
-3 econ | Most of the world's pink "Himalayan" salt comes from which mine in Pakistan's Punjab? | Khewra | Wieliczka | Salar de Uyuni | Hallstatt
-4 geo | Which highway, one of the highest paved international roads, links Pakistan with China? | Karakoram Highway | Grand Trunk Road | Khyber Highway | Pamir Highway
-4 geo | What is the name of the 1893 boundary that forms Pakistan's border with Afghanistan? | Durand Line | Radcliffe Line | McMahon Line | Line of Control
+1 geo | What is the world's second-highest mountain, on the Pakistan–China border? | K2 | Nanga Parbat | Kangchenjunga | Broad Peak | K2 is 8,611 metres tall and much harder to climb than Everest.
+1 sport | Which captain led Pakistan to the 1992 Cricket World Cup title and later became prime minister? | Imran Khan | Wasim Akram | Javed Miandad | Inzamam-ul-Haq | Imran Khan was prime minister from 2018 to 2022.
+1 geo | Which great river runs the length of Pakistan to the Arabian Sea? | Indus | Ganges | Jhelum | Sutlej | The Indus is about 3,180 km long.
+2 people | Which Pakistani education activist became the youngest Nobel Peace Prize laureate in 2014? | Malala Yousafzai | Benazir Bhutto | Asma Jahangir | Abdul Sattar Edhi | Malala was 17 when she won the prize.
+2 hist | Which Bronze Age city of the Indus Valley Civilisation in Sindh is a UNESCO World Heritage Site? | Mohenjo-daro | Harappa | Taxila | Lothal | Mohenjo-daro had planned streets and drains about 4,500 years ago.
+2 people | Who is honoured as Quaid-e-Azam ("Great Leader"), the founder of Pakistan? | Muhammad Ali Jinnah | Liaquat Ali Khan | Allama Iqbal | Ayub Khan | Jinnah's birthday, 25 December, is a public holiday in Pakistan.
+3 land | Which vast mosque in Islamabad, designed to resemble a Bedouin tent, was named after a Saudi king? | Faisal Mosque | Badshahi Mosque | Wazir Khan Mosque | Shah Jahan Mosque | The Faisal Mosque can hold about 100,000 worshippers.
+3 econ | Most of the world's pink "Himalayan" salt comes from which mine in Pakistan's Punjab? | Khewra | Wieliczka | Salar de Uyuni | Hallstatt | Khewra is one of the oldest and largest salt mines in the world.
+4 geo | Which highway, one of the highest paved international roads, links Pakistan with China? | Karakoram Highway | Grand Trunk Road | Khyber Highway | Pamir Highway | The highway reaches about 4,700 metres at the Khunjerab Pass.
+4 geo | What is the name of the 1893 boundary that forms Pakistan's border with Afghanistan? | Durand Line | Radcliffe Line | McMahon Line | Line of Control | The line was named after British diplomat Sir Mortimer Durand.
 
 ## 50 Bangladesh
-1 nature | Which striped big cat is the top predator of Bangladesh's mangrove forests? | Bengal tiger | Leopard | Lion | Jaguar
-1 geo | Bangladesh is almost entirely surrounded by which country? | India | Myanmar | China | Pakistan
-1 lang | What is the official language of Bangladesh? | Bengali (Bangla) | Urdu | Hindi | Punjabi
-2 hist | From which country did Bangladesh win independence in 1971? | Pakistan | India | United Kingdom | Myanmar
-2 econ | Bangladesh is one of the world's largest exporters of what? | Ready-made clothing | Crude oil | Coffee | Cars
-2 nature | What is the world's largest mangrove forest, shared by Bangladesh and India? | Sundarbans | Everglades | Bhitarkanika | Pichavaram
-3 people | Which Bangladeshi economist won the 2006 Nobel Peace Prize for pioneering microcredit? | Muhammad Yunus | Amartya Sen | Fazle Hasan Abed | Sheikh Mujibur Rahman
-3 geo | Cox's Bazar in Bangladesh is famous for one of the world's longest what? | Natural sea beaches | Bridges | Waterfalls | Sea walls
-4 hist | UNESCO's International Mother Language Day, 21 February, honours protesters from which 1952 movement? | Bengali Language Movement | Non-Cooperation Movement | Quit India Movement | Six-Point Movement
-4 econ | Which plant fibre, the "golden fibre", was historically Bangladesh's leading export? | Jute | Cotton | Silk | Hemp
+1 nature | Which striped big cat is the top predator of Bangladesh's mangrove forests? | Bengal tiger | Leopard | Lion | Jaguar | The Sundarbans tigers are known to swim between islands.
+1 geo | Bangladesh is almost entirely surrounded by which country? | India | Myanmar | China | Pakistan | Bangladesh also shares a short border with Myanmar.
+1 lang | What is the official language of Bangladesh? | Bengali (Bangla) | Urdu | Hindi | Punjabi | Bangla is spoken by about 230 million people worldwide.
+2 hist | From which country did Bangladesh win independence in 1971? | Pakistan | India | United Kingdom | Myanmar | Bangladesh was East Pakistan before independence.
+2 econ | Bangladesh is one of the world's largest exporters of what? | Ready-made clothing | Crude oil | Coffee | Cars | Clothing makes up over 80% of the country's exports.
+2 nature | What is the world's largest mangrove forest, shared by Bangladesh and India? | Sundarbans | Everglades | Bhitarkanika | Pichavaram | The Sundarbans cover about 10,000 km².
+3 people | Which Bangladeshi economist won the 2006 Nobel Peace Prize for pioneering microcredit? | Muhammad Yunus | Amartya Sen | Fazle Hasan Abed | Sheikh Mujibur Rahman | Yunus founded the Grameen Bank in 1983.
+3 geo | Cox's Bazar in Bangladesh is famous for one of the world's longest what? | Natural sea beaches | Bridges | Waterfalls | Sea walls | Cox's Bazar beach is about 120 km long.
+4 hist | UNESCO's International Mother Language Day, 21 February, honours protesters from which 1952 movement? | Bengali Language Movement | Non-Cooperation Movement | Quit India Movement | Six-Point Movement | Students were killed in Dhaka on 21 February 1952 while demanding recognition for Bengali.
+4 econ | Which plant fibre, the "golden fibre", was historically Bangladesh's leading export? | Jute | Cotton | Silk | Hemp | Jute is used to make sacks, rope and carpets.
 
 ## 524 Nepal
-1 geo | What is the world's highest mountain, on Nepal's border with China? | Mount Everest | K2 | Kangchenjunga | Lhotse
-1 people | Who, according to tradition, was born at Lumbini in Nepal around the 6th century BC? | Siddhartha Gautama (the Buddha) | Guru Rinpoche | Emperor Ashoka | Milarepa
-1 pol | What makes Nepal's national flag unique among countries? | It is not rectangular | It has no colours | It shows a map | It is circular
-2 people | Which Sherpa reached the summit of Everest with Edmund Hillary in 1953? | Tenzing Norgay | Ang Rita | Apa Sherpa | Pemba Dorje
-2 cult | Which Nepali soldiers, serving in the British and Indian armies, are famous for their curved kukri knives? | Gurkhas | Sikhs | Sherpas | Rajputs
-2 geo | What is the capital of Nepal? | Kathmandu | Pokhara | Lalitpur | Thimphu
-3 cult | What is the title of the young girl worshipped as a "living goddess" in Kathmandu? | Kumari | Devi | Lakshmi | Tara
-3 land | Which hilltop stupa in Kathmandu is nicknamed the "Monkey Temple"? | Swayambhunath | Boudhanath | Pashupatinath | Changu Narayan
-4 geo | Nepal's time zone is one of the few offset from UTC by how much? | 5 hours 45 minutes | 5 hours 30 minutes | 6 hours 15 minutes | 4 hours 45 minutes
-4 hist | In which year did Nepal abolish its monarchy and become a republic? | 2008 | 1990 | 2001 | 2015
+1 geo | What is the world's highest mountain, on Nepal's border with China? | Mount Everest | K2 | Kangchenjunga | Lhotse | Everest is 8,849 metres tall.
+1 people | Who, according to tradition, was born at Lumbini in Nepal around the 6th century BC? | Siddhartha Gautama (the Buddha) | Guru Rinpoche | Emperor Ashoka | Milarepa | Lumbini is a UNESCO World Heritage Site.
+1 pol | What makes Nepal's national flag unique among countries? | It is not rectangular | It has no colours | It shows a map | It is circular | The flag is two stacked triangles.
+2 people | Which Sherpa reached the summit of Everest with Edmund Hillary in 1953? | Tenzing Norgay | Ang Rita | Apa Sherpa | Pemba Dorje | Tenzing Norgay climbed Everest on 29 May 1953.
+2 cult | Which Nepali soldiers, serving in the British and Indian armies, are famous for their curved kukri knives? | Gurkhas | Sikhs | Sherpas | Rajputs | The Gurkha motto is "Better to die than be a coward."
+2 geo | What is the capital of Nepal? | Kathmandu | Pokhara | Lalitpur | Thimphu | Kathmandu Valley has seven UNESCO-listed monument zones.
+3 cult | What is the title of the young girl worshipped as a "living goddess" in Kathmandu? | Kumari | Devi | Lakshmi | Tara | The Kumari is chosen as a young girl and serves until puberty.
+3 land | Which hilltop stupa in Kathmandu is nicknamed the "Monkey Temple"? | Swayambhunath | Boudhanath | Pashupatinath | Changu Narayan | Hundreds of monkeys live around the stupa.
+4 geo | Nepal's time zone is one of the few offset from UTC by how much? | 5 hours 45 minutes | 5 hours 30 minutes | 6 hours 15 minutes | 4 hours 45 minutes | Nepal Standard Time was set to match the meridian over Mount Gaurishankar.
+4 hist | In which year did Nepal abolish its monarchy and become a republic? | 2008 | 1990 | 2001 | 2015 | King Gyanendra was the last monarch.
 
 ## 64 Bhutan
-1 pol | Bhutan famously measures national progress by what, rather than GDP alone? | Gross National Happiness | Human Development Index | Gross Domestic Wellbeing | National Smile Index
-1 geo | Bhutan lies in the eastern Himalayas between India and which other country? | China | Nepal | Bangladesh | Myanmar
-1 pol | Which mythical creature appears on Bhutan's flag? | Dragon | Phoenix | Snow lion | Garuda
-2 land | What is the name of the monastery that clings to a cliff 900 m above the Paro valley? | Tiger's Nest (Paro Taktsang) | Punakha Dzong | Potala Palace | Tengboche
-2 geo | What is the capital of Bhutan? | Thimphu | Paro | Punakha | Kathmandu
-2 nature | Bhutan was the first country to be what, absorbing more CO₂ than it emits? | Carbon negative | Plastic free | Car free | Nuclear free
-3 sport | What is Bhutan's national sport? | Archery | Polo | Yak racing | Wrestling
-3 lang | What does "Druk Yul", the Bhutanese name for their country, mean? | Land of the Thunder Dragon | Land of Snow | Land of the Gods | Land of Peace
-4 cult | What is the knee-length robe traditionally worn by Bhutanese men? | Gho | Kira | Chuba | Lungi
-4 hist | In 2004 Bhutan became the first country to ban the sale of what? | Tobacco | Plastic bags | Televisions | Alcohol
+1 pol | Bhutan famously measures national progress by what, rather than GDP alone? | Gross National Happiness | Human Development Index | Gross Domestic Wellbeing | National Smile Index | The idea came from the fourth king, Jigme Singye Wangchuck, in the 1970s.
+1 geo | Bhutan lies in the eastern Himalayas between India and which other country? | China | Nepal | Bangladesh | Myanmar | Bhutan is about the size of Switzerland.
+1 pol | Which mythical creature appears on Bhutan's flag? | Dragon | Phoenix | Snow lion | Garuda | The white dragon is called Druk.
+2 land | What is the name of the monastery that clings to a cliff 900 m above the Paro valley? | Tiger's Nest (Paro Taktsang) | Punakha Dzong | Potala Palace | Tengboche | Legend says Guru Rinpoche flew there on the back of a tigress.
+2 geo | What is the capital of Bhutan? | Thimphu | Paro | Punakha | Kathmandu | Thimphu has no traffic lights; police direct traffic by hand.
+2 nature | Bhutan was the first country to be what, absorbing more CO₂ than it emits? | Carbon negative | Plastic free | Car free | Nuclear free | Over 70% of Bhutan is covered by forest.
+3 sport | What is Bhutan's national sport? | Archery | Polo | Yak racing | Wrestling | Archery contests are accompanied by singing and dancing.
+3 lang | What does "Druk Yul", the Bhutanese name for their country, mean? | Land of the Thunder Dragon | Land of Snow | Land of the Gods | Land of Peace | Bhutanese call themselves Drukpa.
+4 cult | What is the knee-length robe traditionally worn by Bhutanese men? | Gho | Kira | Chuba | Lungi | Women wear an ankle-length dress called a kira.
+4 hist | In 2004 Bhutan became the first country to ban the sale of what? | Tobacco | Plastic bags | Televisions | Alcohol | Bhutan also limits tourism with a daily fee.
 
 ## 144 Sri Lanka
-1 econ | Sri Lanka is famous for which drink, still sold under the island's old name? | Tea | Coffee | Cocoa | Rum
-1 hist | What was Sri Lanka's official name until 1972? | Ceylon | Siam | Formosa | Burma
-1 geo | In which ocean does the island of Sri Lanka lie? | Indian Ocean | Pacific Ocean | Atlantic Ocean | Southern Ocean
-2 land | Which ancient rock fortress rises 200 m from the jungle, crowned with palace ruins? | Sigiriya | Dambulla | Polonnaruwa | Mihintale
-2 people | Which Sri Lankan became the world's first female prime minister, in 1960? | Sirimavo Bandaranaike | Indira Gandhi | Golda Meir | Chandrika Kumaratunga
-2 land | Which temple in Kandy holds a relic said to be the Buddha's tooth? | Temple of the Tooth (Sri Dalada Maligawa) | Temple of the Sacred Bo | Golden Temple | Kelaniya Temple
-3 land | Which mountain's summit "footprint" is sacred to Buddhists, Hindus, Muslims and Christians? | Adam's Peak (Sri Pada) | Pidurutalagala | Knuckles Peak | Horton Plains
-3 sport | Which Sri Lankan spinner holds the record for the most wickets in Test cricket? | Muttiah Muralitharan | Shane Warne | Rangana Herath | Chaminda Vaas
-4 geo | What is the chain of limestone shoals linking Sri Lanka to India called? | Adam's Bridge | Palk Bridge | Lanka Isthmus | Mannar Link
-4 econ | Which spice, made from the inner bark of a tree, is native to Sri Lanka? | Cinnamon | Nutmeg | Cloves | Cardamom
+1 econ | Sri Lanka is famous for which drink, still sold under the island's old name? | Tea | Coffee | Cocoa | Rum | Ceylon tea is grown mainly in the central highlands.
+1 hist | What was Sri Lanka's official name until 1972? | Ceylon | Siam | Formosa | Burma | The name Sri Lanka means "resplendent island".
+1 geo | In which ocean does the island of Sri Lanka lie? | Indian Ocean | Pacific Ocean | Atlantic Ocean | Southern Ocean | Sri Lanka is separated from India by the Palk Strait.
+2 land | Which ancient rock fortress rises 200 m from the jungle, crowned with palace ruins? | Sigiriya | Dambulla | Polonnaruwa | Mihintale | Sigiriya's walls are decorated with ancient frescoes of women.
+2 people | Which Sri Lankan became the world's first female prime minister, in 1960? | Sirimavo Bandaranaike | Indira Gandhi | Golda Meir | Chandrika Kumaratunga | Bandaranaike served three terms as prime minister.
+2 land | Which temple in Kandy holds a relic said to be the Buddha's tooth? | Temple of the Tooth (Sri Dalada Maligawa) | Temple of the Sacred Bo | Golden Temple | Kelaniya Temple | Kandy holds the Esala Perahera festival with decorated elephants.
+3 land | Which mountain's summit "footprint" is sacred to Buddhists, Hindus, Muslims and Christians? | Adam's Peak (Sri Pada) | Pidurutalagala | Knuckles Peak | Horton Plains | Adam's Peak is about 2,243 metres high.
+3 sport | Which Sri Lankan spinner holds the record for the most wickets in Test cricket? | Muttiah Muralitharan | Shane Warne | Rangana Herath | Chaminda Vaas | Muralitharan took exactly 800 Test wickets.
+4 geo | What is the chain of limestone shoals linking Sri Lanka to India called? | Adam's Bridge | Palk Bridge | Lanka Isthmus | Mannar Link | Hindu legend says Rama's army built the bridge.
+4 econ | Which spice, made from the inner bark of a tree, is native to Sri Lanka? | Cinnamon | Nutmeg | Cloves | Cardamom | Sri Lanka produces most of the world's "true" cinnamon.
 
 ## 462 Maldives
-1 geo | The Maldives is the world's lowest-lying country. Roughly what is its average height above sea level? | About 1.5 metres | About 10 metres | About 25 metres | About 50 metres
-1 econ | What is the Maldives' largest industry? | Tourism | Oil | Manufacturing | Mining
-1 geo | The Maldives' islands are grouped into ring-shaped coral reef formations called what? | Atolls | Fjords | Deltas | Moraines
-2 geo | What is the capital of the Maldives, one of the most densely populated cities on Earth? | Malé | Addu City | Hulhumalé | Colombo
-2 pol | In 2009 the Maldivian cabinet held a meeting where, to highlight the threat of climate change? | Underwater | On a glacier | In a hot-air balloon | On a moving ship
-2 pol | What is the state religion of the Maldives? | Islam | Buddhism | Hinduism | Christianity
-3 nature | Which huge plankton-eating fish draws divers to the Maldives all year round? | Whale shark | Great white shark | Hammerhead shark | Tiger shark
-3 hist | From which country did the Maldives gain full independence in 1965? | United Kingdom | Portugal | Netherlands | India
-4 lang | The English word "atoll" comes from which language? | Dhivehi | Hawaiian | Malay | Arabic
-4 nature | What causes some Maldivian beaches to glow electric blue at night? | Bioluminescent plankton | Phosphorescent sand | Reflected aurora | Volcanic gases
+1 geo | The Maldives is the world's lowest-lying country. Roughly what is its average height above sea level? | About 1.5 metres | About 10 metres | About 25 metres | About 50 metres | The highest natural point is only about 2.4 metres above sea level.
+1 econ | What is the Maldives' largest industry? | Tourism | Oil | Manufacturing | Mining | Many resorts take up an entire island.
+1 geo | The Maldives' islands are grouped into ring-shaped coral reef formations called what? | Atolls | Fjords | Deltas | Moraines | The Maldives has 26 natural atolls.
+2 geo | What is the capital of the Maldives, one of the most densely populated cities on Earth? | Malé | Addu City | Hulhumalé | Colombo | Malé covers only about 9 km².
+2 pol | In 2009 the Maldivian cabinet held a meeting where, to highlight the threat of climate change? | Underwater | On a glacier | In a hot-air balloon | On a moving ship | Ministers wore scuba gear and signed a document calling for cuts in emissions.
+2 pol | What is the state religion of the Maldives? | Islam | Buddhism | Hinduism | Christianity | Citizenship is only granted to Muslims under the constitution.
+3 nature | Which huge plankton-eating fish draws divers to the Maldives all year round? | Whale shark | Great white shark | Hammerhead shark | Tiger shark | Whale sharks are often seen around South Ari Atoll.
+3 hist | From which country did the Maldives gain full independence in 1965? | United Kingdom | Portugal | Netherlands | India | The Maldives was a British protectorate.
+4 lang | The English word "atoll" comes from which language? | Dhivehi | Hawaiian | Malay | Arabic | Dhivehi is the language of the Maldives.
+4 nature | What causes some Maldivian beaches to glow electric blue at night? | Bioluminescent plankton | Phosphorescent sand | Reflected aurora | Volcanic gases | The glow is caused by tiny creatures disturbed by waves.
 
 ## 4 Afghanistan
-1 geo | Which mountain range dominates central and northeastern Afghanistan? | Hindu Kush | Himalayas | Zagros | Caucasus
-1 econ | Afghanistan has been the world's main source of which deep-blue gemstone for over 6,000 years? | Lapis lazuli | Sapphire | Turquoise | Emerald
-1 sport | Which horseback sport, played with a goat carcass, is Afghanistan's national sport? | Buzkashi | Polo | Kabaddi | Lacrosse
-2 hist | Which giant 6th-century statues carved into a valley cliff were destroyed in 2001? | Buddhas of Bamiyan | Colossi of Herat | Lions of Balkh | Kings of Kandahar
-2 geo | Which famous mountain pass links Afghanistan with Pakistan? | Khyber Pass | Wakhan Pass | Salang Pass | Bolan Pass
-2 food | Which rice dish with carrots and raisins is Afghanistan's national dish? | Kabuli palaw | Biryani | Mansaf | Kabsa
-3 lang | What are Afghanistan's two main official languages? | Pashto and Dari | Urdu and Pashto | Persian and Arabic | Dari and Uzbek
-3 geo | What is the narrow strip of Afghan territory that reaches to China called? | Wakhan Corridor | Durand Strip | Pamir Gap | Panjshir Finger
-4 land | Which chain of deep-blue lakes in Bamiyan forms Afghanistan's first national park? | Band-e Amir | Kol-e Shiwa | Lake Sarez | Qargha
-4 hist | What name is given to the 19th-century rivalry between Britain and Russia, played out partly in Afghanistan? | The Great Game | The Cold War | The Eastern Question | The Scramble for Asia
+1 geo | Which mountain range dominates central and northeastern Afghanistan? | Hindu Kush | Himalayas | Zagros | Caucasus | The Hindu Kush has peaks over 7,000 metres.
+1 econ | Afghanistan has been the world's main source of which deep-blue gemstone for over 6,000 years? | Lapis lazuli | Sapphire | Turquoise | Emerald | Lapis lazuli from Afghanistan was used in Tutankhamun's mask.
+1 sport | Which horseback sport, played with a goat carcass, is Afghanistan's national sport? | Buzkashi | Polo | Kabaddi | Lacrosse | Buzkashi means "goat grabbing".
+2 hist | Which giant 6th-century statues carved into a valley cliff were destroyed in 2001? | Buddhas of Bamiyan | Colossi of Herat | Lions of Balkh | Kings of Kandahar | The larger Buddha was about 55 metres tall.
+2 geo | Which famous mountain pass links Afghanistan with Pakistan? | Khyber Pass | Wakhan Pass | Salang Pass | Bolan Pass | The Khyber Pass is about 53 km long.
+2 food | Which rice dish with carrots and raisins is Afghanistan's national dish? | Kabuli palaw | Biryani | Mansaf | Kabsa | Kabuli palaw is often topped with lamb.
+3 lang | What are Afghanistan's two main official languages? | Pashto and Dari | Urdu and Pashto | Persian and Arabic | Dari and Uzbek | Both languages use the Arabic script.
+3 geo | What is the narrow strip of Afghan territory that reaches to China called? | Wakhan Corridor | Durand Strip | Pamir Gap | Panjshir Finger | The Wakhan Corridor is about 350 km long.
+4 land | Which chain of deep-blue lakes in Bamiyan forms Afghanistan's first national park? | Band-e Amir | Kol-e Shiwa | Lake Sarez | Qargha | Band-e Amir's lakes are separated by natural travertine dams.
+4 hist | What name is given to the 19th-century rivalry between Britain and Russia, played out partly in Afghanistan? | The Great Game | The Cold War | The Eastern Question | The Scramble for Asia | Rudyard Kipling made the term popular in his novel "Kim".
 
 ## 398 Kazakhstan
-1 geo | Kazakhstan is the world's largest country of which kind? | Landlocked | Island | Desert | Equatorial
-1 econ | Which spaceport in Kazakhstan launched both Sputnik and Yuri Gagarin? | Baikonur Cosmodrome | Plesetsk Cosmodrome | Vostochny Cosmodrome | Guiana Space Centre
-1 cult | Which fictional Kazakh journalist was played by Sacha Baron Cohen in a 2006 film? | Borat | Ali G | Brüno | Admiral General Aladeen
-2 nature | Kazakhstan's mountains near Almaty are thought to be the original home of which fruit? | Apple | Pear | Cherry | Grape
-2 geo | Which city replaced Almaty as Kazakhstan's capital in 1997? | Astana | Shymkent | Karaganda | Aktobe
-2 nature | Which inland sea, shared with Uzbekistan, shrank dramatically because of Soviet irrigation projects? | Aral Sea | Caspian Sea | Lake Balkhash | Dead Sea
-3 nature | Which large Kazakh lake is fresh in its western half and salty in its eastern half? | Lake Balkhash | Issyk-Kul | Aral Sea | Lake Zaysan
-3 hist | Which Soviet site in Kazakhstan hosted over 450 nuclear weapons tests? | Semipalatinsk Test Site | Novaya Zemlya | Kapustin Yar | Totskoye
-4 food | What is Kazakhstan's national dish of boiled meat over flat noodles, meaning "five fingers"? | Beshbarmak | Plov | Manti | Lagman
-4 land | What is the giant tilted tent-shaped shopping centre in Astana called? | Khan Shatyr | Bayterek | Nur Alem | Ak Orda
+1 geo | Kazakhstan is the world's largest country of which kind? | Landlocked | Island | Desert | Equatorial | Kazakhstan is the ninth-largest country in the world.
+1 econ | Which spaceport in Kazakhstan launched both Sputnik and Yuri Gagarin? | Baikonur Cosmodrome | Plesetsk Cosmodrome | Vostochny Cosmodrome | Guiana Space Centre | Russia rents Baikonur from Kazakhstan.
+1 cult | Which fictional Kazakh journalist was played by Sacha Baron Cohen in a 2006 film? | Borat | Ali G | Brüno | Admiral General Aladeen | The film caused controversy in Kazakhstan, which later used its catchphrase in tourism ads.
+2 nature | Kazakhstan's mountains near Almaty are thought to be the original home of which fruit? | Apple | Pear | Cherry | Grape | Almaty's name means "rich with apples".
+2 geo | Which city replaced Almaty as Kazakhstan's capital in 1997? | Astana | Shymkent | Karaganda | Aktobe | Astana has been renamed several times, including Nur-Sultan from 2019 to 2022.
+2 nature | Which inland sea, shared with Uzbekistan, shrank dramatically because of Soviet irrigation projects? | Aral Sea | Caspian Sea | Lake Balkhash | Dead Sea | The Aral Sea was once the fourth-largest lake in the world.
+3 nature | Which large Kazakh lake is fresh in its western half and salty in its eastern half? | Lake Balkhash | Issyk-Kul | Aral Sea | Lake Zaysan | A narrow strait divides the lake's two halves.
+3 hist | Which Soviet site in Kazakhstan hosted over 450 nuclear weapons tests? | Semipalatinsk Test Site | Novaya Zemlya | Kapustin Yar | Totskoye | The site closed in 1991.
+4 food | What is Kazakhstan's national dish of boiled meat over flat noodles, meaning "five fingers"? | Beshbarmak | Plov | Manti | Lagman | Beshbarmak is traditionally eaten with the hands.
+4 land | What is the giant tilted tent-shaped shopping centre in Astana called? | Khan Shatyr | Bayterek | Nur Alem | Ak Orda | Khan Shatyr is about 150 metres tall.
 
 ## 860 Uzbekistan
-1 land | Which square in Samarkand is framed by three grand tiled madrasas? | Registan | Red Square | Naqsh-e Jahan | Tiananmen
-1 hist | Which ancient trade network made Samarkand and Bukhara rich? | Silk Road | Amber Road | Incense Route | Tea Horse Road
-1 food | Which rice dish, cooked in a huge cast-iron cauldron, is Uzbekistan's national dish? | Plov | Paella | Biryani | Risotto
-2 geo | Uzbekistan is one of only two countries in the world with which unusual geographic status? | Doubly landlocked | Split by the equator | Lying entirely below sea level | Having no rivers
-2 people | Which 14th-century conqueror made Samarkand the capital of his empire? | Timur (Tamerlane) | Genghis Khan | Babur | Attila
-2 land | Which Uzbek city's walled inner town, Itchan Kala, is a UNESCO site? | Khiva | Bukhara | Tashkent | Fergana
-3 people | Which astronomer-ruler built a great observatory in Samarkand in the 1420s? | Ulugh Beg | Avicenna | Al-Biruni | Omar Khayyam
-3 econ | Uzbekistan is a major producer of which crop, nicknamed "white gold"? | Cotton | Rice | Sugar | Salt
-4 people | Which scholar, born in Bukhara in 810, compiled one of Sunni Islam's most respected hadith collections? | Muhammad al-Bukhari | Al-Ghazali | Ibn Sina | Al-Farabi
-4 people | Which mathematician from the Khwarazm region gave his name to the word "algorithm"? | Al-Khwarizmi | Ulugh Beg | Al-Biruni | Omar Khayyam
+1 land | Which square in Samarkand is framed by three grand tiled madrasas? | Registan | Red Square | Naqsh-e Jahan | Tiananmen | The Registan was the heart of Timur's capital.
+1 hist | Which ancient trade network made Samarkand and Bukhara rich? | Silk Road | Amber Road | Incense Route | Tea Horse Road | Merchants carried silk, paper and spices through Uzbekistan.
+1 food | Which rice dish, cooked in a huge cast-iron cauldron, is Uzbekistan's national dish? | Plov | Paella | Biryani | Risotto | Plov is traditionally cooked by men for celebrations.
+2 geo | Uzbekistan is one of only two countries in the world with which unusual geographic status? | Doubly landlocked | Split by the equator | Lying entirely below sea level | Having no rivers | To reach the sea you must cross two countries; Liechtenstein is the other example.
+2 people | Which 14th-century conqueror made Samarkand the capital of his empire? | Timur (Tamerlane) | Genghis Khan | Babur | Attila | Timur's tomb, Gur-e-Amir, is in Samarkand.
+2 land | Which Uzbek city's walled inner town, Itchan Kala, is a UNESCO site? | Khiva | Bukhara | Tashkent | Fergana | Khiva's inner town has over 50 historic monuments.
+3 people | Which astronomer-ruler built a great observatory in Samarkand in the 1420s? | Ulugh Beg | Avicenna | Al-Biruni | Omar Khayyam | Ulugh Beg was a grandson of Timur.
+3 econ | Uzbekistan is a major producer of which crop, nicknamed "white gold"? | Cotton | Rice | Sugar | Salt | Cotton harvesting used forced labour for decades.
+4 people | Which scholar, born in Bukhara in 810, compiled one of Sunni Islam's most respected hadith collections? | Muhammad al-Bukhari | Al-Ghazali | Ibn Sina | Al-Farabi | His collection is called Sahih al-Bukhari.
+4 people | Which mathematician from the Khwarazm region gave his name to the word "algorithm"? | Al-Khwarizmi | Ulugh Beg | Al-Biruni | Omar Khayyam | Our word "algebra" also comes from one of his books.
 
 ## 417 Kyrgyzstan
-1 geo | Which mountain range covers most of Kyrgyzstan? | Tian Shan | Himalayas | Altai | Hindu Kush
-1 pol | The symbol on Kyrgyzstan's red flag is the roof-crown (tunduk) of which traditional dwelling? | Yurt | Tipi | Igloo | Longhouse
-1 geo | In which region of the world is Kyrgyzstan? | Central Asia | South Asia | Middle East | Eastern Europe
-2 nature | Which huge mountain lake in Kyrgyzstan never freezes, despite its altitude? | Issyk-Kul | Song-Kul | Lake Baikal | Lake Balkhash
-2 cult | What is the Kyrgyz national epic, one of the longest poems ever recorded? | Manas | Kalevala | Shahnameh | Alpamysh
-2 geo | What is the capital of Kyrgyzstan? | Bishkek | Osh | Almaty | Dushanbe
-3 sport | Which international sports event, first held in Kyrgyzstan in 2014, features games like kok-boru? | World Nomad Games | Naadam | Asian Games | Steppe Olympics
-3 food | What is the traditional Kyrgyz drink made from fermented mare's milk? | Kymyz (kumis) | Kefir | Ayran | Chal
-4 land | Which 15th-century stone caravanserai sits in a remote valley near Naryn? | Tash Rabat | Burana Tower | Sulaiman-Too | Ark of Bukhara
-4 geo | What is Kyrgyzstan's highest peak, at 7,439 m on the Chinese border? | Jengish Chokusu (Victory Peak) | Lenin Peak | Ismoil Somoni Peak | Khan Tengri
+1 geo | Which mountain range covers most of Kyrgyzstan? | Tian Shan | Himalayas | Altai | Hindu Kush | Tian Shan means "Heavenly Mountains".
+1 pol | The symbol on Kyrgyzstan's red flag is the roof-crown (tunduk) of which traditional dwelling? | Yurt | Tipi | Igloo | Longhouse | Over 90% of Kyrgyzstan is mountainous.
+1 geo | In which region of the world is Kyrgyzstan? | Central Asia | South Asia | Middle East | Eastern Europe | Kyrgyzstan borders China, Kazakhstan, Uzbekistan and Tajikistan.
+2 nature | Which huge mountain lake in Kyrgyzstan never freezes, despite its altitude? | Issyk-Kul | Song-Kul | Lake Baikal | Lake Balkhash | Issyk-Kul is slightly salty, which helps it stay unfrozen.
+2 cult | What is the Kyrgyz national epic, one of the longest poems ever recorded? | Manas | Kalevala | Shahnameh | Alpamysh | Manas is around 500,000 lines long.
+2 geo | What is the capital of Kyrgyzstan? | Bishkek | Osh | Almaty | Dushanbe | Bishkek was called Frunze in Soviet times.
+3 sport | Which international sports event, first held in Kyrgyzstan in 2014, features games like kok-boru? | World Nomad Games | Naadam | Asian Games | Steppe Olympics | Kok-boru is a horseback game similar to buzkashi.
+3 food | What is the traditional Kyrgyz drink made from fermented mare's milk? | Kymyz (kumis) | Kefir | Ayran | Chal | Kymyz is slightly alcoholic.
+4 land | Which 15th-century stone caravanserai sits in a remote valley near Naryn? | Tash Rabat | Burana Tower | Sulaiman-Too | Ark of Bukhara | Tash Rabat was a stop on the Silk Road.
+4 geo | What is Kyrgyzstan's highest peak, at 7,439 m on the Chinese border? | Jengish Chokusu (Victory Peak) | Lenin Peak | Ismoil Somoni Peak | Khan Tengri | The peak's name means "Victory Peak" in Russian.
 
 ## 762 Tajikistan
-1 geo | Tajikistan is dominated by which mountain range, nicknamed the "Roof of the World"? | Pamirs | Andes | Alps | Urals
-1 lang | Tajik is a variety of which language? | Persian | Turkish | Russian | Arabic
-1 geo | In which region of the world is Tajikistan? | Central Asia | Middle East | Caucasus | Southeast Asia
-2 geo | What is the capital of Tajikistan? | Dushanbe | Tashkent | Bishkek | Ashgabat
-2 land | Which high-altitude road across the Pamirs is a legendary overland route? | Pamir Highway | Karakoram Highway | Grand Trunk Road | Route 66
-2 econ | Which dam under construction on the Vakhsh River is set to become the world's tallest? | Rogun Dam | Nurek Dam | Three Gorges Dam | Toktogul Dam
-3 lang | What does the name "Dushanbe" mean in Tajik? | Monday | Market | Mountain | River
-3 geo | What is Tajikistan's highest peak, formerly called Communism Peak? | Ismoil Somoni Peak | Lenin Peak | Jengish Chokusu | Korzhenevskaya Peak
-4 nature | Which Pamir lake was created when an earthquake triggered a huge landslide dam in 1911? | Lake Sarez | Iskanderkul | Karakul | Issyk-Kul
-4 hist | Which 9th–10th-century Persian dynasty, ruling from Bukhara, is regarded as the first Tajik state? | Samanids | Timurids | Seljuks | Safavids
+1 geo | Tajikistan is dominated by which mountain range, nicknamed the "Roof of the World"? | Pamirs | Andes | Alps | Urals | Over 90% of Tajikistan is mountainous.
+1 lang | Tajik is a variety of which language? | Persian | Turkish | Russian | Arabic | Tajik is written in the Cyrillic alphabet.
+1 geo | In which region of the world is Tajikistan? | Central Asia | Middle East | Caucasus | Southeast Asia | Tajikistan is the smallest country in Central Asia.
+2 geo | What is the capital of Tajikistan? | Dushanbe | Tashkent | Bishkek | Ashgabat | Dushanbe grew from a village where a market was held on Mondays.
+2 land | Which high-altitude road across the Pamirs is a legendary overland route? | Pamir Highway | Karakoram Highway | Grand Trunk Road | Route 66 | The Pamir Highway reaches over 4,600 metres.
+2 econ | Which dam under construction on the Vakhsh River is set to become the world's tallest? | Rogun Dam | Nurek Dam | Three Gorges Dam | Toktogul Dam | Rogun is planned to be about 335 metres tall.
+3 lang | What does the name "Dushanbe" mean in Tajik? | Monday | Market | Mountain | River | Dushanbe was called Stalinabad from 1929 to 1961.
+3 geo | What is Tajikistan's highest peak, formerly called Communism Peak? | Ismoil Somoni Peak | Lenin Peak | Jengish Chokusu | Korzhenevskaya Peak | The peak is 7,495 metres high.
+4 nature | Which Pamir lake was created when an earthquake triggered a huge landslide dam in 1911? | Lake Sarez | Iskanderkul | Karakul | Issyk-Kul | Lake Sarez is about 60 km long.
+4 hist | Which 9th–10th-century Persian dynasty, ruling from Bukhara, is regarded as the first Tajik state? | Samanids | Timurids | Seljuks | Safavids | The Samanids ruled from 819 to 999.
 
 ## 795 Turkmenistan
-1 nature | Which burning natural-gas crater in the Karakum Desert is nicknamed the "Gates of Hell"? | Darvaza | Kawah Ijen | Erta Ale | Yanar Dag
-1 geo | Which desert covers about 70% of Turkmenistan? | Karakum | Gobi | Kyzylkum | Thar
-1 geo | Turkmenistan has a coastline on which body of water? | Caspian Sea | Black Sea | Aral Sea | Persian Gulf
-2 land | Ashgabat holds the Guinness record for the most buildings clad in which material? | White marble | Gold leaf | Mirrored glass | Jade
-2 cult | Which horse breed, prized for its metallic golden sheen, comes from Turkmenistan? | Akhal-Teke | Arabian | Przewalski's horse | Lipizzaner
-2 geo | What is the capital of Turkmenistan? | Ashgabat | Tashkent | Dushanbe | Baku
-3 cult | Five traditional designs of which handmade item appear on Turkmenistan's flag? | Carpets | Swords | Horse saddles | Tea bowls
-3 land | Which ancient Silk Road oasis city in Turkmenistan is a UNESCO World Heritage Site? | Merv | Khiva | Samarkand | Balkh
-4 people | Which former president renamed months of the year after himself and his mother? | Saparmurat Niyazov | Gurbanguly Berdimuhamedow | Islam Karimov | Nursultan Nazarbayev
-4 pol | In 1995 the UN General Assembly recognised Turkmenistan's status of permanent what? | Neutrality | Isolation | Disarmament | Non-alignment
+1 nature | Which burning natural-gas crater in the Karakum Desert is nicknamed the "Gates of Hell"? | Darvaza | Kawah Ijen | Erta Ale | Yanar Dag | The crater was set alight in 1971 and has burned ever since.
+1 geo | Which desert covers about 70% of Turkmenistan? | Karakum | Gobi | Kyzylkum | Thar | Karakum means "black sand".
+1 geo | Turkmenistan has a coastline on which body of water? | Caspian Sea | Black Sea | Aral Sea | Persian Gulf | The Caspian Sea is the largest inland body of water in the world.
+2 land | Ashgabat holds the Guinness record for the most buildings clad in which material? | White marble | Gold leaf | Mirrored glass | Jade | Ashgabat has over 500 marble-clad buildings.
+2 cult | Which horse breed, prized for its metallic golden sheen, comes from Turkmenistan? | Akhal-Teke | Arabian | Przewalski's horse | Lipizzaner | Akhal-Teke horses are known for their endurance.
+2 geo | What is the capital of Turkmenistan? | Ashgabat | Tashkent | Dushanbe | Baku | Ashgabat was rebuilt after a massive earthquake in 1948.
+3 cult | Five traditional designs of which handmade item appear on Turkmenistan's flag? | Carpets | Swords | Horse saddles | Tea bowls | Turkmen carpets are famous worldwide.
+3 land | Which ancient Silk Road oasis city in Turkmenistan is a UNESCO World Heritage Site? | Merv | Khiva | Samarkand | Balkh | Merv was once one of the largest cities in the world.
+4 people | Which former president renamed months of the year after himself and his mother? | Saparmurat Niyazov | Gurbanguly Berdimuhamedow | Islam Karimov | Nursultan Nazarbayev | Niyazov called himself "Turkmenbashi", meaning "Leader of the Turkmen".
+4 pol | In 1995 the UN General Assembly recognised Turkmenistan's status of permanent what? | Neutrality | Isolation | Disarmament | Non-alignment | Turkmenistan's neutrality is celebrated every 12 December.

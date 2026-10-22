@@ -1,169 +1,169 @@
 # Oceania
 
 ## 36 Australia
-1 nature | Which hopping marsupial appears on Australia's coat of arms alongside the emu? | Kangaroo | Koala | Wombat | Platypus
-1 land | Which Sydney building is famous for its sail-shaped roof shells? | Sydney Opera House | Sydney Harbour Bridge | Federation Square | Parliament House
-1 nature | What is the world's largest coral reef system, off the coast of Queensland? | Great Barrier Reef | Ningaloo Reef | Mesoamerican Reef | Red Sea Coral Reef
-2 geo | What is the capital of Australia? | Canberra | Sydney | Melbourne | Brisbane
-2 land | Which huge sandstone monolith in the Northern Territory is sacred to the Anangu people? | Uluru | Kata Tjuta | Mount Augustus | Wave Rock
-2 nature | Which egg-laying Australian mammal has a duck-like bill and webbed feet? | Platypus | Echidna | Wombat | Quokka
-3 hist | In which year did the First Fleet of British convict ships arrive at Sydney Cove? | 1788 | 1770 | 1801 | 1851
-3 geo | Which island state lies about 240 km south of the Australian mainland? | Tasmania | Kangaroo Island | K'gari (Fraser Island) | Norfolk Island
-4 people | Which bushranger wore homemade iron armour in his final shootout with police in 1880? | Ned Kelly | Ben Hall | Captain Thunderbolt | Mad Dan Morgan
-4 geo | Which usually dry salt lake is Australia's largest lake and lowest natural point? | Kati Thanda–Lake Eyre | Lake Torrens | Lake Gairdner | Lake Mackay
+1 nature | Which hopping marsupial appears on Australia's coat of arms alongside the emu? | Kangaroo | Koala | Wombat | Platypus | Kangaroos and emus can't easily walk backwards, which is said to symbolise a nation moving forward.
+1 land | Which Sydney building is famous for its sail-shaped roof shells? | Sydney Opera House | Sydney Harbour Bridge | Federation Square | Parliament House | The Opera House was designed by Danish architect Jørn Utzon and opened in 1973.
+1 nature | What is the world's largest coral reef system, off the coast of Queensland? | Great Barrier Reef | Ningaloo Reef | Mesoamerican Reef | Red Sea Coral Reef | The Great Barrier Reef stretches for about 2,300 km.
+2 geo | What is the capital of Australia? | Canberra | Sydney | Melbourne | Brisbane | Canberra was purpose-built as a compromise between Sydney and Melbourne.
+2 land | Which huge sandstone monolith in the Northern Territory is sacred to the Anangu people? | Uluru | Kata Tjuta | Mount Augustus | Wave Rock | Uluru rises about 348 metres and extends deep underground.
+2 nature | Which egg-laying Australian mammal has a duck-like bill and webbed feet? | Platypus | Echidna | Wombat | Quokka | Platypus males have venomous spurs on their back legs.
+3 hist | In which year did the First Fleet of British convict ships arrive at Sydney Cove? | 1788 | 1770 | 1801 | 1851 | The First Fleet carried about 1,500 people, more than half of them convicts.
+3 geo | Which island state lies about 240 km south of the Australian mainland? | Tasmania | Kangaroo Island | K'gari (Fraser Island) | Norfolk Island | Tasmania is home to the Tasmanian devil.
+4 people | Which bushranger wore homemade iron armour in his final shootout with police in 1880? | Ned Kelly | Ben Hall | Captain Thunderbolt | Mad Dan Morgan | Kelly's armour weighed about 44 kg.
+4 geo | Which usually dry salt lake is Australia's largest lake and lowest natural point? | Kati Thanda–Lake Eyre | Lake Torrens | Lake Gairdner | Lake Mackay | Kati Thanda fills completely only a few times a century.
 
 ## 554 New Zealand
-1 nature | Which small flightless bird is New Zealand's national symbol? | Kiwi | Emu | Ostrich | Dodo
-1 cult | What is the Māori ceremonial dance performed by the All Blacks before matches? | Haka | Hula | Siva | Poi
-1 cult | Which Peter Jackson fantasy trilogy was filmed across New Zealand? | The Lord of the Rings | Harry Potter | Star Wars | Pirates of the Caribbean
-2 people | Which New Zealander, with Tenzing Norgay, made the first confirmed ascent of Everest? | Edmund Hillary | Ernest Rutherford | George Mallory | Reinhold Messner
-2 hist | In 1893 New Zealand became the first self-governing country to grant what? | Women the right to vote | Free healthcare | Old-age pensions | Free university education
-2 geo | What is the capital of New Zealand? | Wellington | Auckland | Christchurch | Queenstown
-3 people | Which New Zealand-born physicist, who first split the atom, is called the "father of nuclear physics"? | Ernest Rutherford | Niels Bohr | J. J. Thomson | Maurice Wilkins
-3 hist | Which 1840 treaty between the British Crown and Māori chiefs is New Zealand's founding document? | Treaty of Waitangi | Treaty of Auckland | Treaty of Paris | Treaty of Wellington
-4 geo | What is New Zealand's highest mountain? | Aoraki / Mount Cook | Mount Ruapehu | Mount Taranaki | Mount Aspiring
-4 nature | What is the critically endangered nocturnal flightless parrot unique to New Zealand? | Kākāpō | Kea | Kākā | Takahē
+1 nature | Which small flightless bird is New Zealand's national symbol? | Kiwi | Emu | Ostrich | Dodo | Kiwi lay eggs that are about 20% of the mother's body weight.
+1 cult | What is the Māori ceremonial dance performed by the All Blacks before matches? | Haka | Hula | Siva | Poi | The best-known haka, "Ka Mate", was composed in the 1820s.
+1 cult | Which Peter Jackson fantasy trilogy was filmed across New Zealand? | The Lord of the Rings | Harry Potter | Star Wars | Pirates of the Caribbean | Over 150 locations were used for the trilogy.
+2 people | Which New Zealander, with Tenzing Norgay, made the first confirmed ascent of Everest? | Edmund Hillary | Ernest Rutherford | George Mallory | Reinhold Messner | Hillary appears on New Zealand's $5 note.
+2 hist | In 1893 New Zealand became the first self-governing country to grant what? | Women the right to vote | Free healthcare | Old-age pensions | Free university education | Kate Sheppard led the campaign and appears on the $10 note.
+2 geo | What is the capital of New Zealand? | Wellington | Auckland | Christchurch | Queenstown | Wellington is the southernmost capital of a sovereign country.
+3 people | Which New Zealand-born physicist, who first split the atom, is called the "father of nuclear physics"? | Ernest Rutherford | Niels Bohr | J. J. Thomson | Maurice Wilkins | Rutherford appears on the $100 note.
+3 hist | Which 1840 treaty between the British Crown and Māori chiefs is New Zealand's founding document? | Treaty of Waitangi | Treaty of Auckland | Treaty of Paris | Treaty of Wellington | Waitangi Day, 6 February, is a national holiday.
+4 geo | What is New Zealand's highest mountain? | Aoraki / Mount Cook | Mount Ruapehu | Mount Taranaki | Mount Aspiring | Aoraki is about 3,724 metres tall.
+4 nature | What is the critically endangered nocturnal flightless parrot unique to New Zealand? | Kākāpō | Kea | Kākā | Takahē | Kākāpō are the world's heaviest parrots.
 
 ## 598 Papua New Guinea
-1 lang | Papua New Guinea holds the record for the most what of any country? | Languages spoken | Active volcanoes | Islands | Rivers
-1 geo | Papua New Guinea shares the island of New Guinea with which country? | Indonesia | Australia | Malaysia | Philippines
-1 nature | Which birds with spectacular courtship displays appear on Papua New Guinea's flag? | Birds-of-paradise | Peacocks | Flamingos | Quetzals
-2 geo | What is the capital of Papua New Guinea? | Port Moresby | Lae | Honiara | Jayapura
-2 lang | What is the English-based creole that is PNG's main lingua franca? | Tok Pisin | Bislama | Pijin | Krio
-2 hist | Which WWII mountain trail in PNG was the scene of fierce fighting between Australian and Japanese troops? | Kokoda Track | Burma Road | Ledo Road | Ho Chi Minh Trail
-3 cult | What are Papua New Guinea's traditional festive gatherings of song and dance called? | Sing-sings | Haka | Corroborees | Powwows
-3 nature | Which huge flightless bird of New Guinea's forests has a deadly dagger-like claw? | Cassowary | Emu | Ostrich | Rhea
-4 nature | Which PNG songbird was among the first birds discovered to have poisonous feathers? | Hooded pitohui | Kookaburra | Lyrebird | Bowerbird
-4 hist | Which aviator disappeared over the Pacific in 1937 after taking off from Lae in Papua New Guinea? | Amelia Earhart | Bessie Coleman | Amy Johnson | Jacqueline Cochran
+1 lang | Papua New Guinea holds the record for the most what of any country? | Languages spoken | Active volcanoes | Islands | Rivers | Papua New Guinea has over 800 languages.
+1 geo | Papua New Guinea shares the island of New Guinea with which country? | Indonesia | Australia | Malaysia | Philippines | The border between them is almost a straight line.
+1 nature | Which birds with spectacular courtship displays appear on Papua New Guinea's flag? | Birds-of-paradise | Peacocks | Flamingos | Quetzals | There are about 40 species of bird-of-paradise.
+2 geo | What is the capital of Papua New Guinea? | Port Moresby | Lae | Honiara | Jayapura | Port Moresby is on the southern coast.
+2 lang | What is the English-based creole that is PNG's main lingua franca? | Tok Pisin | Bislama | Pijin | Krio | Tok Pisin means "talk pidgin".
+2 hist | Which WWII mountain trail in PNG was the scene of fierce fighting between Australian and Japanese troops? | Kokoda Track | Burma Road | Ledo Road | Ho Chi Minh Trail | The Kokoda Track is about 96 km long.
+3 cult | What are Papua New Guinea's traditional festive gatherings of song and dance called? | Sing-sings | Haka | Corroborees | Powwows | The Goroka Show is one of the most famous sing-sings.
+3 nature | Which huge flightless bird of New Guinea's forests has a deadly dagger-like claw? | Cassowary | Emu | Ostrich | Rhea | Cassowaries can run at about 50 km/h.
+4 nature | Which PNG songbird was among the first birds discovered to have poisonous feathers? | Hooded pitohui | Kookaburra | Lyrebird | Bowerbird | The poison is the same type found in poison dart frogs.
+4 hist | Which aviator disappeared over the Pacific in 1937 after taking off from Lae in Papua New Guinea? | Amelia Earhart | Bessie Coleman | Amy Johnson | Jacqueline Cochran | Earhart was attempting to fly around the world.
 
 ## 242 Fiji
-1 geo | Fiji is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 sport | Fiji won Olympic gold in 2016 and 2020 in which sport? | Rugby sevens | Rugby league | Beach volleyball | Canoe sprint
-1 geo | Roughly how many islands make up Fiji? | About 330 | About 30 | About 3,000 | About 12
-2 geo | What is the capital of Fiji? | Suva | Nadi | Lautoka | Apia
-2 geo | What is Fiji's largest island? | Viti Levu | Vanua Levu | Taveuni | Kadavu
-2 food | Which ceremonial drink, made from the root of a pepper plant, is central to Fijian culture? | Kava | Toddy | Sake | Pulque
-3 lang | What is the Fijian word for "hello"? | Bula | Aloha | Kia ora | Talofa
-3 hist | Which country ruled Fiji as a colony from 1874 to 1970? | United Kingdom | France | Australia | Germany
-4 geo | Which line of longitude passes through Fiji's island of Taveuni? | 180th meridian | Prime Meridian | 90th meridian east | 150th meridian west
-4 cult | Over a third of Fijians are descended from indentured labourers brought from which country? | India | China | Japan | Indonesia
+1 geo | Fiji is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Fiji is about 2,000 km northeast of New Zealand.
+1 sport | Fiji won Olympic gold in 2016 and 2020 in which sport? | Rugby sevens | Rugby league | Beach volleyball | Canoe sprint | Fiji's 2016 gold was its first ever Olympic medal.
+1 geo | Roughly how many islands make up Fiji? | About 330 | About 30 | About 3,000 | About 12 | Only about 110 of Fiji's islands are inhabited.
+2 geo | What is the capital of Fiji? | Suva | Nadi | Lautoka | Apia | Suva is on the island of Viti Levu.
+2 geo | What is Fiji's largest island? | Viti Levu | Vanua Levu | Taveuni | Kadavu | Viti Levu is home to about 70% of Fijians.
+2 food | Which ceremonial drink, made from the root of a pepper plant, is central to Fijian culture? | Kava | Toddy | Sake | Pulque | Kava has a mildly numbing, relaxing effect.
+3 lang | What is the Fijian word for "hello"? | Bula | Aloha | Kia ora | Talofa | "Bula" also means "life" and is used as a cheer.
+3 hist | Which country ruled Fiji as a colony from 1874 to 1970? | United Kingdom | France | Australia | Germany | Fiji became a colony after chiefs ceded it to Britain.
+4 geo | Which line of longitude passes through Fiji's island of Taveuni? | 180th meridian | Prime Meridian | 90th meridian east | 150th meridian west | A sign on Taveuni lets visitors stand with one foot on each side of the meridian.
+4 cult | Over a third of Fijians are descended from indentured labourers brought from which country? | India | China | Japan | Indonesia | Indian workers came to work on sugar plantations.
 
 ## 90 Solomon Islands
-1 hist | Which major WWII campaign was fought on the Solomon Islands in 1942–43? | Guadalcanal | Iwo Jima | Okinawa | Midway
-1 geo | The Solomon Islands lie in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Southern Ocean
-1 geo | What is the capital of the Solomon Islands? | Honiara | Port Vila | Suva | Port Moresby
-2 lang | What is the English-based creole spoken across the Solomon Islands called? | Pijin | Tok Pisin | Bislama | Kriol
-2 people | Which future US president survived the sinking of his PT boat in the Solomons in 1943? | John F. Kennedy | Richard Nixon | Gerald Ford | George H. W. Bush
-2 hist | The Spanish explorer who named the islands believed they held the riches of which biblical king? | King Solomon | King David | King Herod | King Saul
-3 nature | Which UNESCO-listed atoll in the Solomons is the world's largest raised coral atoll? | East Rennell | Bikini Atoll | Aldabra | Tarawa
-3 cult | What traditional currency of strung beads is still used for bride price in parts of the Solomons? | Shell money | Rai stones | Whale teeth | Salt bars
-4 cult | Many Solomon Islanders naturally have which striking trait, caused by a gene unique to Melanesia? | Blond hair | Red hair | Blue eyes | Freckles
-4 land | Which lagoon off Malaita is famous for dozens of artificial islands built from coral blocks? | Lau Lagoon | Marovo Lagoon | Roviana Lagoon | Vonavona Lagoon
+1 hist | Which major WWII campaign was fought on the Solomon Islands in 1942–43? | Guadalcanal | Iwo Jima | Okinawa | Midway | The Guadalcanal campaign lasted about six months.
+1 geo | The Solomon Islands lie in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Southern Ocean | The Solomon Islands are made up of nearly 1,000 islands.
+1 geo | What is the capital of the Solomon Islands? | Honiara | Port Vila | Suva | Port Moresby | Honiara is on the island of Guadalcanal.
+2 lang | What is the English-based creole spoken across the Solomon Islands called? | Pijin | Tok Pisin | Bislama | Kriol | Pijin is the most widely used language.
+2 people | Which future US president survived the sinking of his PT boat in the Solomons in 1943? | John F. Kennedy | Richard Nixon | Gerald Ford | George H. W. Bush | Kennedy carved a rescue message into a coconut.
+2 hist | The Spanish explorer who named the islands believed they held the riches of which biblical king? | King Solomon | King David | King Herod | King Saul | The Spanish explorer was Álvaro de Mendaña in 1568.
+3 nature | Which UNESCO-listed atoll in the Solomons is the world's largest raised coral atoll? | East Rennell | Bikini Atoll | Aldabra | Tarawa | East Rennell's lake is the largest in the insular Pacific.
+3 cult | What traditional currency of strung beads is still used for bride price in parts of the Solomons? | Shell money | Rai stones | Whale teeth | Salt bars | Shell money is made from strung shell discs.
+4 cult | Many Solomon Islanders naturally have which striking trait, caused by a gene unique to Melanesia? | Blond hair | Red hair | Blue eyes | Freckles | The gene for blond hair is different from the European one.
+4 land | Which lagoon off Malaita is famous for dozens of artificial islands built from coral blocks? | Lau Lagoon | Marovo Lagoon | Roviana Lagoon | Vonavona Lagoon | The islands were built over generations.
 
 ## 548 Vanuatu
-1 cult | Vanuatu's land-diving ritual on Pentecost Island inspired which modern extreme sport? | Bungee jumping | Skydiving | BASE jumping | Cliff diving
-1 geo | Vanuatu is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 geo | What is the capital of Vanuatu? | Port Vila | Honiara | Suva | Nouméa
-2 hist | Before independence in 1980, Vanuatu was jointly ruled by Britain and which country? | France | Netherlands | Germany | Spain
-2 lang | What is Vanuatu's national creole language? | Bislama | Tok Pisin | Pijin | Papiamento
-2 nature | Which volcano on Tanna lets visitors stand on the rim of an active, erupting crater? | Mount Yasur | Mount Lopevi | Taal Volcano | Mount Tavurvur
-3 hist | What was Vanuatu called during the colonial era? | New Hebrides | New Caledonia | New Britain | New Ireland
-3 econ | Vanuatu has an underwater what, where divers drop off waterproof postcards? | Post office | Hotel | Bank | Church
-4 lang | With over 100 languages for about 300,000 people, Vanuatu has the world's highest density of what? | Languages per capita | Volcanoes per island | Churches per village | Airports per person
-4 hist | Which British explorer named the islands the New Hebrides in 1774? | James Cook | William Bligh | Abel Tasman | Louis Antoine de Bougainville
+1 cult | Vanuatu's land-diving ritual on Pentecost Island inspired which modern extreme sport? | Bungee jumping | Skydiving | BASE jumping | Cliff diving | Land divers jump from wooden towers with vines tied to their ankles.
+1 geo | Vanuatu is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Vanuatu is made up of about 83 islands.
+1 geo | What is the capital of Vanuatu? | Port Vila | Honiara | Suva | Nouméa | Port Vila is on the island of Efate.
+2 hist | Before independence in 1980, Vanuatu was jointly ruled by Britain and which country? | France | Netherlands | Germany | Spain | The arrangement was called a condominium.
+2 lang | What is Vanuatu's national creole language? | Bislama | Tok Pisin | Pijin | Papiamento | Bislama is based on English.
+2 nature | Which volcano on Tanna lets visitors stand on the rim of an active, erupting crater? | Mount Yasur | Mount Lopevi | Taal Volcano | Mount Tavurvur | Mount Yasur has been erupting almost continuously for centuries.
+3 hist | What was Vanuatu called during the colonial era? | New Hebrides | New Caledonia | New Britain | New Ireland | The New Hebrides became independent as Vanuatu in 1980.
+3 econ | Vanuatu has an underwater what, where divers drop off waterproof postcards? | Post office | Hotel | Bank | Church | The underwater post office is about 3 metres deep.
+4 lang | With over 100 languages for about 300,000 people, Vanuatu has the world's highest density of what? | Languages per capita | Volcanoes per island | Churches per village | Airports per person | Vanuatu has about 110 languages.
+4 hist | Which British explorer named the islands the New Hebrides in 1774? | James Cook | William Bligh | Abel Tasman | Louis Antoine de Bougainville | Cook named it after the Hebrides off Scotland.
 
 ## 882 Samoa
-1 geo | Samoa lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Southern Ocean
-1 cult | Which traditional Samoan body art gave the English language a word? | Tattoo (tatau) | Henna | Scarification | Body paint
-1 geo | What is the capital of Samoa? | Apia | Pago Pago | Nuku'alofa | Suva
-2 hist | In 2011 Samoa skipped 30 December to move to the other side of what? | International Date Line | Equator | Prime Meridian | Tropic of Capricorn
-2 people | Which Scottish author of "Treasure Island" spent his last years in Samoa? | Robert Louis Stevenson | Walter Scott | Arthur Conan Doyle | J. M. Barrie
-2 cult | What is the traditional Samoan way of life, built around family and chiefs, called? | Fa'a Samoa | Ubuntu | Pura vida | Hygge
-3 hist | Which country administered Western Samoa from 1914 until independence in 1962? | New Zealand | Australia | Germany | United Kingdom
-3 land | What is the deep, ladder-accessed natural swimming hole on Upolu called? | To Sua Ocean Trench | Dean's Blue Hole | Giola Lagoon | Devil's Pool
-4 pol | What is the title of a Samoan family chief? | Matai | Ariki | Ratu | Kahuna
-4 geo | What is Samoa's largest island? | Savai'i | Upolu | Tutuila | Manono
+1 geo | Samoa lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Southern Ocean | Samoa is about halfway between Hawaii and New Zealand.
+1 cult | Which traditional Samoan body art gave the English language a word? | Tattoo (tatau) | Henna | Scarification | Body paint | "Tattoo" comes from the Samoan word "tatau".
+1 geo | What is the capital of Samoa? | Apia | Pago Pago | Nuku'alofa | Suva | Apia is on the island of Upolu.
+2 hist | In 2011 Samoa skipped 30 December to move to the other side of what? | International Date Line | Equator | Prime Meridian | Tropic of Capricorn | Samoa moved to be closer to its trading partners Australia and New Zealand.
+2 people | Which Scottish author of "Treasure Island" spent his last years in Samoa? | Robert Louis Stevenson | Walter Scott | Arthur Conan Doyle | J. M. Barrie | Samoans called Stevenson "Tusitala", meaning "teller of tales".
+2 cult | What is the traditional Samoan way of life, built around family and chiefs, called? | Fa'a Samoa | Ubuntu | Pura vida | Hygge | Fa'a Samoa means "the Samoan way".
+3 hist | Which country administered Western Samoa from 1914 until independence in 1962? | New Zealand | Australia | Germany | United Kingdom | Samoa was the first Pacific island country to gain independence in the 20th century.
+3 land | What is the deep, ladder-accessed natural swimming hole on Upolu called? | To Sua Ocean Trench | Dean's Blue Hole | Giola Lagoon | Devil's Pool | To Sua is about 30 metres deep.
+4 pol | What is the title of a Samoan family chief? | Matai | Ariki | Ratu | Kahuna | Matai are elected by their extended families.
+4 geo | What is Samoa's largest island? | Savai'i | Upolu | Tutuila | Manono | Savai'i has active volcanic areas.
 
 ## 776 Tonga
-1 pol | Tonga is the only Pacific island nation that is still a what? | Kingdom | Republic | Colony | Theocracy
-1 geo | Tonga is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 geo | What is the capital of Tonga? | Nuku'alofa | Apia | Suva | Port Vila
-2 nature | Which submarine volcano near Tonga produced a record-breaking eruption in January 2022? | Hunga Tonga–Hunga Ha'apai | Krakatoa | Kīlauea | Mount Yasur
-2 hist | What did Captain Cook call Tonga after the warm welcome he received? | The Friendly Islands | The Happy Isles | The Spice Islands | The Society Islands
-2 sport | Tonga's Olympic flag-bearer Pita Taufatofua went viral in 2016 for appearing how? | Shirtless and oiled | Carrying two flags | Dancing the haka | Wearing a crown
-3 land | What is the name of the ancient coral-stone trilithon on Tongatapu? | Ha'amonga 'a Maui | Moai | Stonehenge | Nan Madol
-3 nature | Tonga is one of the few places where people can legally swim with which animals? | Humpback whales | Orcas | Great white sharks | Saltwater crocodiles
-4 people | Which beloved Tongan queen won over crowds by riding in an open carriage in the rain at Elizabeth II's 1953 coronation? | Sālote Tupou III | Liliʻuokalani | Pōmare IV | Lavinia Veiongo
-4 geo | What is the name of Tonga's main island, home to the capital? | Tongatapu | Vava'u | 'Eua | Ha'apai
+1 pol | Tonga is the only Pacific island nation that is still a what? | Kingdom | Republic | Colony | Theocracy | Tonga was never formally colonised.
+1 geo | Tonga is an archipelago in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Tonga is made up of about 170 islands.
+1 geo | What is the capital of Tonga? | Nuku'alofa | Apia | Suva | Port Vila | Nuku'alofa means "abode of love".
+2 nature | Which submarine volcano near Tonga produced a record-breaking eruption in January 2022? | Hunga Tonga–Hunga Ha'apai | Krakatoa | Kīlauea | Mount Yasur | The 2022 eruption sent a plume about 57 km into the sky.
+2 hist | What did Captain Cook call Tonga after the warm welcome he received? | The Friendly Islands | The Happy Isles | The Spice Islands | The Society Islands | Cook visited in 1773 and 1777.
+2 sport | Tonga's Olympic flag-bearer Pita Taufatofua went viral in 2016 for appearing how? | Shirtless and oiled | Carrying two flags | Dancing the haka | Wearing a crown | He competed in taekwondo in 2016 and cross-country skiing in 2018.
+3 land | What is the name of the ancient coral-stone trilithon on Tongatapu? | Ha'amonga 'a Maui | Moai | Stonehenge | Nan Madol | The trilithon was built around 1200 AD.
+3 nature | Tonga is one of the few places where people can legally swim with which animals? | Humpback whales | Orcas | Great white sharks | Saltwater crocodiles | Humpback whales visit from July to October.
+4 people | Which beloved Tongan queen won over crowds by riding in an open carriage in the rain at Elizabeth II's 1953 coronation? | Sālote Tupou III | Liliʻuokalani | Pōmare IV | Lavinia Veiongo | Queen Sālote reigned from 1918 to 1965.
+4 geo | What is the name of Tonga's main island, home to the capital? | Tongatapu | Vava'u | 'Eua | Ha'apai | Tongatapu is home to most Tongans.
 
 ## 296 Kiribati
-1 geo | Kiribati is the only country lying in all four of which? | Hemispheres | Oceans | Climate zones | Continents
-1 geo | Kiribati is in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 nature | Nearly all of Kiribati's islands are what kind of landform? | Low-lying coral atolls | Volcanic islands | Glacial islands | Continental islands
-2 geo | What is the capital of Kiribati? | South Tarawa | Funafuti | Majuro | Yaren
-2 geo | Kiribati's Kiritimati (Christmas Island) is the world's largest what by land area? | Coral atoll | Lagoon | Volcano | Sandbank
-2 hist | Kiribati shifted the Date Line in 1995, so it could be first to celebrate what? | The new millennium | Halley's Comet | A solar eclipse | The Olympics
-3 hist | Which atoll in Kiribati was the scene of one of WWII's bloodiest battles, in 1943? | Tarawa | Butaritari | Abemama | Kiritimati
-3 lang | How is "Kiribati" pronounced? | KEE-ree-bas | Kir-ee-BAH-tee | KI-ri-bat-ee | Kee-REE-bah
-4 nature | Which huge marine protected area in Kiribati is a UNESCO World Heritage Site? | Phoenix Islands Protected Area | Papahānaumokuākea | Great Barrier Reef Marine Park | Chagos Marine Reserve
-4 hist | Kiribati was formerly part of which British colony? | Gilbert and Ellice Islands | New Hebrides | British Solomon Islands | Fiji
+1 geo | Kiribati is the only country lying in all four of which? | Hemispheres | Oceans | Climate zones | Continents | Kiribati is spread over about 3.5 million km² of ocean.
+1 geo | Kiribati is in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Kiribati is made up of 33 islands.
+1 nature | Nearly all of Kiribati's islands are what kind of landform? | Low-lying coral atolls | Volcanic islands | Glacial islands | Continental islands | Most of Kiribati's land is only a few metres above sea level.
+2 geo | What is the capital of Kiribati? | South Tarawa | Funafuti | Majuro | Yaren | South Tarawa is one of the most crowded places in the Pacific.
+2 geo | Kiribati's Kiritimati (Christmas Island) is the world's largest what by land area? | Coral atoll | Lagoon | Volcano | Sandbank | Kiritimati is about 388 km² in area.
+2 hist | Kiribati shifted the Date Line in 1995, so it could be first to celebrate what? | The new millennium | Halley's Comet | A solar eclipse | The Olympics | Kiribati renamed Caroline Island "Millennium Island".
+3 hist | Which atoll in Kiribati was the scene of one of WWII's bloodiest battles, in 1943? | Tarawa | Butaritari | Abemama | Kiritimati | The Battle of Tarawa lasted three days.
+3 lang | How is "Kiribati" pronounced? | KEE-ree-bas | Kir-ee-BAH-tee | KI-ri-bat-ee | Kee-REE-bah | "Kiribati" is the local spelling of "Gilberts".
+4 nature | Which huge marine protected area in Kiribati is a UNESCO World Heritage Site? | Phoenix Islands Protected Area | Papahānaumokuākea | Great Barrier Reef Marine Park | Chagos Marine Reserve | The protected area is about the size of California.
+4 hist | Kiribati was formerly part of which British colony? | Gilbert and Ellice Islands | New Hebrides | British Solomon Islands | Fiji | Kiribati became independent in 1979.
 
 ## 798 Tuvalu
-1 geo | Tuvalu is a tiny island nation in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 nature | Tuvalu is among the countries most threatened by which danger? | Rising sea levels | Earthquakes | Desertification | Volcanic eruptions
-1 econ | Tuvalu earns a large share of its income from leasing which internet domain? | .tv | .tu | .tl | .tw
-2 geo | What is the capital of Tuvalu? | Funafuti | Tarawa | Majuro | Yaren
-2 hist | By what name was Tuvalu known in the colonial era? | Ellice Islands | Gilbert Islands | Phoenix Islands | Line Islands
-2 geo | How many islands and atolls make up Tuvalu? | Nine | Three | Twenty | Fifty
-3 pol | In 2021 Tuvalu's foreign minister recorded a COP26 climate speech standing where? | Knee-deep in the sea | On a glacier | Underwater | On a rooftop
-3 geo | Roughly how high above sea level is Tuvalu's highest point? | About 4.6 metres | About 50 metres | About 200 metres | About 1 metre
-4 pol | With which country did Tuvalu sign the 2023 Falepili Union treaty, including climate migration rights? | Australia | New Zealand | Fiji | United States
-4 lang | What does the name "Tuvalu" mean? | Eight standing together | Land of coconuts | Small island | Islands of the sun
+1 geo | Tuvalu is a tiny island nation in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Tuvalu has about 11,000 people.
+1 nature | Tuvalu is among the countries most threatened by which danger? | Rising sea levels | Earthquakes | Desertification | Volcanic eruptions | Some scientists predict parts of Tuvalu could become uninhabitable this century.
+1 econ | Tuvalu earns a large share of its income from leasing which internet domain? | .tv | .tu | .tl | .tw | The .tv domain is popular with streaming and TV companies.
+2 geo | What is the capital of Tuvalu? | Funafuti | Tarawa | Majuro | Yaren | Funafuti's airstrip doubles as a playground when no flights land.
+2 hist | By what name was Tuvalu known in the colonial era? | Ellice Islands | Gilbert Islands | Phoenix Islands | Line Islands | The Ellice Islands separated from the Gilberts in 1975.
+2 geo | How many islands and atolls make up Tuvalu? | Nine | Three | Twenty | Fifty | Tuvalu's nine islands include six atolls.
+3 pol | In 2021 Tuvalu's foreign minister recorded a COP26 climate speech standing where? | Knee-deep in the sea | On a glacier | Underwater | On a rooftop | The video aimed to show rising sea levels.
+3 geo | Roughly how high above sea level is Tuvalu's highest point? | About 4.6 metres | About 50 metres | About 200 metres | About 1 metre | Tuvalu is one of the lowest-lying countries on Earth.
+4 pol | With which country did Tuvalu sign the 2023 Falepili Union treaty, including climate migration rights? | Australia | New Zealand | Fiji | United States | The treaty also gives Australia a say in Tuvalu's security.
+4 lang | What does the name "Tuvalu" mean? | Eight standing together | Land of coconuts | Small island | Islands of the sun | Only eight of the nine islands were inhabited when the name was chosen.
 
 ## 520 Nauru
-1 pol | Nauru is the world's smallest what? | Republic | Monarchy | Archipelago | Federation
-1 geo | Nauru is a single island in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 econ | Nauru's economy was built on mining which material, formed from ancient bird droppings? | Phosphate | Gold | Salt | Coal
-2 geo | Nauru has no official capital. Which district hosts its government? | Yaren | Funafuti | Majuro | Tarawa
-2 pol | Nauru hosts an offshore immigration processing centre for which country? | Australia | New Zealand | United States | Japan
-2 geo | Roughly how long is the main road that circles Nauru? | About 19 km | About 190 km | About 5 km | About 60 km
-3 econ | In the 1970s, thanks to phosphate, Nauru had one of the world's highest what? | GDP per capita | Unemployment rates | Birth rates | Life expectancies
-3 nature | What is Nauru's mined-out central plateau commonly called? | Topside | The Pit | Buada Rise | Command Ridge
-4 hist | Nauru's old name "Pleasant Island" was given in 1798 by which kind of visitor? | A British whaling captain | A Spanish conquistador | A French missionary | A Dutch trader
-4 pol | The 12-pointed star on Nauru's flag represents what? | The island's 12 original tribes | The 12 months | 12 coral reefs | 12 districts
+1 pol | Nauru is the world's smallest what? | Republic | Monarchy | Archipelago | Federation | Nauru is only about 21 km².
+1 geo | Nauru is a single island in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Nauru is about 300 km from its nearest neighbour island.
+1 econ | Nauru's economy was built on mining which material, formed from ancient bird droppings? | Phosphate | Gold | Salt | Coal | Phosphate mining has left most of the island unusable.
+2 geo | Nauru has no official capital. Which district hosts its government? | Yaren | Funafuti | Majuro | Tarawa | Nauru is one of the few countries with no official capital.
+2 pol | Nauru hosts an offshore immigration processing centre for which country? | Australia | New Zealand | United States | Japan | The centre has been controversial since 2001.
+2 geo | Roughly how long is the main road that circles Nauru? | About 19 km | About 190 km | About 5 km | About 60 km | The main road is about 19 km.
+3 econ | In the 1970s, thanks to phosphate, Nauru had one of the world's highest what? | GDP per capita | Unemployment rates | Birth rates | Life expectancies | Phosphate wealth made Nauruans some of the richest people in the world.
+3 nature | What is Nauru's mined-out central plateau commonly called? | Topside | The Pit | Buada Rise | Command Ridge | About 80% of Nauru has been mined.
+4 hist | Nauru's old name "Pleasant Island" was given in 1798 by which kind of visitor? | A British whaling captain | A Spanish conquistador | A French missionary | A Dutch trader | Captain John Fearn named it.
+4 pol | The 12-pointed star on Nauru's flag represents what? | The island's 12 original tribes | The 12 months | 12 coral reefs | 12 districts | The star sits just below the equator line on the flag.
 
 ## 584 Marshall Islands
-1 hist | Which Marshallese atoll, used for US nuclear tests, gave its name to a two-piece swimsuit? | Bikini Atoll | Enewetak | Kwajalein | Majuro
-1 geo | The Marshall Islands lie in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 geo | What is the capital of the Marshall Islands? | Majuro | Funafuti | Tarawa | Palikir
-2 nature | The Marshall Islands consist mostly of what kind of islands? | Coral atolls | Volcanic islands | Continental islands | Ice islands
-2 hist | Which country conducted 67 nuclear tests in the Marshall Islands between 1946 and 1958? | United States | France | United Kingdom | Soviet Union
-2 cult | What did traditional Marshallese navigators use to map ocean swells? | Stick charts | Star compasses | Sand maps | Knotted ropes
-3 econ | The Marshall Islands runs one of the world's largest what, used by many oil tankers? | Shipping registries | Fishing fleets | Container ports | Shipyards
-3 hist | What is the concrete dome on Enewetak Atoll that holds nuclear test debris called? | Runit Dome | Bravo Dome | Lagoon Dome | Ivy Dome
-4 geo | Which Marshallese atoll, home to a US missile test range, has one of the world's largest lagoons? | Kwajalein | Bikini | Majuro | Jaluit
-4 hist | Which 1954 US test at Bikini Atoll was the most powerful nuclear explosion the US ever set off? | Castle Bravo | Ivy Mike | Trinity | Operation Crossroads
+1 hist | Which Marshallese atoll, used for US nuclear tests, gave its name to a two-piece swimsuit? | Bikini Atoll | Enewetak | Kwajalein | Majuro | The bikini swimsuit was introduced in 1946, days after the first Bikini test.
+1 geo | The Marshall Islands lie in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | The Marshall Islands has 29 atolls and 5 islands.
+1 geo | What is the capital of the Marshall Islands? | Majuro | Funafuti | Tarawa | Palikir | Majuro is an atoll.
+2 nature | The Marshall Islands consist mostly of what kind of islands? | Coral atolls | Volcanic islands | Continental islands | Ice islands | The highest point is only about 10 metres.
+2 hist | Which country conducted 67 nuclear tests in the Marshall Islands between 1946 and 1958? | United States | France | United Kingdom | Soviet Union | Many islanders were relocated.
+2 cult | What did traditional Marshallese navigators use to map ocean swells? | Stick charts | Star compasses | Sand maps | Knotted ropes | Stick charts used shells to show islands.
+3 econ | The Marshall Islands runs one of the world's largest what, used by many oil tankers? | Shipping registries | Fishing fleets | Container ports | Shipyards | The Marshallese flag is flown by many of the world's ships.
+3 hist | What is the concrete dome on Enewetak Atoll that holds nuclear test debris called? | Runit Dome | Bravo Dome | Lagoon Dome | Ivy Dome | The Runit Dome holds about 85,000 m³ of radioactive waste.
+4 geo | Which Marshallese atoll, home to a US missile test range, has one of the world's largest lagoons? | Kwajalein | Bikini | Majuro | Jaluit | Kwajalein's lagoon is about 2,174 km².
+4 hist | Which 1954 US test at Bikini Atoll was the most powerful nuclear explosion the US ever set off? | Castle Bravo | Ivy Mike | Trinity | Operation Crossroads | Castle Bravo was about 1,000 times stronger than the Hiroshima bomb.
 
 ## 583 Micronesia
-1 geo | The Federated States of Micronesia lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 land | Which ruined city of stacked basalt columns, built on artificial islets, lies off Pohnpei? | Nan Madol | Ha'amonga 'a Maui | Rapa Nui | Tiwanaku
-1 geo | How many states make up the Federated States of Micronesia? | Four | Seven | Ten | Two
-2 geo | What is the capital of Micronesia? | Palikir | Majuro | Koror | Kolonia
-2 cult | Which Micronesian island is famous for using giant stone discs as money? | Yap | Chuuk | Pohnpei | Kosrae
-2 pol | Micronesia has a "Compact of Free Association" with which country? | United States | Japan | Australia | China
-3 nature | Chuuk Lagoon is world-famous among divers for what? | Sunken WWII Japanese ships | Whale sharks | Glowing plankton | Underwater caves
-3 geo | Micronesia's four states are Yap, Chuuk, Pohnpei and which other? | Kosrae | Palau | Guam | Saipan
-4 cult | What are Yap's giant stone money discs called? | Rai stones | Stone wheels | Tapa | Tiki
-4 hist | Which country governed these islands under a League of Nations mandate between the World Wars? | Japan | Germany | United States | United Kingdom
+1 geo | The Federated States of Micronesia lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Micronesia is spread across about 2,700 km of ocean.
+1 land | Which ruined city of stacked basalt columns, built on artificial islets, lies off Pohnpei? | Nan Madol | Ha'amonga 'a Maui | Rapa Nui | Tiwanaku | Nan Madol was built between about 1180 and 1628 AD.
+1 geo | How many states make up the Federated States of Micronesia? | Four | Seven | Ten | Two | Each state has its own language.
+2 geo | What is the capital of Micronesia? | Palikir | Majuro | Koror | Kolonia | Palikir is on the island of Pohnpei.
+2 cult | Which Micronesian island is famous for using giant stone discs as money? | Yap | Chuuk | Pohnpei | Kosrae | Some stone discs are up to 3.6 metres wide.
+2 pol | Micronesia has a "Compact of Free Association" with which country? | United States | Japan | Australia | China | The compact gives the US defence responsibility.
+3 nature | Chuuk Lagoon is world-famous among divers for what? | Sunken WWII Japanese ships | Whale sharks | Glowing plankton | Underwater caves | Chuuk Lagoon has over 50 shipwrecks.
+3 geo | Micronesia's four states are Yap, Chuuk, Pohnpei and which other? | Kosrae | Palau | Guam | Saipan | Kosrae is the easternmost state.
+4 cult | What are Yap's giant stone money discs called? | Rai stones | Stone wheels | Tapa | Tiki | Rai stones were quarried in Palau and carried by canoe.
+4 hist | Which country governed these islands under a League of Nations mandate between the World Wars? | Japan | Germany | United States | United Kingdom | Japan took the islands from Germany in World War I.
 
 ## 585 Palau
-1 nature | Which marine lake in Palau is famous for millions of harmless golden jellyfish? | Jellyfish Lake | Crater Lake | Blue Lake | Lake Toba
-1 geo | Palau lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean
-1 nature | In 2009 Palau created the world's first national sanctuary for which animals? | Sharks | Whales | Turtles | Dolphins
-2 geo | What is the capital of Palau? | Ngerulmud | Koror | Palikir | Majuro
-2 land | Which mushroom-shaped limestone islands make up Palau's UNESCO World Heritage Site? | Rock Islands | Phi Phi Islands | Ha Long islands | Twelve Apostles
-2 pol | Visitors to Palau must sign a pledge stamped into their passport promising to do what? | Protect the environment | Learn Palauan | Attend church | Leave within 30 days
-3 hist | Which Palauan island saw a brutal 1944 battle between US and Japanese forces? | Peleliu | Babeldaob | Kayangel | Iwo Jima
-3 geo | What is Palau's largest island, home to the capital? | Babeldaob | Koror | Peleliu | Angaur
-4 cult | What are Palau's traditional meeting houses with steep, painted gables called? | Bai | Fale | Maneaba | Nakamal
-4 hist | Palau became independent in 1994 under a Compact of Free Association with which country? | United States | Japan | Philippines | Australia
+1 nature | Which marine lake in Palau is famous for millions of harmless golden jellyfish? | Jellyfish Lake | Crater Lake | Blue Lake | Lake Toba | The golden jellyfish have lost most of their sting.
+1 geo | Palau lies in which ocean? | Pacific Ocean | Indian Ocean | Atlantic Ocean | Arctic Ocean | Palau is made up of about 340 islands.
+1 nature | In 2009 Palau created the world's first national sanctuary for which animals? | Sharks | Whales | Turtles | Dolphins | The shark sanctuary was one of the first in the world.
+2 geo | What is the capital of Palau? | Ngerulmud | Koror | Palikir | Majuro | Ngerulmud replaced Koror as the capital in 2006.
+2 land | Which mushroom-shaped limestone islands make up Palau's UNESCO World Heritage Site? | Rock Islands | Phi Phi Islands | Ha Long islands | Twelve Apostles | The Rock Islands are a UNESCO World Heritage Site.
+2 pol | Visitors to Palau must sign a pledge stamped into their passport promising to do what? | Protect the environment | Learn Palauan | Attend church | Leave within 30 days | The pledge is known as the "Palau Pledge".
+3 hist | Which Palauan island saw a brutal 1944 battle between US and Japanese forces? | Peleliu | Babeldaob | Kayangel | Iwo Jima | The Battle of Peleliu lasted over two months.
+3 geo | What is Palau's largest island, home to the capital? | Babeldaob | Koror | Peleliu | Angaur | Babeldaob is the second-largest island in Micronesia.
+4 cult | What are Palau's traditional meeting houses with steep, painted gables called? | Bai | Fale | Maneaba | Nakamal | Bai are decorated with painted stories.
+4 hist | Palau became independent in 1994 under a Compact of Free Association with which country? | United States | Japan | Philippines | Australia | The compact gives Palau financial aid and US defence.

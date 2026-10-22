@@ -5,41 +5,207 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TERRA — Global Trivia</title>
+    <meta name="description" content="Claim the world one trivia question at a time. A multiplayer geography game.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌍</text></svg>">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-
-    <header>
-        <h1>TERRA</h1>
-        <div id="score-board">
-            <div class="score-box">STREAK <span id="cur-streak">0</span></div>
-            <div class="score-box">BEST <span id="best-streak">0</span></div>
-        </div>
-        <div id="settings">
-            <button class="diff-btn active" data-diff="0">All</button>
-            <button class="diff-btn" data-diff="1">Easy</button>
-            <button class="diff-btn" data-diff="2">Medium</button>
-            <button class="diff-btn" data-diff="3">Hard</button>
-            <button class="diff-btn" data-diff="4">Expert</button>
-        </div>
-    </header>
-
-    <div id="loader">Loading world data...</div>
-
-    <div id="quiz-container" class="hidden">
-        <div id="meta-row">
-            <div id="country-tag"></div>
-            <div id="q-meta"></div>
-        </div>
-        <div id="question-text"></div>
-        <div id="choices-grid"></div>
-        <div id="controls">
-            <button id="next-btn">CONTINUE →</button>
-        </div>
+    <div id="loader" class="screen active">
+        <div class="logo">TERRA</div>
+        <p id="loader-msg">Loading the world…</p>
     </div>
 
-    <script src="js/app.js"></script>
+    <!-- HOME ---------------------------------------------------------- -->
+    <section id="home" class="screen">
+        <div class="home-card">
+            <div class="logo">TERRA</div>
+            <p class="tagline">Claim the world, one trivia question at a time.</p>
+
+            <label class="field">
+                <span>Your name</span>
+                <input id="name-input" maxlength="16" placeholder="e.g. Magellan" autocomplete="nickname">
+            </label>
+
+            <div class="home-actions">
+                <button id="create-btn" class="btn primary">Create a room</button>
+                <div class="join-row">
+                    <input id="code-input" maxlength="5" placeholder="CODE" autocomplete="off" spellcheck="false">
+                    <button id="join-btn" class="btn">Join</button>
+                </div>
+                <button id="local-btn" class="btn ghost">Pass &amp; play on this device</button>
+            </div>
+            <p id="home-error" class="error"></p>
+
+            <details class="how">
+                <summary>How to play</summary>
+                <ol>
+                    <li>2–6 players. A random player picks the <b>gamemode</b>: it decides what each country is worth
+                        (area, coffee, Olympic medals…).</li>
+                    <li>On your turn, pick a country on the map and answer a question about it in 20 seconds.</li>
+                    <li><b>Right:</b> you claim it and score its value. <b>Wrong:</b> your turn ends and you're locked
+                        out of that country for 3 turns.</li>
+                    <li>Valuable countries ask harder questions. Russia in Area mode is an Expert question.</li>
+                    <li>Steal an opponent's country by answering an Expert question. A stolen country can't be stolen
+                        again.</li>
+                    <li>First to the target score wins. You only ever see your own score, so keep an eye on the map!
+                    </li>
+                </ol>
+            </details>
+        </div>
+    </section>
+
+    <!-- LOBBY --------------------------------------------------------- -->
+    <section id="lobby" class="screen">
+        <div class="lobby-card">
+            <div class="lobby-head">
+                <div>
+                    <div class="eyebrow" id="lobby-kind">Room code</div>
+                    <div id="room-code" class="room-code">—</div>
+                </div>
+                <button id="copy-link-btn" class="btn small">Copy invite link</button>
+            </div>
+
+            <h3>Players <span id="player-count" class="dim"></span></h3>
+            <ul id="lobby-players" class="player-list"></ul>
+            <div id="local-add" class="join-row hidden">
+                <input id="local-name-input" maxlength="16" placeholder="Add a player">
+                <button id="local-add-btn" class="btn">Add</button>
+            </div>
+
+            <h3>Settings</h3>
+            <div id="settings-form" class="settings">
+                <label>Game length
+                    <select data-setting="length">
+                        <option value="short">Short</option>
+                        <option value="standard" selected>Standard</option>
+                        <option value="long">Long</option>
+                    </select>
+                </label>
+                <label>Questions
+                    <select data-setting="difficulty">
+                        <option value="easy">Easier</option>
+                        <option value="normal" selected>Normal</option>
+                        <option value="hard">Harder</option>
+                    </select>
+                </label>
+                <label>Answer timer
+                    <select data-setting="timer">
+                        <option value="10">10 s</option>
+                        <option value="20" selected>20 s</option>
+                        <option value="30">30 s</option>
+                    </select>
+                </label>
+                <label>Stealing
+                    <select data-setting="steal">
+                        <option value="true" selected>On</option>
+                        <option value="false">Off</option>
+                    </select>
+                </label>
+            </div>
+            <p class="dim small">The gamemode is chosen by a random player when the game starts.</p>
+
+            <div class="lobby-actions">
+                <button id="leave-btn" class="btn ghost">Leave</button>
+                <button id="start-btn" class="btn primary">Start game</button>
+            </div>
+            <p id="lobby-msg" class="dim small center"></p>
+        </div>
+    </section>
+
+    <!-- GAME ---------------------------------------------------------- -->
+    <section id="game" class="screen">
+        <header class="hud">
+            <div id="hud-mode" class="hud-mode"></div>
+            <div class="hud-mid">
+                <div id="hud-turn" class="hud-turn"></div>
+                <div id="hud-timer" class="hud-timer"><div class="bar"></div></div>
+            </div>
+            <div id="hud-score" class="hud-score"></div>
+        </header>
+
+        <div class="game-body">
+            <div id="map-wrap" class="map-wrap">
+                <svg id="map"></svg>
+                <div id="tooltip" class="tooltip hidden"></div>
+                <div class="map-controls">
+                    <button id="zoom-in" class="btn small" aria-label="Zoom in">+</button>
+                    <button id="zoom-out" class="btn small" aria-label="Zoom out">−</button>
+                    <button id="zoom-reset" class="btn small" aria-label="Reset zoom">⟲</button>
+                </div>
+                <div id="legend" class="legend"></div>
+            </div>
+
+            <aside class="side">
+                <div id="pick-card" class="card pick-card"></div>
+                <div class="card">
+                    <input id="search-input" list="country-names" placeholder="Find a country…" autocomplete="off">
+                    <datalist id="country-names"></datalist>
+                </div>
+                <div class="card">
+                    <h4>Players</h4>
+                    <ul id="game-players" class="player-list compact"></ul>
+                </div>
+                <div class="card log-card">
+                    <h4>Feed</h4>
+                    <ul id="log" class="log"></ul>
+                </div>
+            </aside>
+        </div>
+
+        <!-- overlays -->
+        <div id="mode-overlay" class="overlay hidden">
+            <div class="overlay-card wide">
+                <h2 id="mode-title"></h2>
+                <p id="mode-sub" class="dim"></p>
+                <div id="mode-grid" class="mode-grid"></div>
+            </div>
+        </div>
+
+        <div id="question-overlay" class="overlay hidden">
+            <div class="overlay-card question-card">
+                <div class="q-top">
+                    <div>
+                        <div id="q-country" class="q-country"></div>
+                        <div id="q-meta" class="dim small"></div>
+                    </div>
+                    <div id="q-who" class="q-who"></div>
+                </div>
+                <div id="q-timer" class="q-timer"><div class="bar"></div></div>
+                <div id="q-text" class="q-text"></div>
+                <div id="q-choices" class="q-choices"></div>
+                <div id="q-result" class="q-result"></div>
+            </div>
+        </div>
+
+        <div id="pass-overlay" class="overlay hidden">
+            <div class="overlay-card center">
+                <p class="dim">Pass the device to</p>
+                <h2 id="pass-name"></h2>
+                <button id="pass-btn" class="btn primary">I'm ready</button>
+            </div>
+        </div>
+
+        <div id="end-overlay" class="overlay hidden">
+            <div class="overlay-card wide">
+                <h2 id="end-title"></h2>
+                <p id="end-sub" class="dim"></p>
+                <ol id="end-ranking" class="ranking"></ol>
+                <div class="lobby-actions">
+                    <button id="end-leave-btn" class="btn ghost">Leave</button>
+                    <button id="end-map-btn" class="btn">See the map</button>
+                    <button id="again-btn" class="btn primary">Back to lobby</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="js/vendor/d3.min.js"></script>
+    <script src="js/vendor/topojson-client.min.js"></script>
+    <script src="js/vendor/peerjs.min.js"></script>
+    <script type="module" src="js/app.js"></script>
 </body>
 
 </html>

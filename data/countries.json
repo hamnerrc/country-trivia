@@ -1,778 +1,1395 @@
 [
  {
   "id": "4",
-  "name": "Afghanistan"
+  "name": "Afghanistan",
+  "iso3": "AFG",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "8",
-  "name": "Albania"
+  "name": "Albania",
+  "iso3": "ALB",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "12",
-  "name": "Algeria"
+  "name": "Algeria",
+  "iso3": "DZA",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "20",
-  "name": "Andorra"
+  "name": "Andorra",
+  "iso3": "AND",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "24",
-  "name": "Angola"
+  "name": "Angola",
+  "iso3": "AGO",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "28",
-  "name": "Antigua and Barbuda"
+  "name": "Antigua and Barbuda",
+  "iso3": "ATG",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "32",
-  "name": "Argentina"
+  "name": "Argentina",
+  "iso3": "ARG",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "51",
-  "name": "Armenia"
+  "name": "Armenia",
+  "iso3": "ARM",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "36",
-  "name": "Australia"
+  "name": "Australia",
+  "iso3": "AUS",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand"
  },
  {
   "id": "40",
-  "name": "Austria"
+  "name": "Austria",
+  "iso3": "AUT",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "31",
-  "name": "Azerbaijan"
+  "name": "Azerbaijan",
+  "iso3": "AZE",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "44",
-  "name": "Bahamas"
+  "name": "Bahamas",
+  "iso3": "BHS",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "48",
-  "name": "Bahrain"
+  "name": "Bahrain",
+  "iso3": "BHR",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "50",
-  "name": "Bangladesh"
+  "name": "Bangladesh",
+  "iso3": "BGD",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "52",
-  "name": "Barbados"
+  "name": "Barbados",
+  "iso3": "BRB",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "112",
-  "name": "Belarus"
+  "name": "Belarus",
+  "iso3": "BLR",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "56",
-  "name": "Belgium"
+  "name": "Belgium",
+  "iso3": "BEL",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "84",
-  "name": "Belize"
+  "name": "Belize",
+  "iso3": "BLZ",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "204",
-  "name": "Benin"
+  "name": "Benin",
+  "iso3": "BEN",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "64",
-  "name": "Bhutan"
+  "name": "Bhutan",
+  "iso3": "BTN",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "68",
-  "name": "Bolivia"
+  "name": "Bolivia",
+  "iso3": "BOL",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "70",
-  "name": "Bosnia and Herzegovina"
+  "name": "Bosnia and Herzegovina",
+  "iso3": "BIH",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "72",
-  "name": "Botswana"
+  "name": "Botswana",
+  "iso3": "BWA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "76",
-  "name": "Brazil"
+  "name": "Brazil",
+  "iso3": "BRA",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "96",
-  "name": "Brunei"
+  "name": "Brunei",
+  "iso3": "BRN",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "100",
-  "name": "Bulgaria"
+  "name": "Bulgaria",
+  "iso3": "BGR",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "854",
-  "name": "Burkina Faso"
+  "name": "Burkina Faso",
+  "iso3": "BFA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "108",
-  "name": "Burundi"
+  "name": "Burundi",
+  "iso3": "BDI",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "132",
-  "name": "Cabo Verde"
+  "name": "Cabo Verde",
+  "iso3": "CPV",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "116",
-  "name": "Cambodia"
+  "name": "Cambodia",
+  "iso3": "KHM",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "120",
-  "name": "Cameroon"
+  "name": "Cameroon",
+  "iso3": "CMR",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "124",
-  "name": "Canada"
+  "name": "Canada",
+  "iso3": "CAN",
+  "region": "Americas",
+  "subregion": "Northern America"
  },
  {
   "id": "140",
-  "name": "Central African Republic"
+  "name": "Central African Republic",
+  "iso3": "CAF",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "148",
-  "name": "Chad"
+  "name": "Chad",
+  "iso3": "TCD",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "152",
-  "name": "Chile"
+  "name": "Chile",
+  "iso3": "CHL",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "156",
-  "name": "China"
+  "name": "China",
+  "iso3": "CHN",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "170",
-  "name": "Colombia"
+  "name": "Colombia",
+  "iso3": "COL",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "174",
-  "name": "Comoros"
+  "name": "Comoros",
+  "iso3": "COM",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "188",
-  "name": "Costa Rica"
+  "name": "Costa Rica",
+  "iso3": "CRI",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "191",
-  "name": "Croatia"
+  "name": "Croatia",
+  "iso3": "HRV",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "192",
-  "name": "Cuba"
+  "name": "Cuba",
+  "iso3": "CUB",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "196",
-  "name": "Cyprus"
+  "name": "Cyprus",
+  "iso3": "CYP",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "203",
-  "name": "Czech Republic"
+  "name": "Czech Republic",
+  "iso3": "CZE",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "180",
-  "name": "Democratic Republic of the Congo"
+  "name": "Democratic Republic of the Congo",
+  "iso3": "COD",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "208",
-  "name": "Denmark"
+  "name": "Denmark",
+  "iso3": "DNK",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "262",
-  "name": "Djibouti"
+  "name": "Djibouti",
+  "iso3": "DJI",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "212",
-  "name": "Dominica"
+  "name": "Dominica",
+  "iso3": "DMA",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "214",
-  "name": "Dominican Republic"
+  "name": "Dominican Republic",
+  "iso3": "DOM",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "218",
-  "name": "Ecuador"
+  "name": "Ecuador",
+  "iso3": "ECU",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "818",
-  "name": "Egypt"
+  "name": "Egypt",
+  "iso3": "EGY",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "222",
-  "name": "El Salvador"
+  "name": "El Salvador",
+  "iso3": "SLV",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "226",
-  "name": "Equatorial Guinea"
+  "name": "Equatorial Guinea",
+  "iso3": "GNQ",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "232",
-  "name": "Eritrea"
+  "name": "Eritrea",
+  "iso3": "ERI",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "233",
-  "name": "Estonia"
+  "name": "Estonia",
+  "iso3": "EST",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "748",
-  "name": "Eswatini"
+  "name": "Eswatini",
+  "iso3": "SWZ",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "231",
-  "name": "Ethiopia"
+  "name": "Ethiopia",
+  "iso3": "ETH",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "242",
-  "name": "Fiji"
+  "name": "Fiji",
+  "iso3": "FJI",
+  "region": "Oceania",
+  "subregion": "Melanesia"
  },
  {
   "id": "246",
-  "name": "Finland"
+  "name": "Finland",
+  "iso3": "FIN",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "250",
-  "name": "France"
+  "name": "France",
+  "iso3": "FRA",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "266",
-  "name": "Gabon"
+  "name": "Gabon",
+  "iso3": "GAB",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "270",
-  "name": "Gambia"
+  "name": "Gambia",
+  "iso3": "GMB",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "268",
-  "name": "Georgia"
+  "name": "Georgia",
+  "iso3": "GEO",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "276",
-  "name": "Germany"
+  "name": "Germany",
+  "iso3": "DEU",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "288",
-  "name": "Ghana"
+  "name": "Ghana",
+  "iso3": "GHA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "300",
-  "name": "Greece"
+  "name": "Greece",
+  "iso3": "GRC",
+  "region": "Europe",
+  "subregion": "Southern Europe"
+ },
+ {
+  "id": "304",
+  "name": "Greenland",
+  "iso3": "GRL",
+  "region": "Americas",
+  "subregion": "Northern America"
  },
  {
   "id": "308",
-  "name": "Grenada"
+  "name": "Grenada",
+  "iso3": "GRD",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "320",
-  "name": "Guatemala"
+  "name": "Guatemala",
+  "iso3": "GTM",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "324",
-  "name": "Guinea"
+  "name": "Guinea",
+  "iso3": "GIN",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "624",
-  "name": "Guinea-Bissau"
+  "name": "Guinea-Bissau",
+  "iso3": "GNB",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "328",
-  "name": "Guyana"
+  "name": "Guyana",
+  "iso3": "GUY",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "332",
-  "name": "Haiti"
+  "name": "Haiti",
+  "iso3": "HTI",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "340",
-  "name": "Honduras"
+  "name": "Honduras",
+  "iso3": "HND",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "348",
-  "name": "Hungary"
+  "name": "Hungary",
+  "iso3": "HUN",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "352",
-  "name": "Iceland"
+  "name": "Iceland",
+  "iso3": "ISL",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "356",
-  "name": "India"
+  "name": "India",
+  "iso3": "IND",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "360",
-  "name": "Indonesia"
+  "name": "Indonesia",
+  "iso3": "IDN",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "364",
-  "name": "Iran"
+  "name": "Iran",
+  "iso3": "IRN",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "368",
-  "name": "Iraq"
+  "name": "Iraq",
+  "iso3": "IRQ",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "372",
-  "name": "Ireland"
+  "name": "Ireland",
+  "iso3": "IRL",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "376",
-  "name": "Israel"
+  "name": "Israel",
+  "iso3": "ISR",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "380",
-  "name": "Italy"
+  "name": "Italy",
+  "iso3": "ITA",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "384",
-  "name": "Ivory Coast"
+  "name": "Ivory Coast",
+  "iso3": "CIV",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "388",
-  "name": "Jamaica"
+  "name": "Jamaica",
+  "iso3": "JAM",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "392",
-  "name": "Japan"
+  "name": "Japan",
+  "iso3": "JPN",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "400",
-  "name": "Jordan"
+  "name": "Jordan",
+  "iso3": "JOR",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "398",
-  "name": "Kazakhstan"
+  "name": "Kazakhstan",
+  "iso3": "KAZ",
+  "region": "Asia",
+  "subregion": "Central Asia"
  },
  {
   "id": "404",
-  "name": "Kenya"
+  "name": "Kenya",
+  "iso3": "KEN",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "296",
-  "name": "Kiribati"
+  "name": "Kiribati",
+  "iso3": "KIR",
+  "region": "Oceania",
+  "subregion": "Micronesia"
+ },
+ {
+  "id": "383",
+  "name": "Kosovo",
+  "iso3": "XKX",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "414",
-  "name": "Kuwait"
+  "name": "Kuwait",
+  "iso3": "KWT",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "417",
-  "name": "Kyrgyzstan"
+  "name": "Kyrgyzstan",
+  "iso3": "KGZ",
+  "region": "Asia",
+  "subregion": "Central Asia"
  },
  {
   "id": "418",
-  "name": "Laos"
+  "name": "Laos",
+  "iso3": "LAO",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "428",
-  "name": "Latvia"
+  "name": "Latvia",
+  "iso3": "LVA",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "422",
-  "name": "Lebanon"
+  "name": "Lebanon",
+  "iso3": "LBN",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "426",
-  "name": "Lesotho"
+  "name": "Lesotho",
+  "iso3": "LSO",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "430",
-  "name": "Liberia"
+  "name": "Liberia",
+  "iso3": "LBR",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "434",
-  "name": "Libya"
+  "name": "Libya",
+  "iso3": "LBY",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "438",
-  "name": "Liechtenstein"
+  "name": "Liechtenstein",
+  "iso3": "LIE",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "440",
-  "name": "Lithuania"
+  "name": "Lithuania",
+  "iso3": "LTU",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "442",
-  "name": "Luxembourg"
+  "name": "Luxembourg",
+  "iso3": "LUX",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "450",
-  "name": "Madagascar"
+  "name": "Madagascar",
+  "iso3": "MDG",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "454",
-  "name": "Malawi"
+  "name": "Malawi",
+  "iso3": "MWI",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "458",
-  "name": "Malaysia"
+  "name": "Malaysia",
+  "iso3": "MYS",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "462",
-  "name": "Maldives"
+  "name": "Maldives",
+  "iso3": "MDV",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "466",
-  "name": "Mali"
+  "name": "Mali",
+  "iso3": "MLI",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "470",
-  "name": "Malta"
+  "name": "Malta",
+  "iso3": "MLT",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "584",
-  "name": "Marshall Islands"
+  "name": "Marshall Islands",
+  "iso3": "MHL",
+  "region": "Oceania",
+  "subregion": "Micronesia"
  },
  {
   "id": "478",
-  "name": "Mauritania"
+  "name": "Mauritania",
+  "iso3": "MRT",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "480",
-  "name": "Mauritius"
+  "name": "Mauritius",
+  "iso3": "MUS",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "484",
-  "name": "Mexico"
+  "name": "Mexico",
+  "iso3": "MEX",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "583",
-  "name": "Micronesia"
+  "name": "Micronesia",
+  "iso3": "FSM",
+  "region": "Oceania",
+  "subregion": "Micronesia"
  },
  {
   "id": "498",
-  "name": "Moldova"
+  "name": "Moldova",
+  "iso3": "MDA",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "492",
-  "name": "Monaco"
+  "name": "Monaco",
+  "iso3": "MCO",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "496",
-  "name": "Mongolia"
+  "name": "Mongolia",
+  "iso3": "MNG",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "499",
-  "name": "Montenegro"
+  "name": "Montenegro",
+  "iso3": "MNE",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "504",
-  "name": "Morocco"
+  "name": "Morocco",
+  "iso3": "MAR",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "508",
-  "name": "Mozambique"
+  "name": "Mozambique",
+  "iso3": "MOZ",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "104",
-  "name": "Myanmar"
+  "name": "Myanmar",
+  "iso3": "MMR",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "516",
-  "name": "Namibia"
+  "name": "Namibia",
+  "iso3": "NAM",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "520",
-  "name": "Nauru"
+  "name": "Nauru",
+  "iso3": "NRU",
+  "region": "Oceania",
+  "subregion": "Micronesia"
  },
  {
   "id": "524",
-  "name": "Nepal"
+  "name": "Nepal",
+  "iso3": "NPL",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "528",
-  "name": "Netherlands"
+  "name": "Netherlands",
+  "iso3": "NLD",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "554",
-  "name": "New Zealand"
+  "name": "New Zealand",
+  "iso3": "NZL",
+  "region": "Oceania",
+  "subregion": "Australia and New Zealand"
  },
  {
   "id": "558",
-  "name": "Nicaragua"
+  "name": "Nicaragua",
+  "iso3": "NIC",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "562",
-  "name": "Niger"
+  "name": "Niger",
+  "iso3": "NER",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "566",
-  "name": "Nigeria"
+  "name": "Nigeria",
+  "iso3": "NGA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "408",
-  "name": "North Korea"
+  "name": "North Korea",
+  "iso3": "PRK",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "807",
-  "name": "North Macedonia"
+  "name": "North Macedonia",
+  "iso3": "MKD",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "578",
-  "name": "Norway"
+  "name": "Norway",
+  "iso3": "NOR",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "512",
-  "name": "Oman"
+  "name": "Oman",
+  "iso3": "OMN",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "586",
-  "name": "Pakistan"
+  "name": "Pakistan",
+  "iso3": "PAK",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "585",
-  "name": "Palau"
+  "name": "Palau",
+  "iso3": "PLW",
+  "region": "Oceania",
+  "subregion": "Micronesia"
+ },
+ {
+  "id": "275",
+  "name": "Palestine",
+  "iso3": "PSE",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "591",
-  "name": "Panama"
+  "name": "Panama",
+  "iso3": "PAN",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "598",
-  "name": "Papua New Guinea"
+  "name": "Papua New Guinea",
+  "iso3": "PNG",
+  "region": "Oceania",
+  "subregion": "Melanesia"
  },
  {
   "id": "600",
-  "name": "Paraguay"
+  "name": "Paraguay",
+  "iso3": "PRY",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "604",
-  "name": "Peru"
+  "name": "Peru",
+  "iso3": "PER",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "608",
-  "name": "Philippines"
+  "name": "Philippines",
+  "iso3": "PHL",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "616",
-  "name": "Poland"
+  "name": "Poland",
+  "iso3": "POL",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "620",
-  "name": "Portugal"
+  "name": "Portugal",
+  "iso3": "PRT",
+  "region": "Europe",
+  "subregion": "Southern Europe"
+ },
+ {
+  "id": "630",
+  "name": "Puerto Rico",
+  "iso3": "PRI",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "634",
-  "name": "Qatar"
+  "name": "Qatar",
+  "iso3": "QAT",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "178",
-  "name": "Republic of the Congo"
+  "name": "Republic of the Congo",
+  "iso3": "COG",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "642",
-  "name": "Romania"
+  "name": "Romania",
+  "iso3": "ROU",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "643",
-  "name": "Russia"
+  "name": "Russia",
+  "iso3": "RUS",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "646",
-  "name": "Rwanda"
+  "name": "Rwanda",
+  "iso3": "RWA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "659",
-  "name": "Saint Kitts and Nevis"
+  "name": "Saint Kitts and Nevis",
+  "iso3": "KNA",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "662",
-  "name": "Saint Lucia"
+  "name": "Saint Lucia",
+  "iso3": "LCA",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "670",
-  "name": "Saint Vincent and the Grenadines"
+  "name": "Saint Vincent and the Grenadines",
+  "iso3": "VCT",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "882",
-  "name": "Samoa"
+  "name": "Samoa",
+  "iso3": "WSM",
+  "region": "Oceania",
+  "subregion": "Polynesia"
  },
  {
   "id": "674",
-  "name": "San Marino"
+  "name": "San Marino",
+  "iso3": "SMR",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "678",
-  "name": "Sao Tome and Principe"
+  "name": "Sao Tome and Principe",
+  "iso3": "STP",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "682",
-  "name": "Saudi Arabia"
+  "name": "Saudi Arabia",
+  "iso3": "SAU",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "686",
-  "name": "Senegal"
+  "name": "Senegal",
+  "iso3": "SEN",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "688",
-  "name": "Serbia"
+  "name": "Serbia",
+  "iso3": "SRB",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "690",
-  "name": "Seychelles"
+  "name": "Seychelles",
+  "iso3": "SYC",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "694",
-  "name": "Sierra Leone"
+  "name": "Sierra Leone",
+  "iso3": "SLE",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "702",
-  "name": "Singapore"
+  "name": "Singapore",
+  "iso3": "SGP",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "703",
-  "name": "Slovakia"
+  "name": "Slovakia",
+  "iso3": "SVK",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "705",
-  "name": "Slovenia"
+  "name": "Slovenia",
+  "iso3": "SVN",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "90",
-  "name": "Solomon Islands"
+  "name": "Solomon Islands",
+  "iso3": "SLB",
+  "region": "Oceania",
+  "subregion": "Melanesia"
  },
  {
   "id": "706",
-  "name": "Somalia"
+  "name": "Somalia",
+  "iso3": "SOM",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "710",
-  "name": "South Africa"
+  "name": "South Africa",
+  "iso3": "ZAF",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "410",
-  "name": "South Korea"
+  "name": "South Korea",
+  "iso3": "KOR",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "728",
-  "name": "South Sudan"
+  "name": "South Sudan",
+  "iso3": "SSD",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "724",
-  "name": "Spain"
+  "name": "Spain",
+  "iso3": "ESP",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "144",
-  "name": "Sri Lanka"
+  "name": "Sri Lanka",
+  "iso3": "LKA",
+  "region": "Asia",
+  "subregion": "Southern Asia"
  },
  {
   "id": "729",
-  "name": "Sudan"
+  "name": "Sudan",
+  "iso3": "SDN",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "740",
-  "name": "Suriname"
+  "name": "Suriname",
+  "iso3": "SUR",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "752",
-  "name": "Sweden"
+  "name": "Sweden",
+  "iso3": "SWE",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "756",
-  "name": "Switzerland"
+  "name": "Switzerland",
+  "iso3": "CHE",
+  "region": "Europe",
+  "subregion": "Western Europe"
  },
  {
   "id": "760",
-  "name": "Syria"
+  "name": "Syria",
+  "iso3": "SYR",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "158",
-  "name": "Taiwan"
+  "name": "Taiwan",
+  "iso3": "TWN",
+  "region": "Asia",
+  "subregion": "Eastern Asia"
  },
  {
   "id": "762",
-  "name": "Tajikistan"
+  "name": "Tajikistan",
+  "iso3": "TJK",
+  "region": "Asia",
+  "subregion": "Central Asia"
  },
  {
   "id": "834",
-  "name": "Tanzania"
+  "name": "Tanzania",
+  "iso3": "TZA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "764",
-  "name": "Thailand"
+  "name": "Thailand",
+  "iso3": "THA",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "626",
-  "name": "Timor-Leste"
+  "name": "Timor-Leste",
+  "iso3": "TLS",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "768",
-  "name": "Togo"
+  "name": "Togo",
+  "iso3": "TGO",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "776",
-  "name": "Tonga"
+  "name": "Tonga",
+  "iso3": "TON",
+  "region": "Oceania",
+  "subregion": "Polynesia"
  },
  {
   "id": "780",
-  "name": "Trinidad and Tobago"
+  "name": "Trinidad and Tobago",
+  "iso3": "TTO",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "788",
-  "name": "Tunisia"
+  "name": "Tunisia",
+  "iso3": "TUN",
+  "region": "Africa",
+  "subregion": "Northern Africa"
  },
  {
   "id": "792",
-  "name": "Turkey"
+  "name": "Turkey",
+  "iso3": "TUR",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "795",
-  "name": "Turkmenistan"
+  "name": "Turkmenistan",
+  "iso3": "TKM",
+  "region": "Asia",
+  "subregion": "Central Asia"
  },
  {
   "id": "798",
-  "name": "Tuvalu"
+  "name": "Tuvalu",
+  "iso3": "TUV",
+  "region": "Oceania",
+  "subregion": "Polynesia"
  },
  {
   "id": "800",
-  "name": "Uganda"
+  "name": "Uganda",
+  "iso3": "UGA",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "804",
-  "name": "Ukraine"
+  "name": "Ukraine",
+  "iso3": "UKR",
+  "region": "Europe",
+  "subregion": "Eastern Europe"
  },
  {
   "id": "784",
-  "name": "United Arab Emirates"
+  "name": "United Arab Emirates",
+  "iso3": "ARE",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "826",
-  "name": "United Kingdom"
+  "name": "United Kingdom",
+  "iso3": "GBR",
+  "region": "Europe",
+  "subregion": "Northern Europe"
  },
  {
   "id": "840",
-  "name": "United States"
+  "name": "United States",
+  "iso3": "USA",
+  "region": "Americas",
+  "subregion": "Northern America"
  },
  {
   "id": "858",
-  "name": "Uruguay"
+  "name": "Uruguay",
+  "iso3": "URY",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "860",
-  "name": "Uzbekistan"
+  "name": "Uzbekistan",
+  "iso3": "UZB",
+  "region": "Asia",
+  "subregion": "Central Asia"
  },
  {
   "id": "548",
-  "name": "Vanuatu"
+  "name": "Vanuatu",
+  "iso3": "VUT",
+  "region": "Oceania",
+  "subregion": "Melanesia"
+ },
+ {
+  "id": "336",
+  "name": "Vatican City",
+  "iso3": "VAT",
+  "region": "Europe",
+  "subregion": "Southern Europe"
  },
  {
   "id": "862",
-  "name": "Venezuela"
+  "name": "Venezuela",
+  "iso3": "VEN",
+  "region": "Americas",
+  "subregion": "Latin America and the Caribbean"
  },
  {
   "id": "704",
-  "name": "Vietnam"
+  "name": "Vietnam",
+  "iso3": "VNM",
+  "region": "Asia",
+  "subregion": "South-eastern Asia"
  },
  {
   "id": "887",
-  "name": "Yemen"
+  "name": "Yemen",
+  "iso3": "YEM",
+  "region": "Asia",
+  "subregion": "Western Asia"
  },
  {
   "id": "894",
-  "name": "Zambia"
+  "name": "Zambia",
+  "iso3": "ZMB",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  },
  {
   "id": "716",
-  "name": "Zimbabwe"
+  "name": "Zimbabwe",
+  "iso3": "ZWE",
+  "region": "Africa",
+  "subregion": "Sub-Saharan Africa"
  }
 ]

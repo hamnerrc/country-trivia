@@ -1,0 +1,26 @@
+country,stat,value,note
+Australia,birds,980,Wikipedia list (extant and extinct)
+Cabo Verde,birds,289,Wikipedia 'List of birds of Cape Verde'
+Georgia,birds,412,Wikipedia 'List of birds of Georgia (country)'
+United States,birds,1125,Wikipedia (50 states + DC)
+Sri Lanka,birds,460,"Wikipedia ('more than 460 species')"
+United Kingdom,birds,641,Wikipedia (British List 2024)
+Italy,birds,550,approximate (no count on Wikipedia page)
+New Zealand,birds,365,approximate (no count on Wikipedia page)
+Norway,birds,500,approximate (no count on Wikipedia page)
+Tuvalu,birds,60,approximate (no Wikipedia list)
+Palestine,birds,380,approximate (no count on Wikipedia page)
+Vatican City,area,0.44,CIA World Factbook
+Monaco,area,2.08,World Bank land area (its surface-area figure includes sea)
+Taiwan,forest,60.7,Taiwan Forestry Bureau
+Taiwan,tourists,11864000,Taiwan Tourism Administration (2019)
+Cote d'Ivoire,languages,86,Wikipedia (Côte d’Ivoire row)
+Ecuador,high_point,6267,CIA World Factbook (Chimborazo; text lacks the 'm' unit)
+France,high_point,4810,CIA World Factbook (Mont Blanc)
+Greece,high_point,2917,CIA World Factbook (Mount Olympus)
+Canada,area,9984670,Statistics Canada (World Bank figure includes marine areas)
+Croatia,area,56594,CIA World Factbook (World Bank figure includes sea)
+Dominican Republic,area,48671,CIA World Factbook (World Bank figure includes sea)
+Norway,area,385207,Statistics Norway incl. Svalbard (World Bank figure includes sea)
+Sweden,area,450295,Statistics Sweden (World Bank figure includes sea)
+United Arab Emirates,area,83600,CIA World Factbook (World Bank figure includes sea)

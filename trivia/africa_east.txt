@@ -1,193 +1,193 @@
 # East Africa, the Horn and the Indian Ocean islands
 
 ## 231 Ethiopia
-1 econ | Ethiopia is widely considered the birthplace of which drink? | Coffee | Tea | Cocoa | Beer
-1 food | What is the spongy sourdough flatbread at the heart of Ethiopian meals? | Injera | Naan | Pita | Chapati
-1 sport | Ethiopia is world-famous for producing champions in which sport? | Long-distance running | Swimming | Boxing | Cycling
-2 hist | Ethiopia preserved its independence by defeating Italy at which 1896 battle? | Battle of Adwa | Battle of Isandlwana | Battle of Omdurman | Battle of El Alamein
-2 land | Which Ethiopian town is famous for 11 medieval churches carved out of solid rock? | Lalibela | Aksum | Gondar | Harar
-2 hist | Which 3.2-million-year-old hominin skeleton was found in Ethiopia in 1974? | Lucy | Ardi | Turkana Boy | Taung Child
-3 cult | Ethiopia has its own calendar. Roughly how many years behind the Gregorian calendar is it? | 7 to 8 years | 1 year | 13 years | 100 years
-3 people | Who was Ethiopia's last emperor, revered as a messianic figure by Rastafarians? | Haile Selassie | Menelik II | Tewodros II | Yohannes IV
-4 land | Which ancient Ethiopian city is famous for its towering carved granite stelae? | Aksum | Lalibela | Gondar | Harar
-4 geo | Which depression in northeastern Ethiopia is one of the hottest places on Earth, with neon sulphur springs? | Danakil Depression | Qattara Depression | Turpan Depression | Death Valley
+1 econ | Ethiopia is widely considered the birthplace of which drink? | Coffee | Tea | Cocoa | Beer | Legend says a goatherd named Kaldi noticed his goats dancing after eating coffee cherries.
+1 food | What is the spongy sourdough flatbread at the heart of Ethiopian meals? | Injera | Naan | Pita | Chapati | Injera is made from teff, a tiny grain native to the Ethiopian highlands.
+1 sport | Ethiopia is world-famous for producing champions in which sport? | Long-distance running | Swimming | Boxing | Cycling | Abebe Bikila won the 1960 Olympic marathon in Rome running barefoot.
+2 hist | Ethiopia preserved its independence by defeating Italy at which 1896 battle? | Battle of Adwa | Battle of Isandlwana | Battle of Omdurman | Battle of El Alamein | Adwa is celebrated every 2 March and made Ethiopia a symbol of African independence.
+2 land | Which Ethiopian town is famous for 11 medieval churches carved out of solid rock? | Lalibela | Aksum | Gondar | Harar | The churches were carved downward from the rock in the 12th and 13th centuries and are still used for worship.
+2 hist | Which 3.2-million-year-old hominin skeleton was found in Ethiopia in 1974? | Lucy | Ardi | Turkana Boy | Taung Child | She was named after the Beatles song "Lucy in the Sky with Diamonds", which was playing at the dig camp.
+3 cult | Ethiopia has its own calendar. Roughly how many years behind the Gregorian calendar is it? | 7 to 8 years | 1 year | 13 years | 100 years | The Ethiopian year has 12 months of 30 days plus a 13th month of five or six days.
+3 people | Who was Ethiopia's last emperor, revered as a messianic figure by Rastafarians? | Haile Selassie | Menelik II | Tewodros II | Yohannes IV | Born Tafari Makonnen, he gave his pre-coronation title, Ras Tafari, to the Rastafari movement.
+4 land | Which ancient Ethiopian city is famous for its towering carved granite stelae? | Aksum | Lalibela | Gondar | Harar | The tallest standing stela is about 21 metres high; a taller one, now fallen, was about 33 metres.
+4 geo | Which depression in northeastern Ethiopia is one of the hottest places on Earth, with neon sulphur springs? | Danakil Depression | Qattara Depression | Turpan Depression | Death Valley | Temperatures there average about 34 °C year-round, and salt is still mined by hand and carried out by camel.
 
 ## 232 Eritrea
-1 geo | Eritrea has a long coastline on which sea? | Red Sea | Mediterranean Sea | Arabian Sea | Caspian Sea
-1 hist | From which country did Eritrea formally gain independence in 1993? | Ethiopia | Sudan | Italy | Somalia
-1 geo | What is the capital of Eritrea? | Asmara | Massawa | Djibouti | Addis Ababa
-2 land | Eritrea's capital is a UNESCO World Heritage Site for its wealth of which architecture? | Early modernist and Art Deco | Gothic | Baroque | Moorish
-2 hist | Which European country colonised Eritrea from 1890 until 1941? | Italy | France | United Kingdom | Portugal
-2 geo | Which Red Sea archipelago belongs to Eritrea? | Dahlak Archipelago | Socotra | Farasan Islands | Zanzibar
-3 land | Which 1938 Futurist service station in Asmara is shaped like an aeroplane? | Fiat Tagliero | Cinema Impero | Bar Zilli | Asmara Opera House
-3 land | Which historic Eritrean port, with Ottoman and Egyptian-era architecture, sits on coral islands? | Massawa | Suakin | Djibouti City | Port Sudan
-4 lang | Tigrinya, Eritrea's most widely spoken language, is written in which script? | Ge'ez | Arabic | Latin | Coptic
-4 hist | The long war that ended with Eritrea's de facto independence in 1991 lasted about how many years? | 30 | 5 | 12 | 50
+1 geo | Eritrea has a long coastline on which sea? | Red Sea | Mediterranean Sea | Arabian Sea | Caspian Sea | Eritrea's coastline runs for over 2,000 km including its islands.
+1 hist | From which country did Eritrea formally gain independence in 1993? | Ethiopia | Sudan | Italy | Somalia | Eritrea fought a 30-year war before independence was confirmed by a referendum.
+1 geo | What is the capital of Eritrea? | Asmara | Massawa | Djibouti | Addis Ababa | Asmara sits at about 2,300 metres above sea level, making it one of Africa's highest capitals.
+2 land | Eritrea's capital is a UNESCO World Heritage Site for its wealth of which architecture? | Early modernist and Art Deco | Gothic | Baroque | Moorish | Italian architects used Asmara as a testing ground in the 1930s, earning it the nickname "Little Rome".
+2 hist | Which European country colonised Eritrea from 1890 until 1941? | Italy | France | United Kingdom | Portugal | Italy used Eritrea as a base for its invasions of Ethiopia in 1896 and 1935.
+2 geo | Which Red Sea archipelago belongs to Eritrea? | Dahlak Archipelago | Socotra | Farasan Islands | Zanzibar | The archipelago has over 200 islands, but only a handful are inhabited.
+3 land | Which 1938 Futurist service station in Asmara is shaped like an aeroplane? | Fiat Tagliero | Cinema Impero | Bar Zilli | Asmara Opera House | Its concrete "wings" stretch 15 metres without supports; legend says the architect threatened to shoot the builder if they were removed.
+3 land | Which historic Eritrean port, with Ottoman and Egyptian-era architecture, sits on coral islands? | Massawa | Suakin | Djibouti City | Port Sudan | Massawa was badly damaged in the independence war and still shows bullet-scarred buildings.
+4 lang | Tigrinya, Eritrea's most widely spoken language, is written in which script? | Ge'ez | Arabic | Latin | Coptic | Ge'ez is an abugida: each character stands for a consonant plus a vowel.
+4 hist | The long war that ended with Eritrea's de facto independence in 1991 lasted about how many years? | 30 | 5 | 12 | 50 | Eritrea's war of independence ran from 1961 to 1991, one of Africa's longest conflicts.
 
 ## 262 Djibouti
-1 geo | Djibouti sits at the southern entrance to which sea? | Red Sea | Black Sea | Caspian Sea | Mediterranean Sea
-1 lang | What are Djibouti's two official languages? | French and Arabic | English and Arabic | French and Somali | Arabic and Amharic
-1 geo | What is the capital of Djibouti? | Djibouti City | Asmara | Mogadishu | Hargeisa
-2 pol | Many foreign militaries have bases in Djibouti because it overlooks which strategic strait? | Bab-el-Mandeb | Strait of Hormuz | Strait of Gibraltar | Bosphorus
-2 nature | Which crater lake in Djibouti, 155 m below sea level, is the lowest point in Africa? | Lake Assal | Lake Abbe | Lake Natron | Lake Turkana
-2 hist | Before independence, Djibouti was called the French Territory of the Afars and the what? | Issas | Somalis | Danakil | Oromo
-3 nature | Which lake on the Ethiopian border is famous for its eerie steaming limestone chimneys? | Lake Abbe | Lake Assal | Lake Turkana | Lake Chad
-3 econ | Which electric railway, opened in 2016, links Djibouti's port with Ethiopia's capital? | Addis Ababa–Djibouti Railway | TAZARA Railway | Uganda Railway | Benguela Railway
-4 nature | Which huge plankton-eating fish gathers in the Gulf of Tadjoura each winter? | Whale shark | Basking shark | Manta ray | Ocean sunfish
-4 hist | In which year did Djibouti gain independence from France? | 1977 | 1960 | 1962 | 1991
+1 geo | Djibouti sits at the southern entrance to which sea? | Red Sea | Black Sea | Caspian Sea | Mediterranean Sea | Djibouti is one of the smallest countries in mainland Africa, at about 23,000 km².
+1 lang | What are Djibouti's two official languages? | French and Arabic | English and Arabic | French and Somali | Arabic and Amharic | Most Djiboutians also speak Somali or Afar at home.
+1 geo | What is the capital of Djibouti? | Djibouti City | Asmara | Mogadishu | Hargeisa | Most of the country's people live in its capital.
+2 pol | Many foreign militaries have bases in Djibouti because it overlooks which strategic strait? | Bab-el-Mandeb | Strait of Hormuz | Strait of Gibraltar | Bosphorus | The strait's name is often translated as "Gate of Grief" because of its dangerous waters.
+2 nature | Which crater lake in Djibouti, 155 m below sea level, is the lowest point in Africa? | Lake Assal | Lake Abbe | Lake Natron | Lake Turkana | It is about ten times saltier than the ocean, and its salt flats are mined for export.
+2 hist | Before independence, Djibouti was called the French Territory of the Afars and the what? | Issas | Somalis | Danakil | Oromo | The Afar and the Issas (a Somali clan) are the country's two main ethnic groups.
+3 nature | Which lake on the Ethiopian border is famous for its eerie steaming limestone chimneys? | Lake Abbe | Lake Assal | Lake Turkana | Lake Chad | Parts of the "Planet of the Apes" (1968) were filmed among the chimneys.
+3 econ | Which electric railway, opened in 2016, links Djibouti's port with Ethiopia's capital? | Addis Ababa–Djibouti Railway | TAZARA Railway | Uganda Railway | Benguela Railway | The 750 km line cut the trip from several days by road to about 12 hours.
+4 nature | Which huge plankton-eating fish gathers in the Gulf of Tadjoura each winter? | Whale shark | Basking shark | Manta ray | Ocean sunfish | Whale sharks are the largest fish on Earth, growing up to about 18 metres.
+4 hist | In which year did Djibouti gain independence from France? | 1977 | 1960 | 1962 | 1991 | It was one of the last French colonies in Africa to become independent.
 
 ## 706 Somalia
-1 geo | Somalia has the longest coastline of any country on which continent's mainland? | Africa | Asia | Europe | South America
-1 geo | Somalia forms most of which pointed peninsula of East Africa? | Horn of Africa | Cape of Good Hope | Sinai | Arabian Peninsula
-1 geo | What is the capital of Somalia? | Mogadishu | Hargeisa | Djibouti | Kismayo
-2 econ | Somalia has more of which animal than any other country in the world? | Camels | Cattle | Goats | Horses
-2 pol | Which self-declared state in northwestern Somalia, with its capital at Hargeisa, lacks wide international recognition? | Somaliland | Puntland | Jubaland | Ogaden
-2 hist | Which 1993 battle in Mogadishu inspired the film "Black Hawk Down"? | Battle of Mogadishu | Battle of Kismayo | Siege of Baidoa | Battle of Hargeisa
-3 cult | Because of its rich oral tradition, Somalia is often called a "Nation of..." what? | Poets | Merchants | Warriors | Sailors
-3 hist | Ancient Egyptians traded for incense with a land many scholars place in Somalia. What did they call it? | Land of Punt | Ophir | Sheba | Kush
-4 land | Which cave complex near Hargeisa has some of Africa's best-preserved Neolithic rock paintings? | Laas Geel | Tassili n'Ajjer | Tsodilo Hills | Laetoli
-4 people | Which Somali-born British runner won Olympic gold in both the 5,000 m and 10,000 m in 2012 and 2016? | Mo Farah | Haile Gebrselassie | Kenenisa Bekele | Abdi Bile
+1 geo | Somalia has the longest coastline of any country on which continent's mainland? | Africa | Asia | Europe | South America | Somalia's coastline is about 3,300 km long, facing both the Gulf of Aden and the Indian Ocean.
+1 geo | Somalia forms most of which pointed peninsula of East Africa? | Horn of Africa | Cape of Good Hope | Sinai | Arabian Peninsula | The Horn juts hundreds of kilometres into the Arabian Sea.
+1 geo | What is the capital of Somalia? | Mogadishu | Hargeisa | Djibouti | Kismayo | Mogadishu was a major trading port as early as the 10th century.
+2 econ | Somalia has more of which animal than any other country in the world? | Camels | Cattle | Goats | Horses | Somalia is estimated to have around 7 million camels, and camel milk is a staple.
+2 pol | Which self-declared state in northwestern Somalia, with its capital at Hargeisa, lacks wide international recognition? | Somaliland | Puntland | Jubaland | Ogaden | Somaliland declared independence in 1991 and runs its own currency, army and elections.
+2 hist | Which 1993 battle in Mogadishu inspired the film "Black Hawk Down"? | Battle of Mogadishu | Battle of Kismayo | Siege of Baidoa | Battle of Hargeisa | Two US Black Hawk helicopters were shot down during the October 1993 battle.
+3 cult | Because of its rich oral tradition, Somalia is often called a "Nation of..." what? | Poets | Merchants | Warriors | Sailors | Poetry has long been used in Somalia to settle disputes, praise and even debate politics.
+3 hist | Ancient Egyptians traded for incense with a land many scholars place in Somalia. What did they call it? | Land of Punt | Ophir | Sheba | Kush | Egyptian Queen Hatshepsut sent a famous trading expedition to Punt around 1470 BC.
+4 land | Which cave complex near Hargeisa has some of Africa's best-preserved Neolithic rock paintings? | Laas Geel | Tassili n'Ajjer | Tsodilo Hills | Laetoli | The paintings, mostly of decorated cattle, are thought to be 5,000 years old or more.
+4 people | Which Somali-born British runner won Olympic gold in both the 5,000 m and 10,000 m in 2012 and 2016? | Mo Farah | Haile Gebrselassie | Kenenisa Bekele | Abdi Bile | He was knighted in 2017 and also won the 2017 world 10,000 m title.
 
 ## 404 Kenya
-1 nature | Which annual wildlife spectacle sees over a million wildebeest cross the Mara River? | Great Migration | Big Five | Sardine Run | Safari Rally
-1 cult | Which semi-nomadic people, known for red shukas and jumping dances, live in southern Kenya? | Maasai | Zulu | Himba | Tuareg
-1 geo | What is the capital of Kenya? | Nairobi | Mombasa | Kampala | Dar es Salaam
-2 geo | Which mountain, Africa's second-highest, gave the country its name? | Mount Kenya | Kilimanjaro | Mount Elgon | Mount Stanley
-2 people | Which Kenyan environmentalist won the 2004 Nobel Peace Prize for founding the Green Belt Movement? | Wangari Maathai | Lupita Nyong'o | Graça Machel | Leymah Gbowee
-2 sport | Which Kenyan became the first person to run a marathon distance in under two hours, in 2019? | Eliud Kipchoge | Haile Gebrselassie | David Rudisha | Kelvin Kiptum
-3 econ | Which Kenyan mobile-phone money service, launched in 2007, transformed banking across Africa? | M-Pesa | PayPal | Alipay | Venmo
-3 geo | Which lake in northern Kenya is the world's largest permanent desert lake? | Lake Turkana | Lake Victoria | Lake Naivasha | Lake Nakuru
-4 hist | What was the 1950s uprising against British colonial rule in Kenya called? | Mau Mau Uprising | Maji Maji Rebellion | Chimurenga | Herero Uprising
-4 people | Who was Kenya's first president, after independence in 1963? | Jomo Kenyatta | Daniel arap Moi | Mwai Kibaki | Tom Mboya
+1 nature | Which annual wildlife spectacle sees over a million wildebeest cross the Mara River? | Great Migration | Big Five | Sardine Run | Safari Rally | The crossing usually happens between July and October as herds follow the rains.
+1 cult | Which semi-nomadic people, known for red shukas and jumping dances, live in southern Kenya? | Maasai | Zulu | Himba | Tuareg | Maasai jumping dances are part of the eunoto ceremony that marks warriors coming of age.
+1 geo | What is the capital of Kenya? | Nairobi | Mombasa | Kampala | Dar es Salaam | The name Nairobi comes from a Maasai phrase meaning "place of cool waters".
+2 geo | Which mountain, Africa's second-highest, gave the country its name? | Mount Kenya | Kilimanjaro | Mount Elgon | Mount Stanley | Mount Kenya is an extinct volcano whose highest peak, Batian, is 5,199 metres.
+2 people | Which Kenyan environmentalist won the 2004 Nobel Peace Prize for founding the Green Belt Movement? | Wangari Maathai | Lupita Nyong'o | Graça Machel | Leymah Gbowee | Her Green Belt Movement planted more than 50 million trees.
+2 sport | Which Kenyan became the first person to run a marathon distance in under two hours, in 2019? | Eliud Kipchoge | Haile Gebrselassie | David Rudisha | Kelvin Kiptum | His 1:59:40 run in Vienna in 2019 was not an official record because it used rotating pacers.
+3 econ | Which Kenyan mobile-phone money service, launched in 2007, transformed banking across Africa? | M-Pesa | PayPal | Alipay | Venmo | M-Pesa ("pesa" means money in Swahili) lets people send money by text message.
+3 geo | Which lake in northern Kenya is the world's largest permanent desert lake? | Lake Turkana | Lake Victoria | Lake Naivasha | Lake Nakuru | It is also called the Jade Sea because of its green-blue colour.
+4 hist | What was the 1950s uprising against British colonial rule in Kenya called? | Mau Mau Uprising | Maji Maji Rebellion | Chimurenga | Herero Uprising | The uprising led to a state of emergency that lasted from 1952 to 1960.
+4 people | Who was Kenya's first president, after independence in 1963? | Jomo Kenyatta | Daniel arap Moi | Mwai Kibaki | Tom Mboya | He was Kenya's prime minister in 1963 and became president when it became a republic in 1964.
 
 ## 800 Uganda
-1 geo | Uganda's capital, Kampala, lies near the shore of which lake, Africa's largest? | Lake Victoria | Lake Tanganyika | Lake Malawi | Lake Chad
-1 nature | Uganda's Bwindi Impenetrable Forest is home to about half the world's population of which ape? | Mountain gorilla | Chimpanzee | Orangutan | Bonobo
-1 hist | Which brutal military dictator ruled Uganda from 1971 to 1979? | Idi Amin | Milton Obote | Yoweri Museveni | Mobutu Sese Seko
-2 hist | Winston Churchill famously called Uganda "the Pearl of..." what? | Africa | the Nile | the Equator | the East
-2 geo | The Nile leaves Lake Victoria to begin its long journey north at which Ugandan town? | Jinja | Entebbe | Gulu | Mbarara
-2 nature | At which falls in Uganda is the Nile forced through a gorge just 7 metres wide? | Murchison Falls | Victoria Falls | Kalambo Falls | Blue Nile Falls
-3 geo | Which glaciated range on Uganda's western border is called the "Mountains of the Moon"? | Rwenzori Mountains | Virunga Mountains | Atlas Mountains | Drakensberg
-3 cult | Which traditional kingdom in Uganda is ruled by a king called the Kabaka? | Buganda | Bunyoro | Toro | Ankole
-4 hist | At which Ugandan airport did Israeli commandos rescue hijacked hostages in 1976? | Entebbe | Kampala Kololo | Gulu | Arua
-4 land | Which thatched royal burial ground of the Buganda kings in Kampala is a UNESCO site? | Kasubi Tombs | Namugongo Shrine | Mengo Palace | Great Zimbabwe
+1 geo | Uganda's capital, Kampala, lies near the shore of which lake, Africa's largest? | Lake Victoria | Lake Tanganyika | Lake Malawi | Lake Chad | Lake Victoria is shared by Uganda, Kenya and Tanzania.
+1 nature | Uganda's Bwindi Impenetrable Forest is home to about half the world's population of which ape? | Mountain gorilla | Chimpanzee | Orangutan | Bonobo | Bwindi is also one of the most biologically diverse forests in East Africa.
+1 hist | Which brutal military dictator ruled Uganda from 1971 to 1979? | Idi Amin | Milton Obote | Yoweri Museveni | Mobutu Sese Seko | He expelled Uganda's Asian community in 1972, giving them 90 days to leave.
+2 hist | Winston Churchill famously called Uganda "the Pearl of..." what? | Africa | the Nile | the Equator | the East | Churchill wrote it in his 1908 book "My African Journey".
+2 geo | The Nile leaves Lake Victoria to begin its long journey north at which Ugandan town? | Jinja | Entebbe | Gulu | Mbarara | John Hanning Speke identified this spot as the Nile's source in 1862.
+2 nature | At which falls in Uganda is the Nile forced through a gorge just 7 metres wide? | Murchison Falls | Victoria Falls | Kalambo Falls | Blue Nile Falls | The river roars through the gap with tremendous force before dropping about 43 metres.
+3 geo | Which glaciated range on Uganda's western border is called the "Mountains of the Moon"? | Rwenzori Mountains | Virunga Mountains | Atlas Mountains | Drakensberg | Mount Stanley's Margherita Peak (5,109 m) is the third-highest point in Africa.
+3 cult | Which traditional kingdom in Uganda is ruled by a king called the Kabaka? | Buganda | Bunyoro | Toro | Ankole | Buganda is the largest of Uganda's traditional kingdoms and gave the country its name.
+4 hist | At which Ugandan airport did Israeli commandos rescue hijacked hostages in 1976? | Entebbe | Kampala Kololo | Gulu | Arua | Only one Israeli commando died in the raid: Yonatan Netanyahu, the brother of a future prime minister.
+4 land | Which thatched royal burial ground of the Buganda kings in Kampala is a UNESCO site? | Kasubi Tombs | Namugongo Shrine | Mengo Palace | Great Zimbabwe | The main tomb building burned down in 2010 and has been rebuilt with traditional methods.
 
 ## 834 Tanzania
-1 geo | What is Africa's highest mountain, in northern Tanzania? | Kilimanjaro | Mount Kenya | Mount Stanley | Mount Meru
-1 nature | Which Tanzanian national park's endless plains host the Great Migration? | Serengeti | Kruger | Etosha | Chobe
-1 geo | Which Tanzanian island off the coast is famous as the "Spice Island" for its cloves? | Zanzibar | Madagascar | Mauritius | Seychelles
-2 nature | Which huge collapsed volcanic caldera in northern Tanzania teems with wildlife? | Ngorongoro Crater | Olduvai Gorge | Menengai Crater | Lake Natron
-2 lang | What is Tanzania's main national language? | Swahili | Amharic | Zulu | Yoruba
-2 people | Which Queen frontman was born Farrokh Bulsara in Zanzibar? | Freddie Mercury | Brian May | Elton John | David Bowie
-3 hist | Which Tanzanian gorge is called the "Cradle of Mankind" for its early human fossils and tools? | Olduvai Gorge | Great Rift Valley | Sterkfontein | Koobi Fora
-3 people | Who was Tanzania's founding president, affectionately called "Mwalimu" (teacher)? | Julius Nyerere | Jomo Kenyatta | Kenneth Kaunda | Benjamin Mkapa
-4 econ | Which blue-violet gemstone has been found in only one small area of the world, near Arusha? | Tanzanite | Sapphire | Amethyst | Lapis lazuli
-4 hist | Which two states united in 1964 to form Tanzania? | Tanganyika and Zanzibar | Tanganyika and Pemba | Zanzibar and Kenya | Tanganyika and Rwanda
+1 geo | What is Africa's highest mountain, in northern Tanzania? | Kilimanjaro | Mount Kenya | Mount Stanley | Mount Meru | Kilimanjaro rises to 5,895 metres and is the highest free-standing mountain in the world.
+1 nature | Which Tanzanian national park's endless plains host the Great Migration? | Serengeti | Kruger | Etosha | Chobe | The name Serengeti comes from a Maasai word meaning "endless plains".
+1 geo | Which Tanzanian island off the coast is famous as the "Spice Island" for its cloves? | Zanzibar | Madagascar | Mauritius | Seychelles | Zanzibar was once one of the world's largest producers of cloves.
+2 nature | Which huge collapsed volcanic caldera in northern Tanzania teems with wildlife? | Ngorongoro Crater | Olduvai Gorge | Menengai Crater | Lake Natron | The crater is about 19 km wide and is home to around 25,000 large animals.
+2 lang | What is Tanzania's main national language? | Swahili | Amharic | Zulu | Yoruba | Swahili has borrowed many words from Arabic, Persian, Portuguese and English.
+2 people | Which Queen frontman was born Farrokh Bulsara in Zanzibar? | Freddie Mercury | Brian May | Elton John | David Bowie | His family moved to England when he was 17 after the 1964 Zanzibar Revolution.
+3 hist | Which Tanzanian gorge is called the "Cradle of Mankind" for its early human fossils and tools? | Olduvai Gorge | Great Rift Valley | Sterkfontein | Koobi Fora | Mary and Louis Leakey made many of their famous finds there.
+3 people | Who was Tanzania's founding president, affectionately called "Mwalimu" (teacher)? | Julius Nyerere | Jomo Kenyatta | Kenneth Kaunda | Benjamin Mkapa | Nyerere was a teacher before entering politics and translated Shakespeare into Swahili.
+4 econ | Which blue-violet gemstone has been found in only one small area of the world, near Arusha? | Tanzanite | Sapphire | Amethyst | Lapis lazuli | Tiffany & Co. named and marketed the stone in 1968.
+4 hist | Which two states united in 1964 to form Tanzania? | Tanganyika and Zanzibar | Tanganyika and Pemba | Zanzibar and Kenya | Tanganyika and Rwanda | The country's name is a blend of the two: TANganyika + ZANzibar.
 
 ## 646 Rwanda
-1 geo | Rwanda is nicknamed the "Land of a Thousand..." what? | Hills | Lakes | Rivers | Volcanoes
-1 nature | Which endangered ape draws visitors to Rwanda's Volcanoes National Park? | Mountain gorilla | Chimpanzee | Orangutan | Bonobo
-1 hist | The 1994 genocide in Rwanda was mainly directed against which group? | Tutsi | Hutu | Twa | Maasai
-2 geo | What is the capital of Rwanda? | Kigali | Kampala | Bujumbura | Goma
-2 cult | Which 2004 film tells the story of a hotel manager sheltering refugees during the genocide? | Hotel Rwanda | Blood Diamond | The Last King of Scotland | Beasts of No Nation
-2 pol | Rwanda has the world's highest proportion of women in which institution? | Parliament | Army | Universities | Police
-3 people | Which American primatologist studied gorillas in Rwanda and was murdered there in 1985? | Dian Fossey | Jane Goodall | Biruté Galdikas | Shirley Strum
-3 nature | Which savanna national park in eastern Rwanda is home to the Big Five? | Akagera | Nyungwe | Volcanoes | Gishwati
-4 cult | What is Rwanda's mandatory monthly community clean-up day called? | Umuganda | Ubuntu | Harambee | Gacaca
-4 econ | In 2008 Rwanda became one of the first countries in the world to ban what? | Plastic bags | Tobacco | Alcohol | Private cars
+1 geo | Rwanda is nicknamed the "Land of a Thousand..." what? | Hills | Lakes | Rivers | Volcanoes | Rwanda's hilly terrain rises from about 950 metres to over 4,500 metres at its volcanoes.
+1 nature | Which endangered ape draws visitors to Rwanda's Volcanoes National Park? | Mountain gorilla | Chimpanzee | Orangutan | Bonobo | Fewer than about 1,100 mountain gorillas remain in the wild.
+1 hist | The 1994 genocide in Rwanda was mainly directed against which group? | Tutsi | Hutu | Twa | Maasai | An estimated 800,000 or more people were killed in about 100 days.
+2 geo | What is the capital of Rwanda? | Kigali | Kampala | Bujumbura | Goma | Kigali is regularly ranked among the cleanest cities in Africa.
+2 cult | Which 2004 film tells the story of a hotel manager sheltering refugees during the genocide? | Hotel Rwanda | Blood Diamond | The Last King of Scotland | Beasts of No Nation | The real hotel manager, Paul Rusesabagina, sheltered over 1,200 people at the Hôtel des Mille Collines.
+2 pol | Rwanda has the world's highest proportion of women in which institution? | Parliament | Army | Universities | Police | Women have held over 60% of the seats in Rwanda's lower house since 2013.
+3 people | Which American primatologist studied gorillas in Rwanda and was murdered there in 1985? | Dian Fossey | Jane Goodall | Biruté Galdikas | Shirley Strum | Her story was told in the 1988 film "Gorillas in the Mist".
+3 nature | Which savanna national park in eastern Rwanda is home to the Big Five? | Akagera | Nyungwe | Volcanoes | Gishwati | Lions were reintroduced to Akagera in 2015 and rhinos in 2017.
+4 cult | What is Rwanda's mandatory monthly community clean-up day called? | Umuganda | Ubuntu | Harambee | Gacaca | Umuganda is held on the last Saturday of every month.
+4 econ | In 2008 Rwanda became one of the first countries in the world to ban what? | Plastic bags | Tobacco | Alcohol | Private cars | Visitors' luggage is checked for plastic bags at the airport.
 
 ## 108 Burundi
-1 geo | Burundi borders the northeastern shore of which long, deep lake? | Lake Tanganyika | Lake Victoria | Lake Malawi | Lake Turkana
-1 geo | Burundi is a small landlocked country in which part of Africa? | East-Central Africa | North Africa | West Africa | The Sahel
-1 lang | What is Burundi's national language? | Kirundi | Swahili | Amharic | Lingala
-2 cult | Burundi's royal ritual of which performing art is on UNESCO's intangible heritage list? | Drumming | Weaving | Pottery | Mask-making
-2 geo | Which city became Burundi's political capital in 2019, replacing Bujumbura? | Gitega | Ngozi | Kigali | Muyinga
-2 hist | As part of Ruanda-Urundi, Burundi was administered by which country until 1962? | Belgium | France | United Kingdom | Portugal
-3 geo | Burundi claims the southernmost source of which great river? | Nile | Congo | Zambezi | Niger
-3 cult | What is the largest ethnic group in Burundi? | Hutu | Tutsi | Twa | Maasai
-4 nature | What was the nickname of the giant Nile crocodile blamed for hundreds of deaths along Burundi's Ruzizi River? | Gustave | Lolong | Sweetheart | Kalia
-4 econ | What is the currency of Burundi? | Burundian franc | Burundian shilling | Kwacha | Birr
+1 geo | Burundi borders the northeastern shore of which long, deep lake? | Lake Tanganyika | Lake Victoria | Lake Malawi | Lake Turkana | Lake Tanganyika is the second-deepest lake in the world, at about 1,470 metres.
+1 geo | Burundi is a small landlocked country in which part of Africa? | East-Central Africa | North Africa | West Africa | The Sahel | Burundi is one of the most densely populated countries in Africa.
+1 lang | What is Burundi's national language? | Kirundi | Swahili | Amharic | Lingala | Kirundi is closely related to Kinyarwanda, spoken in neighbouring Rwanda.
+2 cult | Burundi's royal ritual of which performing art is on UNESCO's intangible heritage list? | Drumming | Weaving | Pottery | Mask-making | The drummers perform with huge drums balanced on their heads.
+2 geo | Which city became Burundi's political capital in 2019, replacing Bujumbura? | Gitega | Ngozi | Kigali | Muyinga | Gitega is close to the centre of the country and was the old royal capital.
+2 hist | As part of Ruanda-Urundi, Burundi was administered by which country until 1962? | Belgium | France | United Kingdom | Portugal | Ruanda-Urundi was a League of Nations mandate given to Belgium after World War I.
+3 geo | Burundi claims the southernmost source of which great river? | Nile | Congo | Zambezi | Niger | A small pyramid marks the spring near Rutovu that Burundi claims as the Nile's southernmost source.
+3 cult | What is the largest ethnic group in Burundi? | Hutu | Tutsi | Twa | Maasai | Hutu make up about 85% of the population, with Tutsi about 14%.
+4 nature | What was the nickname of the giant Nile crocodile blamed for hundreds of deaths along Burundi's Ruzizi River? | Gustave | Lolong | Sweetheart | Kalia | Gustave was estimated to be about 6 metres long and has never been caught.
+4 econ | What is the currency of Burundi? | Burundian franc | Burundian shilling | Kwacha | Birr | Burundi's franc has been the currency since 1964.
 
 ## 728 South Sudan
-1 hist | In which year did South Sudan become independent, as the world's newest country? | 2011 | 1993 | 2002 | 2020
-1 geo | From which country did South Sudan gain independence? | Sudan | Ethiopia | Kenya | Uganda
-1 geo | What is the capital of South Sudan? | Juba | Khartoum | Malakal | Wau
-2 geo | Which river flows north through the heart of South Sudan? | White Nile | Blue Nile | Congo | Niger
-2 nature | What is the vast swamp in South Sudan, one of the world's largest wetlands? | Sudd | Okavango Delta | Pantanal | Everglades
-2 nature | South Sudan hosts one of the largest land mammal migrations, of which antelope? | White-eared kob | Wildebeest | Springbok | Impala
-3 cult | Which pastoral people of South Sudan are famous for their height and their cattle culture? | Dinka | Maasai | Zulu | Tuareg
-3 people | Which South Sudanese-born NBA player, at 2.31 m, was one of the tallest in league history? | Manute Bol | Dikembe Mutombo | Hakeem Olajuwon | Luol Deng
-4 econ | South Sudan's government revenue depends almost entirely on exports of what? | Oil | Gold | Coffee | Timber
-4 nature | Which national park in eastern South Sudan is central to the great kob migration? | Boma National Park | Kidepo Valley | Garamba | Serengeti
+1 hist | In which year did South Sudan become independent, as the world's newest country? | 2011 | 1993 | 2002 | 2020 | South Sudan became independent on 9 July 2011 after a referendum with 98.8% in favour.
+1 geo | From which country did South Sudan gain independence? | Sudan | Ethiopia | Kenya | Uganda | Independence followed decades of civil war between the north and the south.
+1 geo | What is the capital of South Sudan? | Juba | Khartoum | Malakal | Wau | Juba sits on the banks of the White Nile.
+2 geo | Which river flows north through the heart of South Sudan? | White Nile | Blue Nile | Congo | Niger | The White Nile meets the Blue Nile at Khartoum, in Sudan.
+2 nature | What is the vast swamp in South Sudan, one of the world's largest wetlands? | Sudd | Okavango Delta | Pantanal | Everglades | The Sudd can grow to well over 100,000 km² in the rainy season.
+2 nature | South Sudan hosts one of the largest land mammal migrations, of which antelope? | White-eared kob | Wildebeest | Springbok | Impala | Up to about a million kob may migrate each year, rivalling the Serengeti's wildebeest.
+3 cult | Which pastoral people of South Sudan are famous for their height and their cattle culture? | Dinka | Maasai | Zulu | Tuareg | Dinka cattle are central to marriage, and men often sing songs about their favourite ox.
+3 people | Which South Sudanese-born NBA player, at 2.31 m, was one of the tallest in league history? | Manute Bol | Dikembe Mutombo | Hakeem Olajuwon | Luol Deng | Bol was also one of the NBA's best shot-blockers and gave most of his earnings to causes in Sudan.
+4 econ | South Sudan's government revenue depends almost entirely on exports of what? | Oil | Gold | Coffee | Timber | Oil provides over 90% of government revenue.
+4 nature | Which national park in eastern South Sudan is central to the great kob migration? | Boma National Park | Kidepo Valley | Garamba | Serengeti | Boma was declared a national park in 1986.
 
 ## 450 Madagascar
-1 nature | Which primates are found in the wild only on Madagascar? | Lemurs | Gorillas | Orangutans | Baboons
-1 geo | Madagascar is the world's fourth-largest what? | Island | Desert | Lake | Peninsula
-1 econ | Madagascar produces most of the world's natural supply of which flavouring? | Vanilla | Cinnamon | Saffron | Nutmeg
-2 land | Which dirt road lined with giant ancient trees is one of Madagascar's most iconic sights? | Avenue of the Baobabs | Redwood Highway | Avenue of the Palms | Dragon Tree Row
-2 geo | What is the capital of Madagascar? | Antananarivo | Toamasina | Moroni | Port Louis
-2 nature | Which cat-like predator is Madagascar's largest native carnivore? | Fossa | Civet | Lynx | Genet
-3 nature | Which reserve in western Madagascar is famous for its razor-sharp limestone "forest"? | Tsingy de Bemaraha | Isalo | Masoala | Andasibe
-3 hist | Which European country ruled Madagascar as a colony from 1897 to 1960? | France | United Kingdom | Portugal | Netherlands
-4 nature | Which extinct giant flightless bird of Madagascar laid the largest eggs of any known animal? | Elephant bird | Moa | Dodo | Great auk
-4 lang | Malagasy is most closely related to languages spoken on which island? | Borneo | Sri Lanka | Sicily | Zanzibar
+1 nature | Which primates are found in the wild only on Madagascar? | Lemurs | Gorillas | Orangutans | Baboons | Madagascar has over 100 kinds of lemur, from the 30-gram mouse lemur to the large indri.
+1 geo | Madagascar is the world's fourth-largest what? | Island | Desert | Lake | Peninsula | It split from India about 88 million years ago, which is why so much of its wildlife is unique.
+1 econ | Madagascar produces most of the world's natural supply of which flavouring? | Vanilla | Cinnamon | Saffron | Nutmeg | Vanilla is an orchid, and each flower must be pollinated by hand in Madagascar.
+2 land | Which dirt road lined with giant ancient trees is one of Madagascar's most iconic sights? | Avenue of the Baobabs | Redwood Highway | Avenue of the Palms | Dragon Tree Row | Six of the world's nine baobab species are found only in Madagascar.
+2 geo | What is the capital of Madagascar? | Antananarivo | Toamasina | Moroni | Port Louis | Locals usually call the capital simply "Tana".
+2 nature | Which cat-like predator is Madagascar's largest native carnivore? | Fossa | Civet | Lynx | Genet | The fossa looks like a cat but is more closely related to the mongoose.
+3 nature | Which reserve in western Madagascar is famous for its razor-sharp limestone "forest"? | Tsingy de Bemaraha | Isalo | Masoala | Andasibe | "Tsingy" roughly means "where one cannot walk barefoot".
+3 hist | Which European country ruled Madagascar as a colony from 1897 to 1960? | France | United Kingdom | Portugal | Netherlands | France made Madagascar a colony after invading in 1895.
+4 nature | Which extinct giant flightless bird of Madagascar laid the largest eggs of any known animal? | Elephant bird | Moa | Dodo | Great auk | Elephant bird eggs could hold about 7 litres, roughly 150 chicken eggs.
+4 lang | Malagasy is most closely related to languages spoken on which island? | Borneo | Sri Lanka | Sicily | Zanzibar | The island's first settlers arrived from Borneo by canoe over 1,500 years ago.
 
 ## 480 Mauritius
-1 nature | Which famous extinct flightless bird lived only on Mauritius? | Dodo | Moa | Great auk | Elephant bird
-1 geo | Mauritius is an island nation in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Southern Ocean
-1 econ | Which crop traditionally dominated the Mauritian economy? | Sugarcane | Coffee | Cocoa | Rubber
-2 geo | What is the capital of Mauritius? | Port Louis | Victoria | Moroni | Saint-Denis
-2 econ | Which 1847 stamps, among the rarest in the world, are prized by collectors? | Mauritius "Post Office" stamps | Penny Black | Inverted Jenny | British Guiana 1c magenta
-2 nature | Off Le Morne, sand flowing into a deep trench creates the illusion of what? | An underwater waterfall | A floating island | A blue hole | A sea monster
-3 land | Which area in Mauritius is famous for sand dunes of seven distinct colours? | Chamarel | Le Morne | Black River Gorges | Pamplemousses
-3 lang | Which language is most widely spoken at home in Mauritius? | Mauritian Creole | French | English | Bhojpuri
-4 hist | Which immigration depot in Port Louis, where indentured labourers from India arrived, is a UNESCO site? | Aapravasi Ghat | Le Morne Brabant | Fort Adelaide | Le Caudan
-4 people | Which Dutch prince is Mauritius named after? | Maurice of Nassau | William of Orange | Frederick Henry | Johan Maurits
+1 nature | Which famous extinct flightless bird lived only on Mauritius? | Dodo | Moa | Great auk | Elephant bird | The dodo was extinct by the 1680s, less than a century after Dutch sailors arrived.
+1 geo | Mauritius is an island nation in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Southern Ocean | Mauritius lies about 2,000 km off the southeast coast of Africa.
+1 econ | Which crop traditionally dominated the Mauritian economy? | Sugarcane | Coffee | Cocoa | Rubber | Sugarcane covered most of the island's farmland for over a century.
+2 geo | What is the capital of Mauritius? | Port Louis | Victoria | Moroni | Saint-Denis | Port Louis was founded by the French in 1735.
+2 econ | Which 1847 stamps, among the rarest in the world, are prized by collectors? | Mauritius "Post Office" stamps | Penny Black | Inverted Jenny | British Guiana 1c magenta | Only a few dozen of the "Post Office" stamps are known to survive.
+2 nature | Off Le Morne, sand flowing into a deep trench creates the illusion of what? | An underwater waterfall | A floating island | A blue hole | A sea monster | The illusion is best seen from the air, as sand and silt drift off an underwater shelf.
+3 land | Which area in Mauritius is famous for sand dunes of seven distinct colours? | Chamarel | Le Morne | Black River Gorges | Pamplemousses | The colours come from volcanic rock rich in iron and aluminium.
+3 lang | Which language is most widely spoken at home in Mauritius? | Mauritian Creole | French | English | Bhojpuri | Mauritian Creole is French-based, but English is the language of parliament.
+4 hist | Which immigration depot in Port Louis, where indentured labourers from India arrived, is a UNESCO site? | Aapravasi Ghat | Le Morne Brabant | Fort Adelaide | Le Caudan | Around half a million indentured labourers passed through the depot between 1849 and 1923.
+4 people | Which Dutch prince is Mauritius named after? | Maurice of Nassau | William of Orange | Frederick Henry | Johan Maurits | The Dutch named the island in 1598 and held it until 1710.
 
 ## 690 Seychelles
-1 geo | The Seychelles is an archipelago of about 115 islands in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Arctic Ocean
-1 nature | Which palm, with the world's heaviest seed, grows naturally only in the Seychelles? | Coco de mer | Coconut palm | Date palm | Talipot palm
-1 econ | Apart from tourism, what is the Seychelles' most important industry? | Tuna fishing | Oil drilling | Mining | Car manufacturing
-2 geo | What is the capital of the Seychelles, one of the world's smallest capitals? | Victoria | Port Louis | Malé | Moroni
-2 nature | Which remote Seychelles atoll is home to about 100,000 giant tortoises? | Aldabra | Bikini | Mahé | Praslin
-2 pol | The Seychelles is Africa's smallest country both by area and by what? | Population | Coastline | Number of islands | Altitude
-3 land | Which UNESCO-listed valley on Praslin is a forest of coco de mer palms? | Vallée de Mai | Morne Seychellois | Anse Lazio | Anse Source d'Argent
-3 hist | Which country ruled the Seychelles before independence in 1976? | United Kingdom | France | Portugal | India
-4 geo | What is the largest island in the Seychelles? | Mahé | Praslin | La Digue | Silhouette
-4 lang | Seychellois Creole, the most widely spoken language, is based on which European language? | French | English | Portuguese | Dutch
+1 geo | The Seychelles is an archipelago of about 115 islands in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Arctic Ocean | Its islands are scattered across about 1.3 million km² of ocean.
+1 nature | Which palm, with the world's heaviest seed, grows naturally only in the Seychelles? | Coco de mer | Coconut palm | Date palm | Talipot palm | A coco de mer seed can weigh up to about 25 kg.
+1 econ | Apart from tourism, what is the Seychelles' most important industry? | Tuna fishing | Oil drilling | Mining | Car manufacturing | Port Victoria is one of the largest tuna canning hubs in the Indian Ocean.
+2 geo | What is the capital of the Seychelles, one of the world's smallest capitals? | Victoria | Port Louis | Malé | Moroni | You can walk across central Victoria in a few minutes.
+2 nature | Which remote Seychelles atoll is home to about 100,000 giant tortoises? | Aldabra | Bikini | Mahé | Praslin | The tortoises outnumber people on Aldabra by a huge margin, since only researchers live there.
+2 pol | The Seychelles is Africa's smallest country both by area and by what? | Population | Coastline | Number of islands | Altitude | Seychelles has roughly 100,000 people, the fewest of any African country.
+3 land | Which UNESCO-listed valley on Praslin is a forest of coco de mer palms? | Vallée de Mai | Morne Seychellois | Anse Lazio | Anse Source d'Argent | The palms there can grow to about 30 metres and live for centuries.
+3 hist | Which country ruled the Seychelles before independence in 1976? | United Kingdom | France | Portugal | India | The islands were French until 1814, when they passed to Britain.
+4 geo | What is the largest island in the Seychelles? | Mahé | Praslin | La Digue | Silhouette | Mahé is home to around 90% of the population.
+4 lang | Seychellois Creole, the most widely spoken language, is based on which European language? | French | English | Portuguese | Dutch | Creole, English and French are all official languages.
 
 ## 174 Comoros
-1 geo | Comoros lies between Madagascar and which mainland country? | Mozambique | South Africa | Kenya | Somalia
-1 econ | Comoros is one of the world's top producers of ylang-ylang, used mainly in what? | Perfume | Medicine | Bread | Fuel
-1 geo | Comoros is an archipelago in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Mediterranean Sea
-2 geo | Which island of the Comoros archipelago remains under French administration? | Mayotte | Réunion | Anjouan | Mohéli
-2 nature | Which "living fossil" fish, once thought extinct for 66 million years, lives in Comoros waters? | Coelacanth | Lungfish | Sturgeon | Hagfish
-2 geo | What is the capital of Comoros? | Moroni | Mamoudzou | Port Louis | Antananarivo
-3 nature | Which active volcano on Grande Comore has one of the largest craters in the world? | Mount Karthala | Piton de la Fournaise | Nyiragongo | Mount Cameroon
-3 hist | Which French mercenary was involved in several coups in Comoros between 1975 and 1995? | Bob Denard | Mike Hoare | Jean Schramme | Rolf Steiner
-4 cult | What is the Comorian "grand mariage" (anda)? | A lavish wedding that confers social status | A royal coronation | A harvest festival | A funeral rite
-4 lang | Comorian (Shikomori) is most closely related to which language? | Swahili | Malagasy | Arabic | Zulu
+1 geo | Comoros lies between Madagascar and which mainland country? | Mozambique | South Africa | Kenya | Somalia | Comoros has three main islands: Grande Comore, Mohéli and Anjouan.
+1 econ | Comoros is one of the world's top producers of ylang-ylang, used mainly in what? | Perfume | Medicine | Bread | Fuel | The islands have been nicknamed the "Perfume Islands" for their ylang-ylang and vanilla.
+1 geo | Comoros is an archipelago in which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Mediterranean Sea | The archipelago sits at the northern end of the Mozambique Channel.
+2 geo | Which island of the Comoros archipelago remains under French administration? | Mayotte | Réunion | Anjouan | Mohéli | Mayotte voted to stay French in 1974 and became an overseas department in 2011.
+2 nature | Which "living fossil" fish, once thought extinct for 66 million years, lives in Comoros waters? | Coelacanth | Lungfish | Sturgeon | Hagfish | The coelacanth was "rediscovered" in South Africa in 1938; most live near the Comoros.
+2 geo | What is the capital of Comoros? | Moroni | Mamoudzou | Port Louis | Antananarivo | The capital, Moroni, sits on Grande Comore at the foot of the volcano.
+3 nature | Which active volcano on Grande Comore has one of the largest craters in the world? | Mount Karthala | Piton de la Fournaise | Nyiragongo | Mount Cameroon | Karthala has erupted more than 20 times since the 19th century.
+3 hist | Which French mercenary was involved in several coups in Comoros between 1975 and 1995? | Bob Denard | Mike Hoare | Jean Schramme | Rolf Steiner | Denard and his mercenaries at times effectively ran the country's security.
+4 cult | What is the Comorian "grand mariage" (anda)? | A lavish wedding that confers social status | A royal coronation | A harvest festival | A funeral rite | A grand mariage can cost a family the savings of a lifetime.
+4 lang | Comorian (Shikomori) is most closely related to which language? | Swahili | Malagasy | Arabic | Zulu | Comorian, French and Arabic are the three official languages.
 
 ## 454 Malawi
-1 geo | Malawi is dominated by which great lake, the third-largest in Africa? | Lake Malawi | Lake Victoria | Lake Tanganyika | Lake Chad
-1 geo | Malawi's nickname is "The Warm Heart of..." what? | Africa | the World | the Rift | the South
-1 econ | Malawi's main export crop is which leaf? | Tobacco | Tea | Coffee | Mint
-2 nature | Lake Malawi has more species of which fish family than any other lake on Earth? | Cichlids | Salmon | Catfish | Trout
-2 geo | What is the capital of Malawi? | Lilongwe | Blantyre | Lusaka | Harare
-2 people | Malawi's city of Blantyre is named after the Scottish birthplace of which explorer? | David Livingstone | Mungo Park | Henry Morton Stanley | Cecil Rhodes
-3 hist | What was Malawi called as a British protectorate before 1964? | Nyasaland | Rhodesia | Tanganyika | Bechuanaland
-3 people | Who became Malawi's first female president in 2012? | Joyce Banda | Ellen Johnson Sirleaf | Graça Machel | Sahle-Work Zewde
-4 hist | Who ruled Malawi as "President for Life" until multiparty elections in 1994? | Hastings Kamuzu Banda | Bakili Muluzi | Bingu wa Mutharika | Kenneth Kaunda
-4 land | Which national park at the southern end of Lake Malawi was among the first freshwater parks protected for its fish? | Lake Malawi National Park | Liwonde National Park | Nyika National Park | Kasungu National Park
+1 geo | Malawi is dominated by which great lake, the third-largest in Africa? | Lake Malawi | Lake Victoria | Lake Tanganyika | Lake Chad | Lake Malawi covers about a fifth of the country's area.
+1 geo | Malawi's nickname is "The Warm Heart of..." what? | Africa | the World | the Rift | the South | The nickname refers to the welcoming nature of Malawians.
+1 econ | Malawi's main export crop is which leaf? | Tobacco | Tea | Coffee | Mint | Tobacco brings in more than half of Malawi's export earnings.
+2 nature | Lake Malawi has more species of which fish family than any other lake on Earth? | Cichlids | Salmon | Catfish | Trout | Lake Malawi may have 700 to 1,000 cichlid species, most found nowhere else.
+2 geo | What is the capital of Malawi? | Lilongwe | Blantyre | Lusaka | Harare | Lilongwe replaced Zomba as the capital in 1975.
+2 people | Malawi's city of Blantyre is named after the Scottish birthplace of which explorer? | David Livingstone | Mungo Park | Henry Morton Stanley | Cecil Rhodes | Livingstone first reached Lake Malawi in 1859 and called it the "lake of stars".
+3 hist | What was Malawi called as a British protectorate before 1964? | Nyasaland | Rhodesia | Tanganyika | Bechuanaland | The lake's old name, Nyasa, simply means "lake" in a local language.
+3 people | Who became Malawi's first female president in 2012? | Joyce Banda | Ellen Johnson Sirleaf | Graça Machel | Sahle-Work Zewde | She took office after President Bingu wa Mutharika died suddenly.
+4 hist | Who ruled Malawi as "President for Life" until multiparty elections in 1994? | Hastings Kamuzu Banda | Bakili Muluzi | Bingu wa Mutharika | Kenneth Kaunda | Banda led Malawi from independence in 1964 for three decades.
+4 land | Which national park at the southern end of Lake Malawi was among the first freshwater parks protected for its fish? | Lake Malawi National Park | Liwonde National Park | Nyika National Park | Kasungu National Park | The park became a UNESCO World Heritage site in 1984.
 
 ## 508 Mozambique
-1 geo | Mozambique has a long coastline on which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Southern Ocean
-1 pol | Which weapon appears on Mozambique's flag, making it unique among national flags? | AK-47 rifle | Sword | Spear | Cannon
-1 lang | What is Mozambique's official language? | Portuguese | English | French | Swahili
-2 geo | What is the capital of Mozambique? | Maputo | Beira | Nampula | Lusaka
-2 nature | Which national park in central Mozambique has been famously restored after the civil war? | Gorongosa | Kruger | Etosha | Chobe
-2 geo | Which channel separates Mozambique from Madagascar? | Mozambique Channel | Strait of Madagascar | Zanzibar Channel | Comoros Strait
-3 land | Which UNESCO-listed island gave the country its name and was the capital of Portuguese East Africa? | Island of Mozambique | Inhaca | Bazaruto | Ibo
-3 people | Who became Mozambique's first president at independence in 1975? | Samora Machel | Joaquim Chissano | Eduardo Mondlane | Armando Guebuza
-4 econ | Which huge hydroelectric dam on the Zambezi is in Mozambique? | Cahora Bassa | Kariba | Inga | Aswan
-4 nature | Which archipelago off Mozambique is a refuge for East Africa's last viable dugong population? | Bazaruto | Bijagós | Comoros | Zanzibar
+1 geo | Mozambique has a long coastline on which ocean? | Indian Ocean | Atlantic Ocean | Pacific Ocean | Southern Ocean | Mozambique's coastline is about 2,500 km long.
+1 pol | Which weapon appears on Mozambique's flag, making it unique among national flags? | AK-47 rifle | Sword | Spear | Cannon | The flag also shows a hoe and a book, representing agriculture and education.
+1 lang | What is Mozambique's official language? | Portuguese | English | French | Swahili | Mozambique was a Portuguese colony for nearly five centuries.
+2 geo | What is the capital of Mozambique? | Maputo | Beira | Nampula | Lusaka | Maputo was called Lourenço Marques until 1976.
+2 nature | Which national park in central Mozambique has been famously restored after the civil war? | Gorongosa | Kruger | Etosha | Chobe | The restoration project has brought back elephants, lions and wild dogs.
+2 geo | Which channel separates Mozambique from Madagascar? | Mozambique Channel | Strait of Madagascar | Zanzibar Channel | Comoros Strait | The channel is about 400 km wide at its narrowest point.
+3 land | Which UNESCO-listed island gave the country its name and was the capital of Portuguese East Africa? | Island of Mozambique | Inhaca | Bazaruto | Ibo | Vasco da Gama visited the island in 1498 on his way to India.
+3 people | Who became Mozambique's first president at independence in 1975? | Samora Machel | Joaquim Chissano | Eduardo Mondlane | Armando Guebuza | Machel died in a plane crash in South Africa in 1986.
+4 econ | Which huge hydroelectric dam on the Zambezi is in Mozambique? | Cahora Bassa | Kariba | Inga | Aswan | It is one of the largest hydroelectric schemes in southern Africa.
+4 nature | Which archipelago off Mozambique is a refuge for East Africa's last viable dugong population? | Bazaruto | Bijagós | Comoros | Zanzibar | Bazaruto's five islands are protected as a national park.

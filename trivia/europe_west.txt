@@ -2,289 +2,301 @@
 # Format: <difficulty 1-4> <category> | question | CORRECT | wrong | wrong | wrong
 
 ## 250 France
-1 land | Which Paris landmark was completed as the centrepiece of the 1889 World's Fair? | Eiffel Tower | Arc de Triomphe | Grand Palais | Sacré-Cœur
-1 food | Which French region gives its name to a sparkling wine that may only be produced there? | Champagne | Burgundy | Alsace | Provence
-1 hist | Which French military leader crowned himself Emperor in 1804? | Napoleon Bonaparte | Louis XIV | Charles de Gaulle | Cardinal Richelieu
-2 hist | The storming of which Paris fortress-prison on 14 July 1789 is celebrated as France's national day? | The Bastille | The Conciergerie | The Louvre | Château de Vincennes
-2 geo | What is the highest mountain in the Alps, on the French–Italian border? | Mont Blanc | Matterhorn | Monte Rosa | Grand Combin
-2 cult | Which French painter's "Water Lilies" series was painted in his garden at Giverny? | Claude Monet | Paul Cézanne | Édouard Manet | Pierre-Auguste Renoir
-3 geo | Europe's main spaceport is in French Guiana. In which town is it located? | Kourou | Cayenne | Saint-Laurent-du-Maroni | Rémire-Montjoly
-3 pol | What is the name of the female figure who personifies the French Republic, often shown in a Phrygian cap? | Marianne | Jeanne | Gallia | Céleste
-4 hist | Which 1598 decree by Henry IV granted religious tolerance to French Protestants? | Edict of Nantes | Edict of Fontainebleau | Peace of Westphalia | Edict of Milan
-4 geo | Which is the longest river flowing entirely within France? | Loire | Seine | Rhône | Garonne
+1 land | Which Paris landmark was completed as the centrepiece of the 1889 World's Fair? | Eiffel Tower | Arc de Triomphe | Grand Palais | Sacré-Cœur | The Eiffel Tower was meant to stand for only 20 years.
+1 food | Which French region gives its name to a sparkling wine that may only be produced there? | Champagne | Burgundy | Alsace | Provence | Only sparkling wine from the Champagne region can legally be called champagne.
+1 hist | Which French military leader crowned himself Emperor in 1804? | Napoleon Bonaparte | Louis XIV | Charles de Gaulle | Cardinal Richelieu | Napoleon was actually of average height for his time; the "short" myth came partly from British cartoons.
+2 hist | The storming of which Paris fortress-prison on 14 July 1789 is celebrated as France's national day? | The Bastille | The Conciergerie | The Louvre | Château de Vincennes | The Bastille held only seven prisoners when it was stormed.
+2 geo | What is the highest mountain in the Alps, on the French–Italian border? | Mont Blanc | Matterhorn | Monte Rosa | Grand Combin | Mont Blanc is about 4,806 metres tall, and its height changes with its ice cap.
+2 cult | Which French painter's "Water Lilies" series was painted in his garden at Giverny? | Claude Monet | Paul Cézanne | Édouard Manet | Pierre-Auguste Renoir | Monet painted about 250 versions of his water lilies.
+3 geo | Europe's main spaceport is in French Guiana. In which town is it located? | Kourou | Cayenne | Saint-Laurent-du-Maroni | Rémire-Montjoly | Kourou was chosen because launches near the equator get an extra boost from Earth's spin.
+3 pol | What is the name of the female figure who personifies the French Republic, often shown in a Phrygian cap? | Marianne | Jeanne | Gallia | Céleste | Marianne's face on stamps and statues has been modelled on famous French women.
+4 hist | Which 1598 decree by Henry IV granted religious tolerance to French Protestants? | Edict of Nantes | Edict of Fontainebleau | Peace of Westphalia | Edict of Milan | Louis XIV cancelled the Edict of Nantes in 1685.
+4 geo | Which is the longest river flowing entirely within France? | Loire | Seine | Rhône | Garonne | The Loire is about 1,000 km long and its valley is famous for its castles.
 
 ## 276 Germany
-1 hist | In which year did the Berlin Wall fall? | 1989 | 1991 | 1985 | 1961
-1 food | Which German city hosts the original Oktoberfest? | Munich | Berlin | Cologne | Hamburg
-1 people | Which composer, born in Bonn in 1770, set Schiller's "Ode to Joy" in his Ninth Symphony? | Ludwig van Beethoven | Johann Sebastian Bach | Richard Wagner | Johannes Brahms
-2 land | Which fairy-tale castle in Bavaria was built for King Ludwig II? | Neuschwanstein | Hohenzollern Castle | Sanssouci | Heidelberg Castle
-2 geo | Which major river flows past Cologne, Düsseldorf and Bonn? | Rhine | Elbe | Danube | Main
-2 econ | Which German city is home to the European Central Bank? | Frankfurt | Berlin | Munich | Stuttgart
-3 hist | Who developed movable-type printing in Mainz around 1440? | Johannes Gutenberg | Martin Luther | Albrecht Dürer | Johannes Kepler
-3 pol | What is the name of Germany's directly elected federal parliament? | Bundestag | Reichsrat | Landtag | Volkskammer
-4 geo | What is Germany's highest mountain? | Zugspitze | Watzmann | Feldberg | Brocken
-4 hist | In which palace was the German Empire proclaimed in January 1871? | Palace of Versailles | Sanssouci | Charlottenburg Palace | Schönbrunn Palace
+1 hist | In which year did the Berlin Wall fall? | 1989 | 1991 | 1985 | 1961 | The Wall fell on 9 November 1989 and Germany reunified in 1990.
+1 food | Which German city hosts the original Oktoberfest? | Munich | Berlin | Cologne | Hamburg | Oktoberfest actually begins in September.
+1 people | Which composer, born in Bonn in 1770, set Schiller's "Ode to Joy" in his Ninth Symphony? | Ludwig van Beethoven | Johann Sebastian Bach | Richard Wagner | Johannes Brahms | Beethoven was almost completely deaf when he wrote the Ninth Symphony.
+2 land | Which fairy-tale castle in Bavaria was built for King Ludwig II? | Neuschwanstein | Hohenzollern Castle | Sanssouci | Heidelberg Castle | Neuschwanstein inspired Disney's Sleeping Beauty Castle.
+2 geo | Which major river flows past Cologne, Düsseldorf and Bonn? | Rhine | Elbe | Danube | Main | The Rhine is about 1,230 km long.
+2 econ | Which German city is home to the European Central Bank? | Frankfurt | Berlin | Munich | Stuttgart | Frankfurt is nicknamed "Mainhattan" for its skyscrapers on the Main River.
+3 hist | Who developed movable-type printing in Mainz around 1440? | Johannes Gutenberg | Martin Luther | Albrecht Dürer | Johannes Kepler | Gutenberg's Bible is one of the first books printed with movable type in Europe.
+3 pol | What is the name of Germany's directly elected federal parliament? | Bundestag | Reichsrat | Landtag | Volkskammer | The Bundestag meets in the Reichstag building, topped by a glass dome.
+4 geo | What is Germany's highest mountain? | Zugspitze | Watzmann | Feldberg | Brocken | The Zugspitze is 2,962 metres tall.
+4 hist | In which palace was the German Empire proclaimed in January 1871? | Palace of Versailles | Sanssouci | Charlottenburg Palace | Schönbrunn Palace | The German emperor was proclaimed in the Hall of Mirrors.
 
 ## 826 United Kingdom
-1 land | What is the nickname of the great bell in the clock tower of the Palace of Westminster? | Big Ben | Great Tom | Great Paul | Little John
-1 people | Which playwright was born in Stratford-upon-Avon in 1564? | William Shakespeare | Christopher Marlowe | Ben Jonson | Geoffrey Chaucer
-1 hist | In which year did William the Conqueror win the Battle of Hastings? | 1066 | 1086 | 1215 | 1415
-2 land | Which prehistoric stone circle stands on Salisbury Plain? | Stonehenge | Avebury | Callanish | Castlerigg
-2 geo | What is the highest mountain in the United Kingdom? | Ben Nevis | Snowdon | Scafell Pike | Ben Macdui
-2 geo | Which is the longest river in the United Kingdom? | River Severn | River Thames | River Trent | River Tay
-3 hist | Which charter did King John seal at Runnymede in 1215? | Magna Carta | Bill of Rights | Domesday Book | Act of Union
-3 sport | Which English town, through its famous school, gave its name to a football code in the 1800s? | Rugby | Eton | Harrow | Winchester
-4 geo | The islands of Yell and Unst belong to which Scottish archipelago? | Shetland | Orkney | Outer Hebrides | Inner Hebrides
-4 hist | Which 1707 legislation merged the parliaments of England and Scotland? | Acts of Union | Act of Settlement | Treaty of Edinburgh | Statute of Westminster
+1 land | What is the nickname of the great bell in the clock tower of the Palace of Westminster? | Big Ben | Great Tom | Great Paul | Little John | Big Ben is the name of the bell; the tower was renamed Elizabeth Tower in 2012.
+1 people | Which playwright was born in Stratford-upon-Avon in 1564? | William Shakespeare | Christopher Marlowe | Ben Jonson | Geoffrey Chaucer | Shakespeare added hundreds of words to English, like "lonely" and "bedroom".
+1 hist | In which year did William the Conqueror win the Battle of Hastings? | 1066 | 1086 | 1215 | 1415 | The Bayeux Tapestry tells the story of the battle.
+2 land | Which prehistoric stone circle stands on Salisbury Plain? | Stonehenge | Avebury | Callanish | Castlerigg | Stonehenge's stones line up with the sunrise at the summer solstice.
+2 geo | What is the highest mountain in the United Kingdom? | Ben Nevis | Snowdon | Scafell Pike | Ben Macdui | Ben Nevis is 1,345 metres tall.
+2 geo | Which is the longest river in the United Kingdom? | River Severn | River Thames | River Trent | River Tay | The Severn is about 354 km long.
+3 hist | Which charter did King John seal at Runnymede in 1215? | Magna Carta | Bill of Rights | Domesday Book | Act of Union | Four original copies of the 1215 Magna Carta still exist.
+3 sport | Which English town, through its famous school, gave its name to a football code in the 1800s? | Rugby | Eton | Harrow | Winchester | Legend says a pupil, William Webb Ellis, first picked up the ball and ran with it in 1823.
+4 geo | The islands of Yell and Unst belong to which Scottish archipelago? | Shetland | Orkney | Outer Hebrides | Inner Hebrides | Shetland is closer to Norway than to London.
+4 hist | Which 1707 legislation merged the parliaments of England and Scotland? | Acts of Union | Act of Settlement | Treaty of Edinburgh | Statute of Westminster | The Union created the Kingdom of Great Britain.
 
 ## 724 Spain
-1 land | Which still-unfinished basilica in Barcelona was designed by Antoni Gaudí? | Sagrada Família | Montserrat Abbey | Barcelona Cathedral | Santa Maria del Mar
-1 food | Which Spanish rice dish originated in Valencia? | Paella | Gazpacho | Tortilla española | Fabada
-1 sport | Which football club plays its home games at the Santiago Bernabéu stadium? | Real Madrid | Atlético Madrid | FC Barcelona | Sevilla FC
-2 hist | Columbus first sailed west for the Spanish crown in the same year Granada fell. Which year? | 1492 | 1488 | 1502 | 1519
-2 land | The Alhambra palace complex is in which Spanish city? | Granada | Córdoba | Seville | Toledo
-2 people | Which Spanish artist painted "Guernica" in response to the 1937 bombing? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco Goya
-3 geo | Spain's highest peak is a volcano on Tenerife. What is it called? | Teide | Mulhacén | Aneto | Veleta
-3 lang | Which language, unrelated to any other in Europe, is spoken in northern Spain near the Pyrenees? | Basque | Catalan | Galician | Aranese
-3 hist | Which general ruled Spain as dictator from 1939 until his death in 1975? | Francisco Franco | Miguel Primo de Rivera | Manuel Azaña | António Salazar
-4 geo | Which two Spanish autonomous cities are on the North African coast? | Ceuta and Melilla | Tangier and Tetouan | Oran and Mostaganem | Tarifa and Algeciras
+1 land | Which still-unfinished basilica in Barcelona was designed by Antoni Gaudí? | Sagrada Família | Montserrat Abbey | Barcelona Cathedral | Santa Maria del Mar | Work on the Sagrada Família began in 1882.
+1 food | Which Spanish rice dish originated in Valencia? | Paella | Gazpacho | Tortilla española | Fabada | Traditional Valencian paella uses rabbit and chicken, not seafood.
+1 sport | Which football club plays its home games at the Santiago Bernabéu stadium? | Real Madrid | Atlético Madrid | FC Barcelona | Sevilla FC | The Bernabéu is named after a former club president.
+2 hist | Columbus first sailed west for the Spanish crown in the same year Granada fell. Which year? | 1492 | 1488 | 1502 | 1519 | Ferdinand and Isabella captured Granada, the last Moorish kingdom, in January 1492.
+2 land | The Alhambra palace complex is in which Spanish city? | Granada | Córdoba | Seville | Toledo | Alhambra means "the red one" in Arabic.
+2 people | Which Spanish artist painted "Guernica" in response to the 1937 bombing? | Pablo Picasso | Salvador Dalí | Joan Miró | Francisco Goya | "Guernica" is about 7.8 metres wide.
+3 geo | Spain's highest peak is a volcano on Tenerife. What is it called? | Teide | Mulhacén | Aneto | Veleta | Teide is 3,715 metres tall and is the highest point in Spain.
+3 lang | Which language, unrelated to any other in Europe, is spoken in northern Spain near the Pyrenees? | Basque | Catalan | Galician | Aranese | Basque is a language isolate with no known relatives.
+3 hist | Which general ruled Spain as dictator from 1939 until his death in 1975? | Francisco Franco | Miguel Primo de Rivera | Manuel Azaña | António Salazar | Spain became a democracy after Franco's death.
+4 geo | Which two Spanish autonomous cities are on the North African coast? | Ceuta and Melilla | Tangier and Tetouan | Oran and Mostaganem | Tarifa and Algeciras | Both cities border Morocco.
 
 ## 380 Italy
-1 land | Which Roman amphitheatre could hold an estimated 50,000 spectators? | Colosseum | Pantheon | Circus Maximus | Baths of Caracalla
-1 geo | Which Italian city is built on more than 100 small islands in a lagoon? | Venice | Naples | Genoa | Trieste
-1 food | Which city is the traditional birthplace of pizza Margherita? | Naples | Rome | Milan | Palermo
-2 people | Which Renaissance artist painted the ceiling of the Sistine Chapel? | Michelangelo | Raphael | Leonardo da Vinci | Botticelli
-2 geo | Which volcano, still active, overlooks the Bay of Naples? | Mount Vesuvius | Mount Etna | Stromboli | Vulcano
-2 hist | Which Roman city was buried under volcanic ash in 79 AD and rediscovered in the 1700s? | Pompeii | Ostia | Paestum | Capua
-3 geo | What is the longest river in Italy? | Po | Tiber | Arno | Adige
-3 people | Which Florentine poet wrote the "Divine Comedy"? | Dante Alighieri | Petrarch | Giovanni Boccaccio | Niccolò Machiavelli
-4 hist | Which red-shirted general led the "Expedition of the Thousand" during Italian unification? | Giuseppe Garibaldi | Camillo Cavour | Giuseppe Mazzini | Victor Emmanuel II
-4 geo | Which is Italy's least populous region? | Aosta Valley | Molise | Basilicata | Umbria
+1 land | Which Roman amphitheatre could hold an estimated 50,000 spectators? | Colosseum | Pantheon | Circus Maximus | Baths of Caracalla | The Colosseum was opened in 80 AD.
+1 geo | Which Italian city is built on more than 100 small islands in a lagoon? | Venice | Naples | Genoa | Trieste | Venice has over 400 bridges.
+1 food | Which city is the traditional birthplace of pizza Margherita? | Naples | Rome | Milan | Palermo | Pizza Margherita is said to have been named after Queen Margherita in 1889.
+2 people | Which Renaissance artist painted the ceiling of the Sistine Chapel? | Michelangelo | Raphael | Leonardo da Vinci | Botticelli | Michelangelo painted the ceiling between 1508 and 1512.
+2 geo | Which volcano, still active, overlooks the Bay of Naples? | Mount Vesuvius | Mount Etna | Stromboli | Vulcano | Vesuvius last erupted in 1944.
+2 hist | Which Roman city was buried under volcanic ash in 79 AD and rediscovered in the 1700s? | Pompeii | Ostia | Paestum | Capua | Pompeii's ash preserved bodies, bread and even graffiti.
+3 geo | What is the longest river in Italy? | Po | Tiber | Arno | Adige | The Po is about 652 km long.
+3 people | Which Florentine poet wrote the "Divine Comedy"? | Dante Alighieri | Petrarch | Giovanni Boccaccio | Niccolò Machiavelli | Dante wrote in Tuscan Italian instead of Latin, helping shape the Italian language.
+4 hist | Which red-shirted general led the "Expedition of the Thousand" during Italian unification? | Giuseppe Garibaldi | Camillo Cavour | Giuseppe Mazzini | Victor Emmanuel II | Garibaldi's 1860 expedition began with about 1,000 volunteers.
+4 geo | Which is Italy's least populous region? | Aosta Valley | Molise | Basilicata | Umbria | The Aosta Valley has around 120,000 people.
 
 ## 620 Portugal
-1 food | Which custard tart originated at a monastery in Lisbon's Belém district? | Pastel de nata | Crème brûlée | Flan | Bola de Berlim
-1 people | Which Portuguese footballer has won the Ballon d'Or five times? | Cristiano Ronaldo | Luís Figo | Eusébio | Bruno Fernandes
-1 econ | Portugal is the world's largest producer of which material, stripped from the bark of oak trees? | Cork | Rubber | Bamboo | Balsa
-2 people | Which Portuguese navigator was the first to sail from Europe to India, arriving in 1498? | Vasco da Gama | Ferdinand Magellan | Bartolomeu Dias | Pedro Álvares Cabral
-2 cult | What is the name of Portugal's melancholic traditional song genre? | Fado | Flamenco | Morna | Tango
-2 geo | Which mid-Atlantic archipelago is an autonomous region of Portugal? | Azores | Canary Islands | Cabo Verde | Bermuda
-3 hist | A massive earthquake and tsunami destroyed much of Lisbon in which year? | 1755 | 1666 | 1812 | 1908
-3 food | Port wine is produced in which Portuguese river valley? | Douro | Tagus | Minho | Guadiana
-4 hist | What was the name of the 1974 largely bloodless coup that ended Portugal's dictatorship? | Carnation Revolution | Velvet Revolution | Rose Revolution | Orange Revolution
-4 hist | Which former Portuguese territory in Asia was handed over to China in 1999? | Macau | Goa | Malacca | Hong Kong
+1 food | Which custard tart originated at a monastery in Lisbon's Belém district? | Pastel de nata | Crème brûlée | Flan | Bola de Berlim | The tarts were first made by monks at the Jerónimos Monastery.
+1 people | Which Portuguese footballer has won the Ballon d'Or five times? | Cristiano Ronaldo | Luís Figo | Eusébio | Bruno Fernandes | Ronaldo has scored more international goals than any other men's player.
+1 econ | Portugal is the world's largest producer of which material, stripped from the bark of oak trees? | Cork | Rubber | Bamboo | Balsa | Portugal produces about half of the world's cork.
+2 people | Which Portuguese navigator was the first to sail from Europe to India, arriving in 1498? | Vasco da Gama | Ferdinand Magellan | Bartolomeu Dias | Pedro Álvares Cabral | Da Gama's voyage opened a sea route for the spice trade.
+2 cult | What is the name of Portugal's melancholic traditional song genre? | Fado | Flamenco | Morna | Tango | Fado is on UNESCO's intangible heritage list.
+2 geo | Which mid-Atlantic archipelago is an autonomous region of Portugal? | Azores | Canary Islands | Cabo Verde | Bermuda | The Azores are about 1,500 km west of Lisbon.
+3 hist | A massive earthquake and tsunami destroyed much of Lisbon in which year? | 1755 | 1666 | 1812 | 1908 | The earthquake happened on All Saints' Day, 1 November 1755.
+3 food | Port wine is produced in which Portuguese river valley? | Douro | Tagus | Minho | Guadiana | Port wine is shipped from the city of Porto.
+4 hist | What was the name of the 1974 largely bloodless coup that ended Portugal's dictatorship? | Carnation Revolution | Velvet Revolution | Rose Revolution | Orange Revolution | Soldiers put carnations in their rifles.
+4 hist | Which former Portuguese territory in Asia was handed over to China in 1999? | Macau | Goa | Malacca | Hong Kong | Macau was Portuguese for over 400 years.
 
 ## 528 Netherlands
-1 cult | Which Dutch painter cut off part of his own ear in 1888? | Vincent van Gogh | Rembrandt | Johannes Vermeer | Piet Mondrian
-1 geo | Roughly what share of the Netherlands lies below sea level? | About a quarter | Almost none | About two-thirds | Nearly all of it
-1 econ | Which flower sparked a speculative "mania" in the 17th-century Dutch Republic? | Tulip | Rose | Daffodil | Orchid
-2 people | Whose diary, written while hiding from the Nazis in an Amsterdam annex, became world-famous? | Anne Frank | Etty Hillesum | Hannah Szenes | Irène Némirovsky
-2 econ | Which Dutch city has Europe's largest seaport? | Rotterdam | Amsterdam | Groningen | Utrecht
-2 pol | Which Dutch city is the seat of government and of the International Court of Justice, though it is not the capital? | The Hague | Rotterdam | Utrecht | Leiden
-3 geo | What is the name of the 32 km dam that closed off the Zuiderzee in 1932? | Afsluitdijk | Oosterscheldekering | Maeslantkering | Houtribdijk
-3 hist | Which Dutch trading company, founded in 1602, is often called the first multinational corporation? | Dutch East India Company (VOC) | Dutch West India Company | Hudson's Bay Company | Muscovy Company
-4 geo | Which Dutch town is famous for its patchwork of enclaves tangled with Belgium's Baarle-Hertog? | Baarle-Nassau | Maastricht | Sluis | Vaals
-4 hist | Which prince led the Dutch Revolt against Spain and was assassinated in Delft in 1584? | William the Silent | Maurice of Nassau | Johan van Oldenbarnevelt | Frederick Henry
+1 cult | Which Dutch painter cut off part of his own ear in 1888? | Vincent van Gogh | Rembrandt | Johannes Vermeer | Piet Mondrian | Van Gogh sold very few paintings during his lifetime.
+1 geo | Roughly what share of the Netherlands lies below sea level? | About a quarter | Almost none | About two-thirds | Nearly all of it | The Dutch have built dikes, dunes and pumps for centuries to keep the sea out.
+1 econ | Which flower sparked a speculative "mania" in the 17th-century Dutch Republic? | Tulip | Rose | Daffodil | Orchid | At the peak of the mania, a single bulb could cost more than a house.
+2 people | Whose diary, written while hiding from the Nazis in an Amsterdam annex, became world-famous? | Anne Frank | Etty Hillesum | Hannah Szenes | Irène Némirovsky | Anne Frank's diary has been translated into over 70 languages.
+2 econ | Which Dutch city has Europe's largest seaport? | Rotterdam | Amsterdam | Groningen | Utrecht | Rotterdam's port handles hundreds of millions of tonnes of cargo each year.
+2 pol | Which Dutch city is the seat of government and of the International Court of Justice, though it is not the capital? | The Hague | Rotterdam | Utrecht | Leiden | Amsterdam is the official capital.
+3 geo | What is the name of the 32 km dam that closed off the Zuiderzee in 1932? | Afsluitdijk | Oosterscheldekering | Maeslantkering | Houtribdijk | The Afsluitdijk turned the salty Zuiderzee into the freshwater IJsselmeer.
+3 hist | Which Dutch trading company, founded in 1602, is often called the first multinational corporation? | Dutch East India Company (VOC) | Dutch West India Company | Hudson's Bay Company | Muscovy Company | The VOC issued the world's first shares.
+4 geo | Which Dutch town is famous for its patchwork of enclaves tangled with Belgium's Baarle-Hertog? | Baarle-Nassau | Maastricht | Sluis | Vaals | Some houses in Baarle have the border running through them.
+4 hist | Which prince led the Dutch Revolt against Spain and was assassinated in Delft in 1584? | William the Silent | Maurice of Nassau | Johan van Oldenbarnevelt | Frederick Henry | William of Orange is the ancestor of today's Dutch royal family.
 
 ## 56 Belgium
-1 cult | Which comic-strip reporter with a white dog called Snowy was created by Belgian artist Hergé? | Tintin | Asterix | Lucky Luke | Spirou
-1 hist | Which famous 1815 battle, Napoleon's last, took place just south of Brussels? | Waterloo | Austerlitz | Leipzig | Ypres
-1 food | Belgium is world-famous for which sweet product, with brands like Godiva, Neuhaus and Leonidas? | Chocolate | Maple syrup | Marzipan | Nougat
-2 lang | What are Belgium's three official languages? | Dutch, French and German | Dutch, French and English | French, German and Luxembourgish | Dutch, French and Walloon
-2 econ | Which Belgian city is known as the world's diamond capital? | Antwerp | Liège | Charleroi | Namur
-2 pol | Brussels is the de facto capital of which international union? | European Union | African Union | Nordic Council | Arab League
-3 land | Which Brussels landmark is a giant model of an iron crystal built for Expo 58? | Atomium | Manneken Pis | Cinquantenaire | Mini-Europe
-3 hist | Which Belgian king ruled the Congo Free State as his personal property? | Leopold II | Albert I | Baudouin | Leopold I
-4 people | Which Belgian surrealist painted "The Treachery of Images" ("This is not a pipe")? | René Magritte | Paul Delvaux | James Ensor | Peter Paul Rubens
-4 geo | What is Belgium's highest point, in the Ardennes? | Signal de Botrange | Mont Ventoux | Vaalserberg | Hohe Acht
+1 cult | Which comic-strip reporter with a white dog called Snowy was created by Belgian artist Hergé? | Tintin | Asterix | Lucky Luke | Spirou | Tintin first appeared in 1929.
+1 hist | Which famous 1815 battle, Napoleon's last, took place just south of Brussels? | Waterloo | Austerlitz | Leipzig | Ypres | Waterloo is about 15 km south of Brussels.
+1 food | Belgium is world-famous for which sweet product, with brands like Godiva, Neuhaus and Leonidas? | Chocolate | Maple syrup | Marzipan | Nougat | Belgium produces over 200,000 tonnes of chocolate a year.
+2 lang | What are Belgium's three official languages? | Dutch, French and German | Dutch, French and English | French, German and Luxembourgish | Dutch, French and Walloon | Dutch is spoken in the north, French in the south and German in the east.
+2 econ | Which Belgian city is known as the world's diamond capital? | Antwerp | Liège | Charleroi | Namur | Most of the world's rough diamonds are traded in Antwerp.
+2 pol | Brussels is the de facto capital of which international union? | European Union | African Union | Nordic Council | Arab League | Brussels also hosts NATO's headquarters.
+3 land | Which Brussels landmark is a giant model of an iron crystal built for Expo 58? | Atomium | Manneken Pis | Cinquantenaire | Mini-Europe | The Atomium is 102 metres tall.
+3 hist | Which Belgian king ruled the Congo Free State as his personal property? | Leopold II | Albert I | Baudouin | Leopold I | Millions of Congolese died under Leopold's rule.
+4 people | Which Belgian surrealist painted "The Treachery of Images" ("This is not a pipe")? | René Magritte | Paul Delvaux | James Ensor | Peter Paul Rubens | Magritte's point was that it is a painting of a pipe, not a pipe.
+4 geo | What is Belgium's highest point, in the Ardennes? | Signal de Botrange | Mont Ventoux | Vaalserberg | Hohe Acht | Signal de Botrange is 694 metres high.
 
 ## 756 Switzerland
-1 land | Which pyramid-shaped peak above Zermatt is a famous symbol of Switzerland? | Matterhorn | Eiger | Jungfrau | Mont Blanc
-1 pol | Switzerland stayed out of both World Wars thanks to its long-standing policy of what? | Neutrality | Isolationism | Non-alignment | Appeasement
-1 food | Which Swiss dish involves dipping bread into a shared pot of melted cheese? | Fondue | Rösti | Birchermüesli | Zürcher Geschnetzeltes
-2 lang | How many national languages does Switzerland have? | Four | Two | Three | Five
-2 pol | Which city is Switzerland's federal city, its de facto capital? | Bern | Zurich | Geneva | Basel
-2 hist | Which legendary Swiss hero was forced to shoot an apple off his son's head? | William Tell | Arnold Winkelried | Huldrych Zwingli | Henri Dunant
-3 people | Which Swiss businessman inspired the founding of the Red Cross and shared the first Nobel Peace Prize? | Henri Dunant | Alfred Escher | Guillaume-Henri Dufour | Jean-Jacques Rousseau
-3 econ | Which particle physics laboratory sits on the Swiss–French border near Geneva? | CERN | ITER | Fermilab | DESY
-4 geo | Which is the only Swiss canton lying entirely south of the Alps? | Ticino | Graubünden | Valais | Uri
-4 hist | In which year did Swiss women win the right to vote in federal elections? | 1971 | 1919 | 1945 | 1990
+1 land | Which pyramid-shaped peak above Zermatt is a famous symbol of Switzerland? | Matterhorn | Eiger | Jungfrau | Mont Blanc | The Matterhorn is 4,478 metres tall and was first climbed in 1865.
+1 pol | Switzerland stayed out of both World Wars thanks to its long-standing policy of what? | Neutrality | Isolationism | Non-alignment | Appeasement | Switzerland has not fought in a foreign war since 1815.
+1 food | Which Swiss dish involves dipping bread into a shared pot of melted cheese? | Fondue | Rösti | Birchermüesli | Zürcher Geschnetzeltes | Fondue was promoted as a national dish in the 1930s to sell more cheese.
+2 lang | How many national languages does Switzerland have? | Four | Two | Three | Five | The national languages are German, French, Italian and Romansh.
+2 pol | Which city is Switzerland's federal city, its de facto capital? | Bern | Zurich | Geneva | Basel | Switzerland has no official capital; Bern is the "federal city".
+2 hist | Which legendary Swiss hero was forced to shoot an apple off his son's head? | William Tell | Arnold Winkelried | Huldrych Zwingli | Henri Dunant | The story of William Tell dates back to the 1300s.
+3 people | Which Swiss businessman inspired the founding of the Red Cross and shared the first Nobel Peace Prize? | Henri Dunant | Alfred Escher | Guillaume-Henri Dufour | Jean-Jacques Rousseau | Dunant was inspired by the suffering he saw after the Battle of Solferino.
+3 econ | Which particle physics laboratory sits on the Swiss–French border near Geneva? | CERN | ITER | Fermilab | DESY | CERN's Large Hadron Collider is 27 km around.
+4 geo | Which is the only Swiss canton lying entirely south of the Alps? | Ticino | Graubünden | Valais | Uri | Ticino is Italian-speaking.
+4 hist | In which year did Swiss women win the right to vote in federal elections? | 1971 | 1919 | 1945 | 1990 | Some cantons didn't give women the vote in local elections until 1990.
 
 ## 40 Austria
-1 people | Which composer was born in Salzburg in 1756? | Wolfgang Amadeus Mozart | Joseph Haydn | Franz Schubert | Johann Strauss II
-1 food | Which breaded veal cutlet is Austria's best-known dish? | Wiener Schnitzel | Bratwurst | Goulash | Sauerbraten
-1 cult | Which 1965 musical film about the von Trapp family is set in and around Salzburg? | The Sound of Music | Mary Poppins | Cabaret | Fiddler on the Roof
-2 hist | Which dynasty ruled from Vienna for over 600 years? | Habsburg | Hohenzollern | Bourbon | Romanov
-2 people | Which Vienna-based doctor founded psychoanalysis? | Sigmund Freud | Carl Jung | Wilhelm Wundt | Ivan Pavlov
-2 land | Which Baroque palace in Vienna was the Habsburgs' summer residence? | Schönbrunn | Hofburg | Belvedere | Charlottenburg
-3 hist | Whose assassination in Sarajevo in 1914 triggered World War I? | Archduke Franz Ferdinand | Emperor Franz Joseph | Empress Elisabeth | Crown Prince Rudolf
-3 cult | Which Johann Strauss II waltz is named after a river? | The Blue Danube | Tales from the Vienna Woods | Emperor Waltz | Voices of Spring
-4 geo | What is Austria's highest mountain? | Grossglockner | Wildspitze | Zugspitze | Dachstein
-4 hist | In which year did an Ottoman siege of Vienna end in defeat by a relief army under Jan III Sobieski? | 1683 | 1529 | 1571 | 1699
+1 people | Which composer was born in Salzburg in 1756? | Wolfgang Amadeus Mozart | Joseph Haydn | Franz Schubert | Johann Strauss II | Mozart wrote his first symphony at the age of eight.
+1 food | Which breaded veal cutlet is Austria's best-known dish? | Wiener Schnitzel | Bratwurst | Goulash | Sauerbraten | A true Wiener Schnitzel must be made with veal.
+1 cult | Which 1965 musical film about the von Trapp family is set in and around Salzburg? | The Sound of Music | Mary Poppins | Cabaret | Fiddler on the Roof | The real von Trapp family escaped to the United States.
+2 hist | Which dynasty ruled from Vienna for over 600 years? | Habsburg | Hohenzollern | Bourbon | Romanov | The Habsburgs ruled from 1282 to 1918.
+2 people | Which Vienna-based doctor founded psychoanalysis? | Sigmund Freud | Carl Jung | Wilhelm Wundt | Ivan Pavlov | Freud lived and worked in Vienna for nearly 50 years.
+2 land | Which Baroque palace in Vienna was the Habsburgs' summer residence? | Schönbrunn | Hofburg | Belvedere | Charlottenburg | Schönbrunn has 1,441 rooms.
+3 hist | Whose assassination in Sarajevo in 1914 triggered World War I? | Archduke Franz Ferdinand | Emperor Franz Joseph | Empress Elisabeth | Crown Prince Rudolf | Franz Ferdinand was the heir to the Austro-Hungarian throne.
+3 cult | Which Johann Strauss II waltz is named after a river? | The Blue Danube | Tales from the Vienna Woods | Emperor Waltz | Voices of Spring | "The Blue Danube" was first performed in 1867.
+4 geo | What is Austria's highest mountain? | Grossglockner | Wildspitze | Zugspitze | Dachstein | The Grossglockner is 3,798 metres tall.
+4 hist | In which year did an Ottoman siege of Vienna end in defeat by a relief army under Jan III Sobieski? | 1683 | 1529 | 1571 | 1699 | The siege's defeat is linked to legends about the croissant and Viennese coffee houses.
 
 ## 372 Ireland
-1 cult | Which patron saint, celebrated on 17 March, is said to have driven the snakes from Ireland? | Saint Patrick | Saint Brigid | Saint Columba | Saint Kevin
-1 food | Which dark stout has been brewed at St. James's Gate in Dublin since 1759? | Guinness | Murphy's | Beamish | Kilkenny
-1 pol | Which musical instrument is Ireland's national emblem, appearing on its euro coins? | Harp | Fiddle | Bagpipes | Bodhrán
-2 hist | The Great Famine of the 1840s was caused by the failure of which crop? | Potato | Wheat | Barley | Oats
-2 land | Which sea cliffs in County Clare rise over 200 metres above the Atlantic? | Cliffs of Moher | Giant's Causeway | Old Head of Kinsale | White Cliffs of Dover
-2 people | Which Dublin-born author wrote "Ulysses"? | James Joyce | Samuel Beckett | Oscar Wilde | W. B. Yeats
-3 lang | What is the Irish-language name of the state, used in its constitution? | Éire | Alba | Cymru | Mannin
-3 hist | Which 1916 armed rebellion in Dublin began on Easter Monday? | Easter Rising | Fenian Rising | Bloody Sunday | Wolfe Tone's Rebellion
-4 sport | Which ancient Irish field sport is played with a hurley and a sliotar? | Hurling | Shinty | Gaelic football | Lacrosse
-4 land | Which Boyne Valley passage tomb, older than the pyramids, is lit up by the winter solstice sunrise? | Newgrange | Poulnabrone | Carrowmore | Brú na Bóinne Visitor Centre
+1 cult | Which patron saint, celebrated on 17 March, is said to have driven the snakes from Ireland? | Saint Patrick | Saint Brigid | Saint Columba | Saint Kevin | Ireland has no native snakes; scientists think none ever reached the island after the Ice Age.
+1 food | Which dark stout has been brewed at St. James's Gate in Dublin since 1759? | Guinness | Murphy's | Beamish | Kilkenny | Arthur Guinness signed a 9,000-year lease on the brewery.
+1 pol | Which musical instrument is Ireland's national emblem, appearing on its euro coins? | Harp | Fiddle | Bagpipes | Bodhrán | Ireland is the only country with a musical instrument as its national symbol.
+2 hist | The Great Famine of the 1840s was caused by the failure of which crop? | Potato | Wheat | Barley | Oats | About a million people died and over a million emigrated.
+2 land | Which sea cliffs in County Clare rise over 200 metres above the Atlantic? | Cliffs of Moher | Giant's Causeway | Old Head of Kinsale | White Cliffs of Dover | The Cliffs of Moher are about 8 km long.
+2 people | Which Dublin-born author wrote "Ulysses"? | James Joyce | Samuel Beckett | Oscar Wilde | W. B. Yeats | "Ulysses" takes place in Dublin on a single day: 16 June 1904.
+3 lang | What is the Irish-language name of the state, used in its constitution? | Éire | Alba | Cymru | Mannin | The English name of the state is simply "Ireland".
+3 hist | Which 1916 armed rebellion in Dublin began on Easter Monday? | Easter Rising | Fenian Rising | Bloody Sunday | Wolfe Tone's Rebellion | The Rising lasted six days.
+4 sport | Which ancient Irish field sport is played with a hurley and a sliotar? | Hurling | Shinty | Gaelic football | Lacrosse | Hurling is one of the fastest field sports in the world.
+4 land | Which Boyne Valley passage tomb, older than the pyramids, is lit up by the winter solstice sunrise? | Newgrange | Poulnabrone | Carrowmore | Brú na Bóinne Visitor Centre | Newgrange was built around 3200 BC.
 
 ## 352 Iceland
-1 geo | Iceland sits on which tectonic plate boundary? | Mid-Atlantic Ridge | East Pacific Rise | Great Rift Valley | San Andreas Fault
-1 nature | Which natural light display often fills Iceland's winter night sky? | Aurora borealis | Aurora australis | St. Elmo's fire | Zodiacal light
-1 land | Which milky-blue geothermal spa near Grindavík is one of Iceland's top attractions? | Blue Lagoon | Mývatn Nature Baths | Secret Lagoon | Sky Lagoon
-2 hist | Iceland's Althing, founded in 930 AD, is one of the world's oldest surviving what? | Parliaments | Universities | Monasteries | Trading ports
-2 nature | Which Icelandic volcano's 2010 eruption grounded flights across Europe? | Eyjafjallajökull | Hekla | Katla | Askja
-2 geo | Which Icelandic hot spring gave its name to all spouting hot springs worldwide? | Geysir | Strokkur | Hverir | Deildartunguhver
-3 people | Which Icelandic-born Norse explorer is believed to have reached North America around 1000 AD? | Leif Erikson | Erik the Red | Ingólfr Arnarson | Snorri Sturluson
-3 cult | In Icelandic naming, a daughter of a man named Jón would have which surname? | Jónsdóttir | Jónsson | Jónsen | Jónsdal
-4 sport | At Euro 2016, Iceland's fans became famous worldwide for which chant? | Viking clap | Haka | Poznań | Mexican wave
-4 hist | What were Iceland's 20th-century fishing disputes with the United Kingdom called? | Cod Wars | Herring Wars | Whaling Wars | Haddock Crisis
+1 geo | Iceland sits on which tectonic plate boundary? | Mid-Atlantic Ridge | East Pacific Rise | Great Rift Valley | San Andreas Fault | The ridge runs right through Iceland, so the island grows a few centimetres a year.
+1 nature | Which natural light display often fills Iceland's winter night sky? | Aurora borealis | Aurora australis | St. Elmo's fire | Zodiacal light | The northern lights are best seen from September to April.
+1 land | Which milky-blue geothermal spa near Grindavík is one of Iceland's top attractions? | Blue Lagoon | Mývatn Nature Baths | Secret Lagoon | Sky Lagoon | The Blue Lagoon's water comes from a nearby geothermal power plant.
+2 hist | Iceland's Althing, founded in 930 AD, is one of the world's oldest surviving what? | Parliaments | Universities | Monasteries | Trading ports | The Althing met at Þingvellir, in a rift valley.
+2 nature | Which Icelandic volcano's 2010 eruption grounded flights across Europe? | Eyjafjallajökull | Hekla | Katla | Askja | The 2010 ash cloud disrupted travel for about 10 million passengers.
+2 geo | Which Icelandic hot spring gave its name to all spouting hot springs worldwide? | Geysir | Strokkur | Hverir | Deildartunguhver | Geysir has been mostly quiet since the early 1900s.
+3 people | Which Icelandic-born Norse explorer is believed to have reached North America around 1000 AD? | Leif Erikson | Erik the Red | Ingólfr Arnarson | Snorri Sturluson | Leif Erikson called the land he found "Vinland".
+3 cult | In Icelandic naming, a daughter of a man named Jón would have which surname? | Jónsdóttir | Jónsson | Jónsen | Jónsdal | Icelanders are listed in the phone book by first name.
+4 sport | At Euro 2016, Iceland's fans became famous worldwide for which chant? | Viking clap | Haka | Poznań | Mexican wave | The "huh" clap was borrowed from Scottish club Motherwell fans.
+4 hist | What were Iceland's 20th-century fishing disputes with the United Kingdom called? | Cod Wars | Herring Wars | Whaling Wars | Haddock Crisis | The Cod Wars took place between 1958 and 1976.
 
 ## 578 Norway
-1 geo | Norway's coast is famous for long, narrow sea inlets carved by glaciers. What are they called? | Fjords | Lochs | Rias | Lagoons
-1 cult | Which Norwegian artist painted "The Scream"? | Edvard Munch | Gustav Vigeland | Hans Gude | Nikolai Astrup
-1 nature | What do you call the summer phenomenon in northern Norway when the sun never sets? | Midnight sun | Polar night | Golden hour | Solar maximum
-2 people | Which Norwegian led the first expedition to reach the South Pole, in 1911? | Roald Amundsen | Fridtjof Nansen | Robert Falcon Scott | Ernest Shackleton
-2 econ | Norway's enormous sovereign wealth fund is built mainly on revenue from what? | Oil and gas | Fishing | Timber | Shipping
-2 geo | Which Arctic archipelago, governed by Norway, hosts a global "doomsday" seed vault? | Svalbard | Jan Mayen | Lofoten | Franz Josef Land
-3 cult | Which Norwegian playwright wrote "A Doll's House"? | Henrik Ibsen | August Strindberg | Knut Hamsun | Bjørnstjerne Bjørnson
-3 pol | Which Nobel Prize is awarded in Oslo rather than Stockholm? | Nobel Peace Prize | Nobel Prize in Literature | Nobel Prize in Physics | Nobel Prize in Chemistry
-4 hist | Which Norwegian politician's surname became a byword for "traitor" after he collaborated with the Nazis? | Vidkun Quisling | Haakon VII | Johan Nygaardsvold | Christian Michelsen
-4 geo | What is Norway's highest mountain? | Galdhøpiggen | Glittertind | Store Skagastølstind | Snøhetta
+1 geo | Norway's coast is famous for long, narrow sea inlets carved by glaciers. What are they called? | Fjords | Lochs | Rias | Lagoons | Norway has over 1,000 fjords.
+1 cult | Which Norwegian artist painted "The Scream"? | Edvard Munch | Gustav Vigeland | Hans Gude | Nikolai Astrup | Munch made several versions of "The Scream".
+1 nature | What do you call the summer phenomenon in northern Norway when the sun never sets? | Midnight sun | Polar night | Golden hour | Solar maximum | In Tromsø, the sun doesn't set from about late May to late July.
+2 people | Which Norwegian led the first expedition to reach the South Pole, in 1911? | Roald Amundsen | Fridtjof Nansen | Robert Falcon Scott | Ernest Shackleton | Amundsen beat Robert Falcon Scott's team by about five weeks.
+2 econ | Norway's enormous sovereign wealth fund is built mainly on revenue from what? | Oil and gas | Fishing | Timber | Shipping | The fund is worth well over a trillion dollars.
+2 geo | Which Arctic archipelago, governed by Norway, hosts a global "doomsday" seed vault? | Svalbard | Jan Mayen | Lofoten | Franz Josef Land | The seed vault holds over a million samples.
+3 cult | Which Norwegian playwright wrote "A Doll's House"? | Henrik Ibsen | August Strindberg | Knut Hamsun | Bjørnstjerne Bjørnson | "A Doll's House" premiered in 1879.
+3 pol | Which Nobel Prize is awarded in Oslo rather than Stockholm? | Nobel Peace Prize | Nobel Prize in Literature | Nobel Prize in Physics | Nobel Prize in Chemistry | Alfred Nobel decided the Peace Prize should be awarded by a Norwegian committee.
+4 hist | Which Norwegian politician's surname became a byword for "traitor" after he collaborated with the Nazis? | Vidkun Quisling | Haakon VII | Johan Nygaardsvold | Christian Michelsen | Quisling was executed for treason in 1945.
+4 geo | What is Norway's highest mountain? | Galdhøpiggen | Glittertind | Store Skagastølstind | Snøhetta | Galdhøpiggen is 2,469 metres tall.
 
 ## 752 Sweden
-1 econ | Which flat-pack furniture company was founded in Sweden in 1943? | IKEA | H&M | Volvo | Ericsson
-1 cult | Which Swedish group won Eurovision in 1974 with "Waterloo"? | ABBA | Roxette | Ace of Base | The Cardigans
-1 people | Which Swedish chemist, the inventor of dynamite, created a set of prizes in his will? | Alfred Nobel | Anders Celsius | Carl Linnaeus | Jöns Jacob Berzelius
-2 people | Which Swedish botanist created the two-part Latin naming system for species? | Carl Linnaeus | Anders Celsius | Olof Rudbeck | Emanuel Swedenborg
-2 cult | Which Swedish author created Pippi Longstocking? | Astrid Lindgren | Selma Lagerlöf | Tove Jansson | Stieg Larsson
-2 land | Which 17th-century warship sank on its maiden voyage and is now displayed in a Stockholm museum? | Vasa | Mary Rose | Kronan | Victory
-3 geo | Which bridge-and-tunnel link connects Malmö with Copenhagen? | Øresund Bridge | Great Belt Bridge | Fehmarn Belt link | Älvsborg Bridge
-3 food | What is the Swedish word for a relaxed coffee-and-pastry break? | Fika | Hygge | Lagom | Smörgås
-4 geo | Which Swedish lake is the largest in the European Union? | Vänern | Vättern | Mälaren | Hjälmaren
-4 hist | Which famous 1709 battle in Ukraine ended Sweden's era as a great power? | Battle of Poltava | Battle of Narva | Battle of Lützen | Battle of Breitenfeld
+1 econ | Which flat-pack furniture company was founded in Sweden in 1943? | IKEA | H&M | Volvo | Ericsson | IKEA stands for Ingvar Kamprad, Elmtaryd, Agunnaryd: his initials, farm and village.
+1 cult | Which Swedish group won Eurovision in 1974 with "Waterloo"? | ABBA | Roxette | Ace of Base | The Cardigans | ABBA's members' first names give the band its name.
+1 people | Which Swedish chemist, the inventor of dynamite, created a set of prizes in his will? | Alfred Nobel | Anders Celsius | Carl Linnaeus | Jöns Jacob Berzelius | Nobel held over 350 patents.
+2 people | Which Swedish botanist created the two-part Latin naming system for species? | Carl Linnaeus | Anders Celsius | Olof Rudbeck | Emanuel Swedenborg | Linnaeus named thousands of plants and animals.
+2 cult | Which Swedish author created Pippi Longstocking? | Astrid Lindgren | Selma Lagerlöf | Tove Jansson | Stieg Larsson | Pippi Longstocking first appeared in 1945.
+2 land | Which 17th-century warship sank on its maiden voyage and is now displayed in a Stockholm museum? | Vasa | Mary Rose | Kronan | Victory | The Vasa sank in 1628 less than a mile into its first voyage.
+3 geo | Which bridge-and-tunnel link connects Malmö with Copenhagen? | Øresund Bridge | Great Belt Bridge | Fehmarn Belt link | Älvsborg Bridge | The Øresund link opened in 2000.
+3 food | What is the Swedish word for a relaxed coffee-and-pastry break? | Fika | Hygge | Lagom | Smörgås | Fika is taken so seriously that many workplaces build it into the day.
+4 geo | Which Swedish lake is the largest in the European Union? | Vänern | Vättern | Mälaren | Hjälmaren | Vänern covers about 5,650 km².
+4 hist | Which famous 1709 battle in Ukraine ended Sweden's era as a great power? | Battle of Poltava | Battle of Narva | Battle of Lützen | Battle of Breitenfeld | Peter the Great's victory made Russia the new power in the Baltic.
 
 ## 208 Denmark
-1 econ | Which toy company, whose name comes from the Danish for "play well", was founded in Billund? | LEGO | Playmobil | Mattel | Brio
-1 people | Which Danish author wrote "The Little Mermaid" and "The Ugly Duckling"? | Hans Christian Andersen | Søren Kierkegaard | Karen Blixen | Brothers Grimm
-1 geo | Which huge Arctic island is an autonomous territory within the Kingdom of Denmark? | Greenland | Svalbard | Baffin Island | Iceland
-2 cult | Which Danish word describes a cosy, contented atmosphere? | Hygge | Lagom | Sisu | Gezellig
-2 pol | Denmark's red-and-white flag, the Dannebrog, is claimed to be the oldest what? | Continuously used national flag | Tricolour flag | Flag featuring a star | Naval ensign
-2 land | Which castle in Helsingør is the setting of Shakespeare's "Hamlet"? | Kronborg | Rosenborg | Frederiksborg | Egeskov
-3 geo | What is the name of the peninsula that forms mainland Denmark? | Jutland | Zealand | Funen | Scania
-3 people | Which Danish physicist proposed a model of the atom and won the 1922 Nobel Prize in Physics? | Niels Bohr | Hans Christian Ørsted | Tycho Brahe | Ole Rømer
-4 geo | Which North Atlantic island group is a self-governing part of the Danish Realm? | Faroe Islands | Shetland Islands | Åland Islands | Lofoten Islands
-4 hist | Which Viking-age Danish king lent his nickname to "Bluetooth" wireless technology? | Harald Bluetooth | Gorm the Old | Sweyn Forkbeard | Cnut the Great
+1 econ | Which toy company, whose name comes from the Danish for "play well", was founded in Billund? | LEGO | Playmobil | Mattel | Brio | LEGO comes from the Danish "leg godt".
+1 people | Which Danish author wrote "The Little Mermaid" and "The Ugly Duckling"? | Hans Christian Andersen | Søren Kierkegaard | Karen Blixen | Brothers Grimm | Andersen wrote over 150 fairy tales.
+1 geo | Which huge Arctic island is an autonomous territory within the Kingdom of Denmark? | Greenland | Svalbard | Baffin Island | Iceland | Greenland is about 50 times larger than Denmark.
+2 cult | Which Danish word describes a cosy, contented atmosphere? | Hygge | Lagom | Sisu | Gezellig | Hygge became a popular word around the world in 2016.
+2 pol | Denmark's red-and-white flag, the Dannebrog, is claimed to be the oldest what? | Continuously used national flag | Tricolour flag | Flag featuring a star | Naval ensign | Legend says the Dannebrog fell from the sky in 1219.
+2 land | Which castle in Helsingør is the setting of Shakespeare's "Hamlet"? | Kronborg | Rosenborg | Frederiksborg | Egeskov | Kronborg is a UNESCO World Heritage Site.
+3 geo | What is the name of the peninsula that forms mainland Denmark? | Jutland | Zealand | Funen | Scania | Jutland makes up about two-thirds of Denmark's land area.
+3 people | Which Danish physicist proposed a model of the atom and won the 1922 Nobel Prize in Physics? | Niels Bohr | Hans Christian Ørsted | Tycho Brahe | Ole Rømer | Bohr's son Aage also won the Nobel Prize in Physics.
+4 geo | Which North Atlantic island group is a self-governing part of the Danish Realm? | Faroe Islands | Shetland Islands | Åland Islands | Lofoten Islands | The Faroe Islands have about 70,000 sheep, more than their human population.
+4 hist | Which Viking-age Danish king lent his nickname to "Bluetooth" wireless technology? | Harald Bluetooth | Gorm the Old | Sweyn Forkbeard | Cnut the Great | The Bluetooth logo combines the runes for Harald's initials.
 
 ## 246 Finland
-1 econ | Which mobile phone company began in 1865 as a Finnish paper mill? | Nokia | Ericsson | Siemens | Sony
-1 cult | Finland has around three million of which steamy rooms, nearly one per household? | Saunas | Hammams | Hot tubs | Greenhouses
-1 geo | Finland is often nicknamed the "land of a thousand..." what? | Lakes | Islands | Forests | Fjords
-2 cult | Which Finnish author and artist created the Moomins? | Tove Jansson | Astrid Lindgren | Elias Lönnrot | Mika Waltari
-2 people | Which Finnish composer wrote the patriotic tone poem "Finlandia"? | Jean Sibelius | Edvard Grieg | Carl Nielsen | Kaija Saariaho
-2 econ | Which Finnish company created the mobile game "Angry Birds"? | Rovio | Supercell | Remedy | Nokia
-3 hist | What was the 1939–40 war Finland fought against the Soviet Union called? | Winter War | Continuation War | Lapland War | Finnish Civil War
-3 lang | Finnish is most closely related to which language? | Estonian | Swedish | Russian | Latvian
-4 cult | What is the name of Finland's national epic, compiled by Elias Lönnrot? | Kalevala | Kalevipoeg | Poetic Edda | Lusiads
-4 geo | Which autonomous, Swedish-speaking Finnish archipelago lies at the mouth of the Gulf of Bothnia? | Åland Islands | Gotland | Faroe Islands | Bornholm
+1 econ | Which mobile phone company began in 1865 as a Finnish paper mill? | Nokia | Ericsson | Siemens | Sony | Nokia started making mobile phones in the 1980s.
+1 cult | Finland has around three million of which steamy rooms, nearly one per household? | Saunas | Hammams | Hot tubs | Greenhouses | Finland has about 3 million saunas for its 5.6 million people.
+1 geo | Finland is often nicknamed the "land of a thousand..." what? | Lakes | Islands | Forests | Fjords | Finland actually has about 188,000 lakes.
+2 cult | Which Finnish author and artist created the Moomins? | Tove Jansson | Astrid Lindgren | Elias Lönnrot | Mika Waltari | Tove Jansson published the first Moomin book in 1945.
+2 people | Which Finnish composer wrote the patriotic tone poem "Finlandia"? | Jean Sibelius | Edvard Grieg | Carl Nielsen | Kaija Saariaho | "Finlandia" was written in 1899 as a protest against Russian censorship.
+2 econ | Which Finnish company created the mobile game "Angry Birds"? | Rovio | Supercell | Remedy | Nokia | "Angry Birds" was released in 2009.
+3 hist | What was the 1939–40 war Finland fought against the Soviet Union called? | Winter War | Continuation War | Lapland War | Finnish Civil War | Finland lost territory but kept its independence.
+3 lang | Finnish is most closely related to which language? | Estonian | Swedish | Russian | Latvian | Finnish and Estonian are both Finnic languages.
+4 cult | What is the name of Finland's national epic, compiled by Elias Lönnrot? | Kalevala | Kalevipoeg | Poetic Edda | Lusiads | The Kalevala inspired parts of Tolkien's Middle-earth.
+4 geo | Which autonomous, Swedish-speaking Finnish archipelago lies at the mouth of the Gulf of Bothnia? | Åland Islands | Gotland | Faroe Islands | Bornholm | The Åland Islands are demilitarised.
 
 ## 300 Greece
-1 land | Which temple to Athena dominates the Athenian Acropolis? | Parthenon | Temple of Hephaestus | Temple of Olympian Zeus | Pantheon
-1 hist | In which sanctuary were the ancient Olympic Games held? | Olympia | Delphi | Sparta | Corinth
-1 cult | Which mountain was believed to be the home of the twelve chief Greek gods? | Mount Olympus | Mount Parnassus | Mount Athos | Mount Ida
-2 people | Which philosopher tutored the young Alexander the Great? | Aristotle | Plato | Socrates | Pythagoras
-2 geo | What is Greece's largest island? | Crete | Rhodes | Euboea | Corfu
-2 land | Which island's whitewashed villages perch on the rim of a flooded volcanic caldera? | Santorini | Mykonos | Naxos | Zakynthos
-3 hist | At which 480 BC battle did 300 Spartans hold a narrow pass against the Persian army? | Thermopylae | Marathon | Salamis | Plataea
-3 land | At which sanctuary did ancient Greeks consult the oracle of Apollo, the Pythia? | Delphi | Delos | Dodona | Epidaurus
-4 geo | Which self-governing monastic peninsula in northern Greece bars women from entering? | Mount Athos | Meteora | Patmos | Mount Pelion
-4 hist | In which year was Greek independence from the Ottoman Empire formally recognised by the London Protocol? | 1830 | 1821 | 1453 | 1912
+1 land | Which temple to Athena dominates the Athenian Acropolis? | Parthenon | Temple of Hephaestus | Temple of Olympian Zeus | Pantheon | The Parthenon was completed in 432 BC.
+1 hist | In which sanctuary were the ancient Olympic Games held? | Olympia | Delphi | Sparta | Corinth | The ancient Games were held every four years from 776 BC.
+1 cult | Which mountain was believed to be the home of the twelve chief Greek gods? | Mount Olympus | Mount Parnassus | Mount Athos | Mount Ida | Mount Olympus is 2,917 metres tall.
+2 people | Which philosopher tutored the young Alexander the Great? | Aristotle | Plato | Socrates | Pythagoras | Aristotle tutored Alexander from about 343 BC.
+2 geo | What is Greece's largest island? | Crete | Rhodes | Euboea | Corfu | Crete was the centre of the ancient Minoan civilisation.
+2 land | Which island's whitewashed villages perch on the rim of a flooded volcanic caldera? | Santorini | Mykonos | Naxos | Zakynthos | Santorini's caldera was formed by a huge eruption about 3,600 years ago.
+3 hist | At which 480 BC battle did 300 Spartans hold a narrow pass against the Persian army? | Thermopylae | Marathon | Salamis | Plataea | The Battle of Thermopylae inspired the film "300".
+3 land | At which sanctuary did ancient Greeks consult the oracle of Apollo, the Pythia? | Delphi | Delos | Dodona | Epidaurus | The Greeks believed Delphi was the centre of the world.
+4 geo | Which self-governing monastic peninsula in northern Greece bars women from entering? | Mount Athos | Meteora | Patmos | Mount Pelion | Even female animals are banned from Mount Athos, with some exceptions for cats.
+4 hist | In which year was Greek independence from the Ottoman Empire formally recognised by the London Protocol? | 1830 | 1821 | 1453 | 1912 | The Greek War of Independence began in 1821.
 
 ## 196 Cyprus
-1 cult | According to myth, which goddess was born from sea foam off the coast of Cyprus? | Aphrodite | Athena | Hera | Artemis
-1 food | Which squeaky, grillable cheese is a Cypriot specialty? | Halloumi | Feta | Paneer | Manouri
-1 pol | Which country ruled Cyprus until its independence in 1960? | United Kingdom | Greece | Turkey | France
-2 hist | Since 1974 which Cypriot city has been divided, often called the world's last divided capital? | Nicosia | Limassol | Famagusta | Larnaca
-2 econ | The name Cyprus is linked to which metal, mined on the island since the Bronze Age? | Copper | Tin | Silver | Iron
-2 geo | In which part of the Mediterranean does Cyprus lie? | Eastern | Western | Central | Northern Adriatic
-3 geo | Which mountain range dominates central and western Cyprus? | Troodos | Pindus | Taurus | Atlas
-3 pol | What is the UN-patrolled buffer zone dividing Cyprus commonly called? | Green Line | Blue Line | Red Line | Durand Line
-4 people | Who was the first president of Cyprus, also an Orthodox archbishop? | Makarios III | Glafcos Clerides | Spyros Kyprianou | Rauf Denktaş
-4 hist | Which crusading English king captured Cyprus in 1191? | Richard the Lionheart | Henry II | Edward I | King John
+1 cult | According to myth, which goddess was born from sea foam off the coast of Cyprus? | Aphrodite | Athena | Hera | Artemis | Aphrodite's Rock near Paphos marks the legendary spot.
+1 food | Which squeaky, grillable cheese is a Cypriot specialty? | Halloumi | Feta | Paneer | Manouri | Halloumi doesn't melt easily, so it can be grilled or fried.
+1 pol | Which country ruled Cyprus until its independence in 1960? | United Kingdom | Greece | Turkey | France | Britain still has two sovereign military bases on Cyprus.
+2 hist | Since 1974 which Cypriot city has been divided, often called the world's last divided capital? | Nicosia | Limassol | Famagusta | Larnaca | Nicosia has been divided since 1974.
+2 econ | The name Cyprus is linked to which metal, mined on the island since the Bronze Age? | Copper | Tin | Silver | Iron | The Latin word for copper, cuprum, comes from Cyprus.
+2 geo | In which part of the Mediterranean does Cyprus lie? | Eastern | Western | Central | Northern Adriatic | Cyprus is the third-largest island in the Mediterranean.
+3 geo | Which mountain range dominates central and western Cyprus? | Troodos | Pindus | Taurus | Atlas | Mount Olympus is the highest point of the Troodos.
+3 pol | What is the UN-patrolled buffer zone dividing Cyprus commonly called? | Green Line | Blue Line | Red Line | Durand Line | The Green Line got its name from the colour of the pen used to draw it on a map.
+4 people | Who was the first president of Cyprus, also an Orthodox archbishop? | Makarios III | Glafcos Clerides | Spyros Kyprianou | Rauf Denktaş | Makarios was president from 1960 to 1977.
+4 hist | Which crusading English king captured Cyprus in 1191? | Richard the Lionheart | Henry II | Edward I | King John | Richard later sold Cyprus to the Knights Templar.
 
 ## 470 Malta
-1 geo | Malta lies in the Mediterranean just south of which island? | Sicily | Sardinia | Corsica | Crete
-1 pol | Which British medal, awarded to Malta for WWII bravery, appears on its flag? | George Cross | Victoria Cross | Iron Cross | Maltese Cross
-1 lang | Maltese is the only official EU language of which origin? | Semitic (from Arabic) | Romance (from Latin) | Celtic | Slavic
-2 hist | Which crusader order ruled Malta from 1530 until 1798? | Knights Hospitaller (Order of St John) | Knights Templar | Teutonic Knights | Order of Santiago
-2 geo | What is Malta's fortified capital, built by the Knights after the Great Siege? | Valletta | Mdina | Sliema | Birgu
-2 geo | What is Malta's second-largest island? | Gozo | Comino | Lampedusa | Pantelleria
-3 hist | In which year did the Ottoman Empire fail in the Great Siege of Malta? | 1565 | 1453 | 1571 | 1683
-3 land | Malta's Ġgantija and Ħaġar Qim are among the world's oldest what? | Free-standing stone temples | Lighthouses | Cave churches | Fortified harbours
-4 land | Which prehistoric underground burial complex in Paola is a UNESCO World Heritage Site? | Ħal Saflieni Hypogeum | Għar Dalam | Tarxien Temples | Mnajdra
-4 people | Which saint is said to have been shipwrecked on Malta around 60 AD? | Saint Paul | Saint Peter | Saint John | Saint Mark
+1 geo | Malta lies in the Mediterranean just south of which island? | Sicily | Sardinia | Corsica | Crete | Malta is about 80 km south of Sicily.
+1 pol | Which British medal, awarded to Malta for WWII bravery, appears on its flag? | George Cross | Victoria Cross | Iron Cross | Maltese Cross | King George VI awarded the George Cross in 1942.
+1 lang | Maltese is the only official EU language of which origin? | Semitic (from Arabic) | Romance (from Latin) | Celtic | Slavic | Maltese is written in the Latin alphabet.
+2 hist | Which crusader order ruled Malta from 1530 until 1798? | Knights Hospitaller (Order of St John) | Knights Templar | Teutonic Knights | Order of Santiago | The knights were expelled by Napoleon.
+2 geo | What is Malta's fortified capital, built by the Knights after the Great Siege? | Valletta | Mdina | Sliema | Birgu | Valletta is one of the smallest capitals in the EU.
+2 geo | What is Malta's second-largest island? | Gozo | Comino | Lampedusa | Pantelleria | Gozo is greener and quieter than the main island.
+3 hist | In which year did the Ottoman Empire fail in the Great Siege of Malta? | 1565 | 1453 | 1571 | 1683 | The Knights held out for nearly four months.
+3 land | Malta's Ġgantija and Ħaġar Qim are among the world's oldest what? | Free-standing stone temples | Lighthouses | Cave churches | Fortified harbours | The temples are older than Stonehenge and the pyramids.
+4 land | Which prehistoric underground burial complex in Paola is a UNESCO World Heritage Site? | Ħal Saflieni Hypogeum | Għar Dalam | Tarxien Temples | Mnajdra | The Hypogeum was carved out of rock around 4000 BC.
+4 people | Which saint is said to have been shipwrecked on Malta around 60 AD? | Saint Paul | Saint Peter | Saint John | Saint Mark | Saint Paul's shipwreck is described in the Bible's Acts of the Apostles.
 
 ## 442 Luxembourg
-1 pol | Luxembourg is the world's only sovereign what? | Grand Duchy | Principality | Archduchy | Electorate
-1 geo | Luxembourg borders Belgium, Germany and which other country? | France | Netherlands | Switzerland | Austria
-1 econ | Luxembourg consistently ranks at or near the top of the world in which economic measure? | GDP per capita | Population density | Oil exports | Car production
-2 lang | Which language, related to German, is Luxembourg's national language? | Luxembourgish | Walloon | Flemish | Alsatian
-2 pol | Which top EU court is based in Luxembourg City? | Court of Justice of the European Union | European Court of Human Rights | International Court of Justice | International Criminal Court
-2 hist | Luxembourg, Belgium and the Netherlands agreed in 1944 to form which customs union? | Benelux | EFTA | Zollverein | Comecon
-3 econ | Which multinational steel giant has its headquarters in Luxembourg? | ArcelorMittal | ThyssenKrupp | Tata Steel | Nippon Steel
-3 econ | In 2020 Luxembourg became the first country to make what free nationwide? | Public transport | Wi-Fi | University tuition | Electricity
-4 people | Which former Luxembourg prime minister was President of the European Commission from 2014 to 2019? | Jean-Claude Juncker | Jacques Santer | Xavier Bettel | Gaston Thorn
-4 econ | Which major satellite operator, founded in 1985, is headquartered in Luxembourg? | SES | Eutelsat | Inmarsat | Intelsat
+1 pol | Luxembourg is the world's only sovereign what? | Grand Duchy | Principality | Archduchy | Electorate | Grand Duke Henri was head of state from 2000 to 2025.
+1 geo | Luxembourg borders Belgium, Germany and which other country? | France | Netherlands | Switzerland | Austria | Luxembourg is about 2,586 km².
+1 econ | Luxembourg consistently ranks at or near the top of the world in which economic measure? | GDP per capita | Population density | Oil exports | Car production | Many workers commute from France, Belgium and Germany.
+2 lang | Which language, related to German, is Luxembourg's national language? | Luxembourgish | Walloon | Flemish | Alsatian | Luxembourgish, French and German are all official languages.
+2 pol | Which top EU court is based in Luxembourg City? | Court of Justice of the European Union | European Court of Human Rights | International Court of Justice | International Criminal Court | The court makes sure EU law is applied the same way everywhere.
+2 hist | Luxembourg, Belgium and the Netherlands agreed in 1944 to form which customs union? | Benelux | EFTA | Zollverein | Comecon | Benelux helped inspire the European Union.
+3 econ | Which multinational steel giant has its headquarters in Luxembourg? | ArcelorMittal | ThyssenKrupp | Tata Steel | Nippon Steel | ArcelorMittal is one of the largest steel companies in the world.
+3 econ | In 2020 Luxembourg became the first country to make what free nationwide? | Public transport | Wi-Fi | University tuition | Electricity | Luxembourg had some of the worst traffic in Europe before making transport free.
+4 people | Which former Luxembourg prime minister was President of the European Commission from 2014 to 2019? | Jean-Claude Juncker | Jacques Santer | Xavier Bettel | Gaston Thorn | Juncker was Luxembourg's prime minister for 18 years.
+4 econ | Which major satellite operator, founded in 1985, is headquartered in Luxembourg? | SES | Eutelsat | Inmarsat | Intelsat | SES operates dozens of satellites.
 
 ## 492 Monaco
-1 sport | Which famous motor race is held on the streets of Monaco each year? | Monaco Grand Prix | Le Mans 24 Hours | Indianapolis 500 | Dakar Rally
-1 land | Which Monaco district is home to a world-famous casino? | Monte Carlo | La Condamine | Fontvieille | Saint-Tropez
-1 geo | Monaco is the world's second-smallest country. Which is the smallest? | Vatican City | San Marino | Liechtenstein | Malta
-2 people | Which American film star became Princess of Monaco in 1956? | Grace Kelly | Audrey Hepburn | Rita Hayworth | Marilyn Monroe
-2 hist | Which family has ruled Monaco, almost continuously, since 1297? | Grimaldi | Medici | Bourbon | Savoy
-2 geo | Monaco's only land border is with which country? | France | Italy | Spain | Andorra
-3 hist | According to legend, François Grimaldi seized Monaco's fortress in 1297 disguised as what? | A Franciscan monk | A merchant | A woman | A shepherd
-3 econ | Residents of Monaco famously pay no what? | Personal income tax | Sales tax | Social security | Import duty
-4 land | Which cliff-top museum in Monaco was once directed by Jacques Cousteau? | Oceanographic Museum | Prince's Palace | Villa Paloma | Nouveau Musée National
-4 geo | Which Monaco district was built largely on land reclaimed from the sea in the 1970s? | Fontvieille | Monte Carlo | Monaco-Ville | Moneghetti
+1 sport | Which famous motor race is held on the streets of Monaco each year? | Monaco Grand Prix | Le Mans 24 Hours | Indianapolis 500 | Dakar Rally | The race has been held since 1929.
+1 land | Which Monaco district is home to a world-famous casino? | Monte Carlo | La Condamine | Fontvieille | Saint-Tropez | The Casino de Monte-Carlo opened in 1863.
+1 geo | Monaco is the world's second-smallest country. Which is the smallest? | Vatican City | San Marino | Liechtenstein | Malta | Monaco is about 2 km².
+2 people | Which American film star became Princess of Monaco in 1956? | Grace Kelly | Audrey Hepburn | Rita Hayworth | Marilyn Monroe | Grace Kelly's wedding to Prince Rainier was watched by millions on TV.
+2 hist | Which family has ruled Monaco, almost continuously, since 1297? | Grimaldi | Medici | Bourbon | Savoy | Prince Albert II has ruled since 2005.
+2 geo | Monaco's only land border is with which country? | France | Italy | Spain | Andorra | Monaco is surrounded by France on three sides and the sea on the fourth.
+3 hist | According to legend, François Grimaldi seized Monaco's fortress in 1297 disguised as what? | A Franciscan monk | A merchant | A woman | A shepherd | The monk-disguised Grimaldi appears on Monaco's coat of arms.
+3 econ | Residents of Monaco famously pay no what? | Personal income tax | Sales tax | Social security | Import duty | About a third of Monaco's residents are millionaires.
+4 land | Which cliff-top museum in Monaco was once directed by Jacques Cousteau? | Oceanographic Museum | Prince's Palace | Villa Paloma | Nouveau Musée National | Cousteau directed the museum from 1957 to 1988.
+4 geo | Which Monaco district was built largely on land reclaimed from the sea in the 1970s? | Fontvieille | Monte Carlo | Monaco-Ville | Moneghetti | Fontvieille is home to Monaco's football stadium.
 
 ## 20 Andorra
-1 geo | Andorra sits in which mountain range between France and Spain? | Pyrenees | Alps | Apennines | Cantabrian Mountains
-1 pol | Andorra is a co-principality. Who are its two co-princes? | The French president and the Bishop of Urgell | The King of Spain and the French president | The Pope and the Bishop of Urgell | The Kings of Spain and Portugal
-1 econ | Besides duty-free shopping, what draws most tourists to Andorra in winter? | Skiing | Surfing | Safari tours | Scuba diving
-2 lang | What is Andorra's only official language? | Catalan | Spanish | French | Occitan
-2 geo | Andorra la Vella holds which record among European capitals? | Highest capital | Smallest capital | Oldest capital | Northernmost capital
-2 econ | Andorra is not in the EU, but which currency does it use? | Euro | Andorran peseta | Swiss franc | French franc
-3 hist | Andorra's shared rule dates from a 1278 agreement known as what? | Paréage | Concordat | Golden Bull | Fuero
-3 geo | Which river, with two main branches, flows through Andorra la Vella? | Valira | Segre | Ebro | Garonne
-4 land | What is the name of the huge glass-spired thermal spa in Escaldes-Engordany? | Caldea | Thermae Andorra | Les Bains | Aquaria
-4 geo | What is Andorra's highest peak? | Coma Pedrosa | Pic de Casamanya | Aneto | Pica d'Estats
+1 geo | Andorra sits in which mountain range between France and Spain? | Pyrenees | Alps | Apennines | Cantabrian Mountains | Andorra is about 468 km².
+1 pol | Andorra is a co-principality. Who are its two co-princes? | The French president and the Bishop of Urgell | The King of Spain and the French president | The Pope and the Bishop of Urgell | The Kings of Spain and Portugal | The co-princes system has existed for over 700 years.
+1 econ | Besides duty-free shopping, what draws most tourists to Andorra in winter? | Skiing | Surfing | Safari tours | Scuba diving | Andorra has over 300 km of ski runs.
+2 lang | What is Andorra's only official language? | Catalan | Spanish | French | Occitan | Catalan is the only official language.
+2 geo | Andorra la Vella holds which record among European capitals? | Highest capital | Smallest capital | Oldest capital | Northernmost capital | Andorra la Vella is at about 1,023 metres.
+2 econ | Andorra is not in the EU, but which currency does it use? | Euro | Andorran peseta | Swiss franc | French franc | Andorra has an agreement to use the euro.
+3 hist | Andorra's shared rule dates from a 1278 agreement known as what? | Paréage | Concordat | Golden Bull | Fuero | The 1278 agreement settled a dispute between the Count of Foix and the Bishop of Urgell.
+3 geo | Which river, with two main branches, flows through Andorra la Vella? | Valira | Segre | Ebro | Garonne | The Valira flows into Spain.
+4 land | What is the name of the huge glass-spired thermal spa in Escaldes-Engordany? | Caldea | Thermae Andorra | Les Bains | Aquaria | Caldea opened in 1994.
+4 geo | What is Andorra's highest peak? | Coma Pedrosa | Pic de Casamanya | Aneto | Pica d'Estats | Coma Pedrosa is 2,942 metres tall.
 
 ## 674 San Marino
-1 geo | San Marino is completely surrounded by which country? | Italy | France | Switzerland | Austria
-1 hist | San Marino claims to be the world's oldest surviving what? | Republic | Monarchy | University | Parliament
-1 geo | San Marino's three famous towers stand on which mountain? | Monte Titano | Monte Cimone | Monte Rosa | Gran Sasso
-2 pol | San Marino has two joint heads of state who serve six-month terms. What are they called? | Captains Regent | Co-Princes | Doges | Consuls
-2 sport | Which Formula One race bore San Marino's name though it was held at Imola in Italy? | San Marino Grand Prix | Tuscan Grand Prix | Adriatic Grand Prix | Titano Grand Prix
-2 econ | San Marino is famous among collectors for issuing which items? | Postage stamps | Gold bullion bars | Playing cards | Wine labels
-3 hist | According to tradition, San Marino was founded in 301 AD by a stonemason from which island? | Rab | Malta | Corsica | Sicily
-3 hist | Which US president accepted honorary citizenship of San Marino in 1861? | Abraham Lincoln | George Washington | Ulysses S. Grant | James Buchanan
-4 hist | What did San Marino politely decline when Napoleon offered it in 1797? | Extra territory | A royal title | Annexation to France | A naval fleet
-4 geo | How many castelli (municipalities) is San Marino divided into? | Nine | Three | Six | Twelve
+1 geo | San Marino is completely surrounded by which country? | Italy | France | Switzerland | Austria | San Marino is about 61 km².
+1 hist | San Marino claims to be the world's oldest surviving what? | Republic | Monarchy | University | Parliament | San Marino claims it was founded in 301 AD.
+1 geo | San Marino's three famous towers stand on which mountain? | Monte Titano | Monte Cimone | Monte Rosa | Gran Sasso | The towers appear on San Marino's flag and coat of arms.
+2 pol | San Marino has two joint heads of state who serve six-month terms. What are they called? | Captains Regent | Co-Princes | Doges | Consuls | The tradition of two heads of state dates from the 13th century.
+2 sport | Which Formula One race bore San Marino's name though it was held at Imola in Italy? | San Marino Grand Prix | Tuscan Grand Prix | Adriatic Grand Prix | Titano Grand Prix | The San Marino Grand Prix was held from 1981 to 2006.
+2 econ | San Marino is famous among collectors for issuing which items? | Postage stamps | Gold bullion bars | Playing cards | Wine labels | Stamps were once a major source of income.
+3 hist | According to tradition, San Marino was founded in 301 AD by a stonemason from which island? | Rab | Malta | Corsica | Sicily | Saint Marinus fled persecution and settled on Monte Titano.
+3 hist | Which US president accepted honorary citizenship of San Marino in 1861? | Abraham Lincoln | George Washington | Ulysses S. Grant | James Buchanan | Lincoln wrote that San Marino was "one of the most honoured" states.
+4 hist | What did San Marino politely decline when Napoleon offered it in 1797? | Extra territory | A royal title | Annexation to France | A naval fleet | San Marino feared that more land would make it a target.
+4 geo | How many castelli (municipalities) is San Marino divided into? | Nine | Three | Six | Twelve | The nine castelli each have their own council.
 
 ## 438 Liechtenstein
-1 geo | Liechtenstein lies between Switzerland and which other country? | Austria | Germany | Italy | France
-1 geo | What is the capital of Liechtenstein? | Vaduz | Schaan | Balzers | Triesen
-1 pol | What currency does Liechtenstein use? | Swiss franc | Euro | Liechtenstein mark | Austrian schilling
-2 geo | Liechtenstein is one of only two doubly landlocked countries. What is the other? | Uzbekistan | Mongolia | Switzerland | Bolivia
-2 econ | A Liechtenstein company is a world leader in making which dental products? | False teeth | Toothbrushes | Dental floss | Mouthwash
-2 geo | Which river forms Liechtenstein's western border with Switzerland? | Rhine | Danube | Inn | Rhône
-3 hist | In which year did Liechtenstein abolish its army? | 1868 | 1918 | 1945 | 1815
-3 pol | A crown was added to Liechtenstein's flag after it was found to match which country's flag at the 1936 Olympics? | Haiti | Poland | Monaco | Indonesia
-4 hist | In 1719 Liechtenstein became a principality within which empire? | Holy Roman Empire | Austrian Empire | Ottoman Empire | German Empire
-4 land | Which castle overlooking the capital is the official residence of the Prince of Liechtenstein? | Vaduz Castle | Gutenberg Castle | Hohenzollern Castle | Schattenburg
+1 geo | Liechtenstein lies between Switzerland and which other country? | Austria | Germany | Italy | France | Liechtenstein is about 160 km².
+1 geo | What is the capital of Liechtenstein? | Vaduz | Schaan | Balzers | Triesen | Vaduz has about 5,700 people.
+1 pol | What currency does Liechtenstein use? | Swiss franc | Euro | Liechtenstein mark | Austrian schilling | Liechtenstein has used the Swiss franc since 1924.
+2 geo | Liechtenstein is one of only two doubly landlocked countries. What is the other? | Uzbekistan | Mongolia | Switzerland | Bolivia | You have to cross two countries to reach the sea from either.
+2 econ | A Liechtenstein company is a world leader in making which dental products? | False teeth | Toothbrushes | Dental floss | Mouthwash | Ivoclar Vivadent is a leading maker of artificial teeth.
+2 geo | Which river forms Liechtenstein's western border with Switzerland? | Rhine | Danube | Inn | Rhône | The Rhine forms the whole western border.
+3 hist | In which year did Liechtenstein abolish its army? | 1868 | 1918 | 1945 | 1815 | Liechtenstein's last soldier died in 1939 at age 95.
+3 pol | A crown was added to Liechtenstein's flag after it was found to match which country's flag at the 1936 Olympics? | Haiti | Poland | Monaco | Indonesia | The crown was added in 1937.
+4 hist | In 1719 Liechtenstein became a principality within which empire? | Holy Roman Empire | Austrian Empire | Ottoman Empire | German Empire | The principality is named after the Liechtenstein family, who bought the land.
+4 land | Which castle overlooking the capital is the official residence of the Prince of Liechtenstein? | Vaduz Castle | Gutenberg Castle | Hohenzollern Castle | Schattenburg | Vaduz Castle is not open to the public.
+
+## 336 Vatican City
+1 pol | Who is the head of state of Vatican City? | The Pope | The Cardinal Secretary of State | The President of Italy | The Mayor of Rome | The Pope is one of the world's last absolute monarchs, holding legislative, executive and judicial power.
+1 land | Michelangelo painted the ceiling of which Vatican chapel? | Sistine Chapel | Pauline Chapel | Niccoline Chapel | Chapel of San Lorenzo | He painted it from 1508 to 1512 standing on scaffolding, not lying on his back as legend says.
+1 geo | Vatican City is an enclave entirely surrounded by which city? | Rome | Florence | Naples | Milan | At about 0.44 km², it is the smallest country in the world.
+2 land | Which basilica in Vatican City is traditionally built over the tomb of Saint Peter? | St. Peter's Basilica | St. John Lateran | Santa Maria Maggiore | St. Paul Outside the Walls | Its dome, designed largely by Michelangelo, rises about 136 metres above the floor.
+2 pol | Which military unit, founded in 1506, guards the Pope? | Swiss Guard | Papal Zouaves | Noble Guard | Palatine Guard | Recruits must be unmarried Catholic Swiss men, and their striped uniforms are often credited to Michelangelo (wrongly).
+2 hist | Which 1929 treaty with Italy created the modern state of Vatican City? | Lateran Treaty | Treaty of Rome | Treaty of Campo Formio | Concordat of Worms | It ended the "Roman Question" that had been open since Italy captured Rome in 1870.
+3 hist | What signal tells the crowd in St. Peter's Square that a new pope has been elected? | White smoke | Black smoke | A single tolling bell | A red flag on the balcony | The cardinals burn their ballots after each vote; chemicals are added to make the smoke clearly black or white.
+3 lang | Besides Italian, which language is used for the Holy See's official acts and even on Vatican cash machines? | Latin | Greek | French | German | The Vatican's ATMs are believed to be the only ones in the world offering instructions in Latin.
+4 hist | Who, elected in 1978, was the first non-Italian pope in over 450 years? | John Paul II | Benedict XVI | Paul VI | Pius XII | Karol Wojtyła of Poland was the first non-Italian pope since Adrian VI in 1522.
+4 geo | Roughly how long is Vatican City's border with Italy? | 3.2 km | 0.8 km | 12 km | 25 km | You can walk around the entire country in under an hour.

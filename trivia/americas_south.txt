@@ -1,145 +1,145 @@
 # South America
 
 ## 76 Brazil
-1 land | Which giant statue looks over Rio de Janeiro from the summit of Corcovado? | Christ the Redeemer | Cristo Rei | Statue of Liberty | Christ of the Andes
-1 lang | What is Brazil's official language? | Portuguese | Spanish | French | English
-1 sport | Brazil has won the men's FIFA World Cup a record number of times. How many? | 5 | 3 | 4 | 6
-2 people | Which Brazilian footballer, nicknamed "O Rei", won three World Cups? | Pelé | Ronaldo | Ronaldinho | Garrincha
-2 geo | What is Brazil's capital, a planned city inaugurated in 1960? | Brasília | Rio de Janeiro | São Paulo | Salvador
-2 nature | What is the world's largest tropical wetland, mostly in western Brazil? | Pantanal | Everglades | Okavango Delta | Sundarbans
-3 cult | Which Afro-Brazilian art form mixes martial arts, dance, music and acrobatics? | Capoeira | Jiu-jitsu | Samba | Frevo
-3 geo | Which vast system of waterfalls lies on the Brazil–Argentina border? | Iguazu Falls | Angel Falls | Kaieteur Falls | Victoria Falls
-4 hist | In 1808, the royal court of which European country fled Napoleon and moved to Rio de Janeiro? | Portugal | Spain | France | Netherlands
-4 people | Which modernist architect designed most of Brasília's landmark buildings? | Oscar Niemeyer | Lúcio Costa | Le Corbusier | Roberto Burle Marx
+1 land | Which giant statue looks over Rio de Janeiro from the summit of Corcovado? | Christ the Redeemer | Cristo Rei | Statue of Liberty | Christ of the Andes | The statue is about 30 metres tall, with arms stretching 28 metres.
+1 lang | What is Brazil's official language? | Portuguese | Spanish | French | English | Brazil is the largest Portuguese-speaking country in the world.
+1 sport | Brazil has won the men's FIFA World Cup a record number of times. How many? | 5 | 3 | 4 | 6 | Brazil won in 1958, 1962, 1970, 1994 and 2002.
+2 people | Which Brazilian footballer, nicknamed "O Rei", won three World Cups? | Pelé | Ronaldo | Ronaldinho | Garrincha | Pelé scored over 1,000 goals in his career, by his own count.
+2 geo | What is Brazil's capital, a planned city inaugurated in 1960? | Brasília | Rio de Janeiro | São Paulo | Salvador | From above, Brasília's plan is often said to look like an aeroplane or a bird.
+2 nature | What is the world's largest tropical wetland, mostly in western Brazil? | Pantanal | Everglades | Okavango Delta | Sundarbans | The Pantanal is about ten times the size of the Florida Everglades.
+3 cult | Which Afro-Brazilian art form mixes martial arts, dance, music and acrobatics? | Capoeira | Jiu-jitsu | Samba | Frevo | Capoeira was developed by enslaved Africans and was once banned in Brazil.
+3 geo | Which vast system of waterfalls lies on the Brazil–Argentina border? | Iguazu Falls | Angel Falls | Kaieteur Falls | Victoria Falls | Iguazu has about 275 separate falls spread over nearly 3 km.
+4 hist | In 1808, the royal court of which European country fled Napoleon and moved to Rio de Janeiro? | Portugal | Spain | France | Netherlands | Rio de Janeiro became the capital of the Portuguese Empire.
+4 people | Which modernist architect designed most of Brasília's landmark buildings? | Oscar Niemeyer | Lúcio Costa | Le Corbusier | Roberto Burle Marx | Niemeyer kept working until his death in 2012, at age 104.
 
 ## 32 Argentina
-1 cult | Which passionate dance was born in the port neighbourhoods of Buenos Aires? | Tango | Salsa | Samba | Flamenco
-1 people | Which Argentine captain lifted the FIFA World Cup in 2022? | Lionel Messi | Diego Maradona | Sergio Agüero | Ángel Di María
-1 geo | What is the capital of Argentina? | Buenos Aires | Córdoba | Montevideo | Santiago
-2 geo | What is the highest mountain outside Asia, in the Argentine Andes? | Aconcagua | Ojos del Salado | Chimborazo | Denali
-2 people | Which Argentine First Lady, known as "Evita", became a political icon? | Eva Perón | Isabel Perón | Cristina Fernández de Kirchner | Juliana Awada
-2 food | Which bitter herbal infusion, sipped through a metal straw, is Argentina's national drink? | Yerba mate | Rooibos | Chai | Guayusa
-3 nature | Which Patagonian glacier is famous for its advancing ice wall and spectacular ruptures? | Perito Moreno Glacier | Upsala Glacier | Grey Glacier | Aletsch Glacier
-3 geo | Which Argentine city in Tierra del Fuego bills itself as "the End of the World"? | Ushuaia | Punta Arenas | Puerto Williams | Río Gallegos
-4 hist | Which islands did Argentina fight the United Kingdom over in 1982? | Falkland Islands | South Georgia only | Tierra del Fuego | Chiloé
-4 people | Which Argentine writer created the labyrinthine stories of "Ficciones" and "The Aleph"? | Jorge Luis Borges | Julio Cortázar | Gabriel García Márquez | Ernesto Sábato
+1 cult | Which passionate dance was born in the port neighbourhoods of Buenos Aires? | Tango | Salsa | Samba | Flamenco | Tango was added to UNESCO's intangible heritage list in 2009.
+1 people | Which Argentine captain lifted the FIFA World Cup in 2022? | Lionel Messi | Diego Maradona | Sergio Agüero | Ángel Di María | Argentina beat France on penalties in the final.
+1 geo | What is the capital of Argentina? | Buenos Aires | Córdoba | Montevideo | Santiago | Buenos Aires means "fair winds" or "good airs".
+2 geo | What is the highest mountain outside Asia, in the Argentine Andes? | Aconcagua | Ojos del Salado | Chimborazo | Denali | Aconcagua is 6,961 metres tall.
+2 people | Which Argentine First Lady, known as "Evita", became a political icon? | Eva Perón | Isabel Perón | Cristina Fernández de Kirchner | Juliana Awada | Evita died of cancer in 1952 at just 33.
+2 food | Which bitter herbal infusion, sipped through a metal straw, is Argentina's national drink? | Yerba mate | Rooibos | Chai | Guayusa | Mate is drunk from a gourd and often shared in a circle of friends.
+3 nature | Which Patagonian glacier is famous for its advancing ice wall and spectacular ruptures? | Perito Moreno Glacier | Upsala Glacier | Grey Glacier | Aletsch Glacier | Perito Moreno is one of the few Patagonian glaciers that isn't shrinking.
+3 geo | Which Argentine city in Tierra del Fuego bills itself as "the End of the World"? | Ushuaia | Punta Arenas | Puerto Williams | Río Gallegos | Ushuaia is the southernmost city in the world.
+4 hist | Which islands did Argentina fight the United Kingdom over in 1982? | Falkland Islands | South Georgia only | Tierra del Fuego | Chiloé | Argentina calls the islands Las Malvinas.
+4 people | Which Argentine writer created the labyrinthine stories of "Ficciones" and "The Aleph"? | Jorge Luis Borges | Julio Cortázar | Gabriel García Márquez | Ernesto Sábato | Borges became director of Argentina's National Library even as he went blind.
 
 ## 152 Chile
-1 geo | Chile is famously long and thin. Roughly how far does it stretch from north to south? | About 4,300 km | About 1,000 km | About 8,000 km | About 2,000 km
-1 land | Which remote Chilean island in the Pacific is famous for its giant moai statues? | Easter Island | Galápagos | Juan Fernández | Tahiti
-1 geo | Which desert in northern Chile is one of the driest places on Earth? | Atacama | Sahara | Gobi | Namib
-2 econ | Chile is the world's largest producer of which metal? | Copper | Gold | Silver | Tin
-2 geo | What is the capital of Chile? | Santiago | Valparaíso | Lima | Buenos Aires
-2 people | Which Chilean poet won the 1971 Nobel Prize in Literature? | Pablo Neruda | Gabriela Mistral | Isabel Allende | Gabriel García Márquez
-3 nature | Which Patagonian national park is famous for three soaring granite towers? | Torres del Paine | Los Glaciares | Tierra del Fuego | Lauca
-3 hist | Which general led a military dictatorship in Chile from 1973 to 1990? | Augusto Pinochet | Salvador Allende | Juan Perón | Alfredo Stroessner
-4 hist | Which marooned sailor, the inspiration for "Robinson Crusoe", lived alone on a Chilean island for four years? | Alexander Selkirk | William Dampier | Ben Gunn | Thomas Stradling
-4 food | Which grape brandy is Chile's national spirit, though Peru claims it too? | Pisco | Cachaça | Aguardiente | Singani
+1 geo | Chile is famously long and thin. Roughly how far does it stretch from north to south? | About 4,300 km | About 1,000 km | About 8,000 km | About 2,000 km | Chile averages only about 175 km wide.
+1 land | Which remote Chilean island in the Pacific is famous for its giant moai statues? | Easter Island | Galápagos | Juan Fernández | Tahiti | There are nearly 1,000 moai on Easter Island.
+1 geo | Which desert in northern Chile is one of the driest places on Earth? | Atacama | Sahara | Gobi | Namib | Some weather stations in the Atacama have never recorded rain.
+2 econ | Chile is the world's largest producer of which metal? | Copper | Gold | Silver | Tin | Chile produces about a quarter of the world's copper.
+2 geo | What is the capital of Chile? | Santiago | Valparaíso | Lima | Buenos Aires | Santiago lies in a valley with the Andes as a backdrop.
+2 people | Which Chilean poet won the 1971 Nobel Prize in Literature? | Pablo Neruda | Gabriela Mistral | Isabel Allende | Gabriel García Márquez | Neruda's real name was Ricardo Eliécer Neftalí Reyes Basoalto.
+3 nature | Which Patagonian national park is famous for three soaring granite towers? | Torres del Paine | Los Glaciares | Tierra del Fuego | Lauca | The towers rise to about 2,800 metres.
+3 hist | Which general led a military dictatorship in Chile from 1973 to 1990? | Augusto Pinochet | Salvador Allende | Juan Perón | Alfredo Stroessner | A 1988 referendum ended Pinochet's rule.
+4 hist | Which marooned sailor, the inspiration for "Robinson Crusoe", lived alone on a Chilean island for four years? | Alexander Selkirk | William Dampier | Ben Gunn | Thomas Stradling | Selkirk lived on the island now called Robinson Crusoe Island.
+4 food | Which grape brandy is Chile's national spirit, though Peru claims it too? | Pisco | Cachaça | Aguardiente | Singani | Chile and Peru both claim the right to call their grape brandy "pisco".
 
 ## 604 Peru
-1 land | Which 15th-century Inca citadel sits high in the Andes above the Urubamba Valley? | Machu Picchu | Chichén Itzá | Tiwanaku | Chan Chan
-1 food | Which dish of raw fish cured in lime juice is Peru's national dish? | Ceviche | Sushi | Poke | Paella
-1 nature | Which Andean camelid is a classic symbol of Peru? | Llama | Camel | Yak | Reindeer
-2 hist | Which city was the capital of the Inca Empire? | Cusco | Lima | Quito | La Paz
-2 geo | Which lake on the Peru–Bolivia border is often called the highest navigable lake in the world? | Lake Titicaca | Lake Poopó | Lake Junín | Lake Atitlán
-2 econ | Peru is the original home of which staple crop, with thousands of native varieties? | Potato | Rice | Wheat | Sugarcane
-3 land | Which ancient desert geoglyphs, including a hummingbird and a monkey, are best seen from the air? | Nazca Lines | Atacama Giant | Uffington White Horse | Cerne Abbas Giant
-3 people | Which Spanish conquistador led the conquest of the Inca Empire? | Francisco Pizarro | Hernán Cortés | Pedro de Valdivia | Vasco Núñez de Balboa
-4 nature | Which deep canyon near Arequipa is famous for Andean condors gliding on thermals? | Colca Canyon | Grand Canyon | Copper Canyon | Sumidero Canyon
-4 hist | Which Inca emperor was captured by Pizarro at Cajamarca and executed in 1533? | Atahualpa | Huáscar | Manco Inca | Pachacuti
+1 land | Which 15th-century Inca citadel sits high in the Andes above the Urubamba Valley? | Machu Picchu | Chichén Itzá | Tiwanaku | Chan Chan | Machu Picchu was built around 1450 and abandoned about a century later.
+1 food | Which dish of raw fish cured in lime juice is Peru's national dish? | Ceviche | Sushi | Poke | Paella | Peru celebrates National Ceviche Day on 28 June.
+1 nature | Which Andean camelid is a classic symbol of Peru? | Llama | Camel | Yak | Reindeer | Llamas were the Inca's pack animals.
+2 hist | Which city was the capital of the Inca Empire? | Cusco | Lima | Quito | La Paz | Cusco means "navel" or "centre" in Quechua.
+2 geo | Which lake on the Peru–Bolivia border is often called the highest navigable lake in the world? | Lake Titicaca | Lake Poopó | Lake Junín | Lake Atitlán | Lake Titicaca sits at about 3,810 metres above sea level.
+2 econ | Peru is the original home of which staple crop, with thousands of native varieties? | Potato | Rice | Wheat | Sugarcane | Peru has around 3,000 potato varieties.
+3 land | Which ancient desert geoglyphs, including a hummingbird and a monkey, are best seen from the air? | Nazca Lines | Atacama Giant | Uffington White Horse | Cerne Abbas Giant | Some Nazca figures are over 300 metres long.
+3 people | Which Spanish conquistador led the conquest of the Inca Empire? | Francisco Pizarro | Hernán Cortés | Pedro de Valdivia | Vasco Núñez de Balboa | Pizarro arrived with fewer than 200 men.
+4 nature | Which deep canyon near Arequipa is famous for Andean condors gliding on thermals? | Colca Canyon | Grand Canyon | Copper Canyon | Sumidero Canyon | Colca is about twice as deep as the Grand Canyon.
+4 hist | Which Inca emperor was captured by Pizarro at Cajamarca and executed in 1533? | Atahualpa | Huáscar | Manco Inca | Pachacuti | Atahualpa offered to fill a room with gold to buy his freedom.
 
 ## 170 Colombia
-1 econ | Colombia is famous for which crop, promoted by the fictional farmer "Juan Valdez"? | Coffee | Tea | Cocoa | Tobacco
-1 people | Which Colombian singer is famous for "Hips Don't Lie"? | Shakira | Jennifer Lopez | Gloria Estefan | Karol G
-1 geo | Colombia is the only South American country with coastlines on the Pacific and which sea? | Caribbean Sea | Mediterranean Sea | Red Sea | Coral Sea
-2 people | Which Colombian author wrote "One Hundred Years of Solitude"? | Gabriel García Márquez | Mario Vargas Llosa | Pablo Neruda | Jorge Luis Borges
-2 geo | What is the capital of Colombia? | Bogotá | Medellín | Cartagena | Cali
-2 econ | Colombia produces more of which green gemstone than any other country? | Emeralds | Rubies | Diamonds | Sapphires
-3 nature | Which Colombian river is nicknamed the "River of Five Colours" for its red aquatic plants? | Caño Cristales | Magdalena | Cauca | Guaviare
-3 land | Which walled Caribbean port city in Colombia is a UNESCO World Heritage Site? | Cartagena | Santa Marta | Barranquilla | Riohacha
-4 hist | The ritual at Colombia's Lake Guatavita gave rise to which legend? | El Dorado | Paititi | Cíbola | Atlantis
-4 people | Which Colombian artist is famous for his plump, rounded figures? | Fernando Botero | Frida Kahlo | Diego Rivera | Oswaldo Guayasamín
+1 econ | Colombia is famous for which crop, promoted by the fictional farmer "Juan Valdez"? | Coffee | Tea | Cocoa | Tobacco | Colombia is one of the world's top producers of arabica coffee.
+1 people | Which Colombian singer is famous for "Hips Don't Lie"? | Shakira | Jennifer Lopez | Gloria Estefan | Karol G | "Hips Don't Lie" was one of the best-selling singles of the 2000s.
+1 geo | Colombia is the only South American country with coastlines on the Pacific and which sea? | Caribbean Sea | Mediterranean Sea | Red Sea | Coral Sea | Colombia is named after Christopher Columbus.
+2 people | Which Colombian author wrote "One Hundred Years of Solitude"? | Gabriel García Márquez | Mario Vargas Llosa | Pablo Neruda | Jorge Luis Borges | The novel is set in the fictional town of Macondo.
+2 geo | What is the capital of Colombia? | Bogotá | Medellín | Cartagena | Cali | Bogotá sits at about 2,640 metres above sea level.
+2 econ | Colombia produces more of which green gemstone than any other country? | Emeralds | Rubies | Diamonds | Sapphires | Muzo emeralds are famous for their deep green colour.
+3 nature | Which Colombian river is nicknamed the "River of Five Colours" for its red aquatic plants? | Caño Cristales | Magdalena | Cauca | Guaviare | The colours are brightest between July and November.
+3 land | Which walled Caribbean port city in Colombia is a UNESCO World Heritage Site? | Cartagena | Santa Marta | Barranquilla | Riohacha | Cartagena's walls took about 200 years to complete.
+4 hist | The ritual at Colombia's Lake Guatavita gave rise to which legend? | El Dorado | Paititi | Cíbola | Atlantis | New rulers covered themselves in gold dust and threw treasures into the lake.
+4 people | Which Colombian artist is famous for his plump, rounded figures? | Fernando Botero | Frida Kahlo | Diego Rivera | Oswaldo Guayasamín | Botero's style is called "Boterismo".
 
 ## 862 Venezuela
-1 nature | Which Venezuelan waterfall is the tallest uninterrupted waterfall in the world? | Angel Falls | Iguazu Falls | Niagara Falls | Kaieteur Falls
-1 econ | Venezuela has the world's largest proven reserves of what? | Oil | Gold | Diamonds | Copper
-1 geo | What is the capital of Venezuela? | Caracas | Maracaibo | Bogotá | Valencia
-2 people | Which Caracas-born independence leader liberated much of northern South America from Spain? | Simón Bolívar | José de San Martín | Bernardo O'Higgins | Antonio José de Sucre
-2 nature | Which flat-topped tepui on the Venezuela–Brazil–Guyana border inspired "The Lost World"? | Mount Roraima | Auyán-tepui | Pico Bolívar | Cerro Autana
-2 sport | Unusually for South America, which sport is the most popular in Venezuela? | Baseball | Cricket | Rugby | Ice hockey
-3 nature | Which Venezuelan lake sees near-constant nightly lightning storms? | Lake Maracaibo | Lake Valencia | Lake Titicaca | Lake Guri
-3 hist | Venezuela's name means "Little..." what, after a European city with buildings on stilts? | Venice | Valencia | Vienna | Verona
-4 geo | What is Venezuela's longest river, ending in a vast delta? | Orinoco | Amazon | Magdalena | Caroní
-4 cult | Venezuela is one of the most successful nations in which international pageant, with seven wins? | Miss Universe | Eurovision | Mr. Olympia | Miss Earth
+1 nature | Which Venezuelan waterfall is the tallest uninterrupted waterfall in the world? | Angel Falls | Iguazu Falls | Niagara Falls | Kaieteur Falls | Angel Falls drops about 979 metres.
+1 econ | Venezuela has the world's largest proven reserves of what? | Oil | Gold | Diamonds | Copper | Venezuela's reserves are estimated at around 300 billion barrels.
+1 geo | What is the capital of Venezuela? | Caracas | Maracaibo | Bogotá | Valencia | Caracas sits in a valley about 900 metres above sea level.
+2 people | Which Caracas-born independence leader liberated much of northern South America from Spain? | Simón Bolívar | José de San Martín | Bernardo O'Higgins | Antonio José de Sucre | Bolivia is named after him.
+2 nature | Which flat-topped tepui on the Venezuela–Brazil–Guyana border inspired "The Lost World"? | Mount Roraima | Auyán-tepui | Pico Bolívar | Cerro Autana | Mount Roraima's flat top is about 31 km² and has unique plants.
+2 sport | Unusually for South America, which sport is the most popular in Venezuela? | Baseball | Cricket | Rugby | Ice hockey | Venezuela has produced many MLB stars, like Miguel Cabrera.
+3 nature | Which Venezuelan lake sees near-constant nightly lightning storms? | Lake Maracaibo | Lake Valencia | Lake Titicaca | Lake Guri | The Catatumbo lightning can produce thousands of flashes in a night.
+3 hist | Venezuela's name means "Little..." what, after a European city with buildings on stilts? | Venice | Valencia | Vienna | Verona | Explorers named it after stilt houses on Lake Maracaibo.
+4 geo | What is Venezuela's longest river, ending in a vast delta? | Orinoco | Amazon | Magdalena | Caroní | The Orinoco is about 2,140 km long.
+4 cult | Venezuela is one of the most successful nations in which international pageant, with seven wins? | Miss Universe | Eurovision | Mr. Olympia | Miss Earth | Only the United States has more Miss Universe titles.
 
 ## 218 Ecuador
-1 nature | Which Ecuadorian islands inspired Charles Darwin's theory of evolution? | Galápagos Islands | Easter Island | Falkland Islands | Canary Islands
-1 geo | Ecuador is named after which line? | Equator | Tropic of Cancer | Prime Meridian | Tropic of Capricorn
-1 econ | Ecuador is the world's largest exporter of which fruit? | Bananas | Apples | Mangoes | Grapes
-2 geo | What is the capital of Ecuador, one of the highest capitals in the world? | Quito | Guayaquil | Cuenca | Lima
-2 geo | The summit of which Ecuadorian volcano is the farthest point from Earth's centre? | Chimborazo | Cotopaxi | Aconcagua | Mount Everest
-2 econ | Which currency has Ecuador used since 2000? | US dollar | Sucre | Euro | Peruvian sol
-3 nature | Which giant reptile, found only in the Galápagos, can live well over 100 years? | Galápagos tortoise | Komodo dragon | Leatherback turtle | Saltwater crocodile
-3 land | Which Andean town north of Quito is famous for its huge indigenous textile market? | Otavalo | Baños | Cuenca | Riobamba
-4 people | Which Ecuadorian painter created the "Capilla del Hombre" (Chapel of Man) in Quito? | Oswaldo Guayasamín | Fernando Botero | Diego Rivera | Eduardo Kingman
-4 nature | Which near-perfectly conical, glacier-capped volcano rises south of Quito? | Cotopaxi | Chimborazo | Tungurahua | Sangay
+1 nature | Which Ecuadorian islands inspired Charles Darwin's theory of evolution? | Galápagos Islands | Easter Island | Falkland Islands | Canary Islands | The Galápagos are about 1,000 km off Ecuador's coast.
+1 geo | Ecuador is named after which line? | Equator | Tropic of Cancer | Prime Meridian | Tropic of Capricorn | The equator passes just north of Quito.
+1 econ | Ecuador is the world's largest exporter of which fruit? | Bananas | Apples | Mangoes | Grapes | Ecuador ships bananas all over the world.
+2 geo | What is the capital of Ecuador, one of the highest capitals in the world? | Quito | Guayaquil | Cuenca | Lima | Quito sits at about 2,850 metres.
+2 geo | The summit of which Ecuadorian volcano is the farthest point from Earth's centre? | Chimborazo | Cotopaxi | Aconcagua | Mount Everest | Chimborazo's summit is about 2 km farther from Earth's centre than Everest's.
+2 econ | Which currency has Ecuador used since 2000? | US dollar | Sucre | Euro | Peruvian sol | Ecuador adopted the dollar after a financial crisis.
+3 nature | Which giant reptile, found only in the Galápagos, can live well over 100 years? | Galápagos tortoise | Komodo dragon | Leatherback turtle | Saltwater crocodile | Galápagos tortoises can weigh over 400 kg.
+3 land | Which Andean town north of Quito is famous for its huge indigenous textile market? | Otavalo | Baños | Cuenca | Riobamba | The Otavalo market has been held for centuries.
+4 people | Which Ecuadorian painter created the "Capilla del Hombre" (Chapel of Man) in Quito? | Oswaldo Guayasamín | Fernando Botero | Diego Rivera | Eduardo Kingman | Guayasamín's paintings focus on human suffering and dignity.
+4 nature | Which near-perfectly conical, glacier-capped volcano rises south of Quito? | Cotopaxi | Chimborazo | Tungurahua | Sangay | Cotopaxi is one of the highest active volcanoes in the world.
 
 ## 68 Bolivia
-1 nature | Which salt flat in Bolivia is the largest in the world? | Salar de Uyuni | Bonneville Salt Flats | Etosha Pan | Makgadikgadi Pan
-1 geo | Bolivia shares which high-altitude lake with Peru? | Lake Titicaca | Lake Atitlán | Lake Nicaragua | Lake Malawi
-1 geo | Bolivia is one of two landlocked countries in South America. What is the other? | Paraguay | Uruguay | Ecuador | Suriname
-2 geo | Which Bolivian city is the seat of government and the world's highest de facto capital? | La Paz | Sucre | Santa Cruz | Cochabamba
-2 econ | Which Bolivian city's "Rich Mountain" supplied vast amounts of silver to the Spanish Empire? | Potosí | Oruro | Tarija | Cochabamba
-2 hist | Bolivia lost its Pacific coastline to which country in the War of the Pacific? | Chile | Peru | Argentina | Brazil
-3 geo | Which city is Bolivia's constitutional capital? | Sucre | La Paz | Potosí | Oruro
-3 land | Which pre-Inca city near Lake Titicaca is famous for its monolithic Gate of the Sun? | Tiwanaku | Machu Picchu | Chan Chan | Caral
-4 land | What is La Paz's cable-car system, the world's largest urban cable-car network, called? | Mi Teleférico | MetroCable | TransMilenio | Mukumbarí
-4 pol | What is the name of the chequered rainbow flag that is a national symbol of Bolivia? | Wiphala | Aguayo | Chakana | Unku
+1 nature | Which salt flat in Bolivia is the largest in the world? | Salar de Uyuni | Bonneville Salt Flats | Etosha Pan | Makgadikgadi Pan | The salt flat is about 10,500 km².
+1 geo | Bolivia shares which high-altitude lake with Peru? | Lake Titicaca | Lake Atitlán | Lake Nicaragua | Lake Malawi | Lake Titicaca is South America's largest lake by volume.
+1 geo | Bolivia is one of two landlocked countries in South America. What is the other? | Paraguay | Uruguay | Ecuador | Suriname | Bolivia lost its coastline in the 1880s.
+2 geo | Which Bolivian city is the seat of government and the world's highest de facto capital? | La Paz | Sucre | Santa Cruz | Cochabamba | La Paz sits at about 3,640 metres.
+2 econ | Which Bolivian city's "Rich Mountain" supplied vast amounts of silver to the Spanish Empire? | Potosí | Oruro | Tarija | Cochabamba | Potosí was once one of the largest cities in the world.
+2 hist | Bolivia lost its Pacific coastline to which country in the War of the Pacific? | Chile | Peru | Argentina | Brazil | Bolivia still has a navy, which trains on Lake Titicaca.
+3 geo | Which city is Bolivia's constitutional capital? | Sucre | La Paz | Potosí | Oruro | Sucre is named after independence hero Antonio José de Sucre.
+3 land | Which pre-Inca city near Lake Titicaca is famous for its monolithic Gate of the Sun? | Tiwanaku | Machu Picchu | Chan Chan | Caral | Tiwanaku was a major city between about 500 and 1000 AD.
+4 land | What is La Paz's cable-car system, the world's largest urban cable-car network, called? | Mi Teleférico | MetroCable | TransMilenio | Mukumbarí | Mi Teleférico opened in 2014.
+4 pol | What is the name of the chequered rainbow flag that is a national symbol of Bolivia? | Wiphala | Aguayo | Chakana | Unku | The Wiphala has 49 squares in seven colours.
 
 ## 600 Paraguay
-1 lang | Which indigenous language is co-official in Paraguay and spoken by most of the population? | Guaraní | Quechua | Aymara | Mapudungun
-1 geo | Paraguay is landlocked between Brazil, Argentina and which other country? | Bolivia | Chile | Peru | Uruguay
-1 geo | What is the capital of Paraguay? | Asunción | Ciudad del Este | Montevideo | La Paz
-2 econ | Which huge hydroelectric dam does Paraguay share with Brazil? | Itaipu | Three Gorges | Guri | Hoover Dam
-2 pol | What is unusual about Paraguay's national flag? | Its two sides are different | It is not rectangular | It has no colours | It shows a map
-2 geo | What is the hot, dry scrubland region covering western Paraguay called? | Gran Chaco | Pampas | Llanos | Pantanal
-3 hist | Which 1864–70 war against Brazil, Argentina and Uruguay killed a huge share of Paraguay's population? | War of the Triple Alliance | Chaco War | War of the Pacific | Cisplatine War
-3 land | Which ruined 18th-century Jesuit mission in southern Paraguay is a UNESCO site? | La Santísima Trinidad de Paraná | San Ignacio Miní | Chiquitos | São Miguel das Missões
-4 hist | Which 1932–35 war did Paraguay fight against Bolivia? | Chaco War | War of the Pacific | Acre War | Football War
-4 people | Which dictator ruled Paraguay from 1954 until 1989? | Alfredo Stroessner | Augusto Pinochet | José Gaspar Rodríguez de Francia | Francisco Solano López
+1 lang | Which indigenous language is co-official in Paraguay and spoken by most of the population? | Guaraní | Quechua | Aymara | Mapudungun | Most Paraguayans speak both Spanish and Guaraní.
+1 geo | Paraguay is landlocked between Brazil, Argentina and which other country? | Bolivia | Chile | Peru | Uruguay | Paraguay is called the "heart of South America".
+1 geo | What is the capital of Paraguay? | Asunción | Ciudad del Este | Montevideo | La Paz | Asunción is one of the oldest cities in South America.
+2 econ | Which huge hydroelectric dam does Paraguay share with Brazil? | Itaipu | Three Gorges | Guri | Hoover Dam | Itaipu is one of the largest hydroelectric dams in the world.
+2 pol | What is unusual about Paraguay's national flag? | Its two sides are different | It is not rectangular | It has no colours | It shows a map | The front shows the national coat of arms and the back the treasury seal.
+2 geo | What is the hot, dry scrubland region covering western Paraguay called? | Gran Chaco | Pampas | Llanos | Pantanal | The Chaco is very hot, flat and sparsely populated.
+3 hist | Which 1864–70 war against Brazil, Argentina and Uruguay killed a huge share of Paraguay's population? | War of the Triple Alliance | Chaco War | War of the Pacific | Cisplatine War | Some estimates say Paraguay lost more than half of its population.
+3 land | Which ruined 18th-century Jesuit mission in southern Paraguay is a UNESCO site? | La Santísima Trinidad de Paraná | San Ignacio Miní | Chiquitos | São Miguel das Missões | The Jesuits built missions for the Guaraní people.
+4 hist | Which 1932–35 war did Paraguay fight against Bolivia? | Chaco War | War of the Pacific | Acre War | Football War | The Chaco War was over a region thought to hold oil.
+4 people | Which dictator ruled Paraguay from 1954 until 1989? | Alfredo Stroessner | Augusto Pinochet | José Gaspar Rodríguez de Francia | Francisco Solano López | Stroessner ruled for 35 years.
 
 ## 858 Uruguay
-1 sport | Uruguay hosted and won the first FIFA World Cup in which year? | 1930 | 1950 | 1934 | 1920
-1 geo | What is the capital of Uruguay? | Montevideo | Buenos Aires | Punta del Este | Asunción
-1 food | Which barbecue tradition of grilled meats is central to Uruguayan social life? | Asado | Sushi | Kebab | Curry
-2 pol | In 2013 Uruguay became the first country to fully legalise which drug? | Cannabis | Coca leaf | Psilocybin | Kava
-2 geo | Which wide estuary separates Uruguay from Argentina? | Río de la Plata | Amazon | Orinoco | Magdalena
-2 people | Which Uruguayan president was dubbed "the world's poorest president"? | José Mujica | Tabaré Vázquez | Luis Lacalle Pou | Jorge Batlle
-3 sport | What is Uruguay's shock 1950 World Cup win over Brazil in Rio called? | Maracanazo | Mineirazo | Miracle of Bern | Centenario
-3 land | Which glitzy beach resort is Uruguay's top holiday destination? | Punta del Este | Copacabana | Viña del Mar | Mar del Plata
-4 land | Which UNESCO-listed colonial town faces Buenos Aires across the river? | Colonia del Sacramento | Salto | Paysandú | Carmelo
-4 econ | Roughly what share of Uruguay's electricity comes from renewable sources in a typical year? | Over 90% | About 25% | About 50% | Under 10%
+1 sport | Uruguay hosted and won the first FIFA World Cup in which year? | 1930 | 1950 | 1934 | 1920 | Uruguay beat Argentina 4–2 in the final.
+1 geo | What is the capital of Uruguay? | Montevideo | Buenos Aires | Punta del Este | Asunción | Montevideo is home to about half of Uruguay's people.
+1 food | Which barbecue tradition of grilled meats is central to Uruguayan social life? | Asado | Sushi | Kebab | Curry | Uruguayans eat some of the most beef per person in the world.
+2 pol | In 2013 Uruguay became the first country to fully legalise which drug? | Cannabis | Coca leaf | Psilocybin | Kava | The state controls the production and sale.
+2 geo | Which wide estuary separates Uruguay from Argentina? | Río de la Plata | Amazon | Orinoco | Magdalena | The Río de la Plata is one of the widest estuaries in the world.
+2 people | Which Uruguayan president was dubbed "the world's poorest president"? | José Mujica | Tabaré Vázquez | Luis Lacalle Pou | Jorge Batlle | Mujica gave most of his salary to charity and drove an old Volkswagen Beetle.
+3 sport | What is Uruguay's shock 1950 World Cup win over Brazil in Rio called? | Maracanazo | Mineirazo | Miracle of Bern | Centenario | The match was played in front of about 200,000 fans.
+3 land | Which glitzy beach resort is Uruguay's top holiday destination? | Punta del Este | Copacabana | Viña del Mar | Mar del Plata | Punta del Este is known for its giant hand sculpture on the beach.
+4 land | Which UNESCO-listed colonial town faces Buenos Aires across the river? | Colonia del Sacramento | Salto | Paysandú | Carmelo | Colonia was founded by the Portuguese in 1680.
+4 econ | Roughly what share of Uruguay's electricity comes from renewable sources in a typical year? | Over 90% | About 25% | About 50% | Under 10% | Wind, hydro, solar and biomass provide most of Uruguay's power.
 
 ## 328 Guyana
-1 lang | Guyana is the only South American country whose official language is what? | English | Dutch | French | Portuguese
-1 nature | Which Guyanese waterfall is one of the world's most powerful single-drop falls? | Kaieteur Falls | Angel Falls | Iguazu Falls | Victoria Falls
-1 geo | What is the capital of Guyana? | Georgetown | Paramaribo | Cayenne | Port of Spain
-2 hist | Which country ruled Guyana as a colony until 1966? | United Kingdom | Netherlands | France | Spain
-2 econ | Since 2019, Guyana's economy has boomed thanks to huge offshore discoveries of what? | Oil | Gold | Diamonds | Lithium
-2 food | Which brown cane sugar is named after a Guyanese river and region? | Demerara | Muscovado | Turbinado | Jaggery
-3 hist | What was the name of the Peoples Temple settlement where over 900 people died in 1978? | Jonestown | Waco | Heaven's Gate | Kent State
-3 nature | Which giant water lily, with leaves up to 3 m wide, is Guyana's national flower? | Victoria amazonica | Sacred lotus | Rafflesia | Titan arum
-4 lang | What does "Guyana" mean in an indigenous language? | Land of many waters | Land of gold | Land of forests | Land of the sun
-4 nature | Which savanna region in southwestern Guyana is famous for giant anteaters and cattle ranches? | Rupununi | Gran Sabana | Llanos | Pantanal
+1 lang | Guyana is the only South American country whose official language is what? | English | Dutch | French | Portuguese | Guyana is part of the English-speaking Caribbean community.
+1 nature | Which Guyanese waterfall is one of the world's most powerful single-drop falls? | Kaieteur Falls | Angel Falls | Iguazu Falls | Victoria Falls | Kaieteur Falls drops about 226 metres.
+1 geo | What is the capital of Guyana? | Georgetown | Paramaribo | Cayenne | Port of Spain | Georgetown is below sea level and protected by a sea wall.
+2 hist | Which country ruled Guyana as a colony until 1966? | United Kingdom | Netherlands | France | Spain | Guyana was British Guiana before independence.
+2 econ | Since 2019, Guyana's economy has boomed thanks to huge offshore discoveries of what? | Oil | Gold | Diamonds | Lithium | Guyana's economy has grown faster than almost any other country's since 2019.
+2 food | Which brown cane sugar is named after a Guyanese river and region? | Demerara | Muscovado | Turbinado | Jaggery | Demerara sugar has large golden crystals.
+3 hist | What was the name of the Peoples Temple settlement where over 900 people died in 1978? | Jonestown | Waco | Heaven's Gate | Kent State | The settlement was named after cult leader Jim Jones.
+3 nature | Which giant water lily, with leaves up to 3 m wide, is Guyana's national flower? | Victoria amazonica | Sacred lotus | Rafflesia | Titan arum | Its leaves can support the weight of a small child.
+4 lang | What does "Guyana" mean in an indigenous language? | Land of many waters | Land of gold | Land of forests | Land of the sun | The country has many rivers and waterfalls.
+4 nature | Which savanna region in southwestern Guyana is famous for giant anteaters and cattle ranches? | Rupununi | Gran Sabana | Llanos | Pantanal | Rupununi is home to giant river otters and black caimans too.
 
 ## 740 Suriname
-1 lang | What is Suriname's official language? | Dutch | English | Spanish | Portuguese
-1 nature | Roughly what share of Suriname is covered by forest? | Over 90% | About 50% | About 25% | About 10%
-1 geo | What is the capital of Suriname? | Paramaribo | Georgetown | Cayenne | Caracas
-2 hist | In 1667 the Dutch kept Suriname while England kept which other colony? | New Amsterdam (New York) | Jamaica | Barbados | Curaçao
-2 geo | Suriname is the smallest sovereign country in which continent? | South America | Africa | Europe | Asia
-2 lang | What is the English-based creole spoken as a lingua franca in Suriname? | Sranan Tongo | Papiamento | Kriol | Krio
-3 cult | Suriname has large communities descended from contract labourers brought from which two places? | India and Java | Japan and Korea | Ireland and Scotland | Lebanon and Syria
-3 land | Paramaribo's UNESCO-listed historic centre is famous for colonial buildings made mostly of what? | Wood | Marble | Coral stone | Mud brick
-4 econ | Which aluminium ore was historically Suriname's most important export? | Bauxite | Copper | Tin | Coal
-4 nature | Which vast protected area covers about 12% of Suriname's land? | Central Suriname Nature Reserve | Manú National Park | Yasuní National Park | Iwokrama Forest
+1 lang | What is Suriname's official language? | Dutch | English | Spanish | Portuguese | Suriname was a Dutch colony until 1975.
+1 nature | Roughly what share of Suriname is covered by forest? | Over 90% | About 50% | About 25% | About 10% | Suriname is one of the most forested countries on Earth.
+1 geo | What is the capital of Suriname? | Paramaribo | Georgetown | Cayenne | Caracas | Paramaribo's cathedral is one of the largest wooden buildings in the Americas.
+2 hist | In 1667 the Dutch kept Suriname while England kept which other colony? | New Amsterdam (New York) | Jamaica | Barbados | Curaçao | The swap was agreed in the Treaty of Breda.
+2 geo | Suriname is the smallest sovereign country in which continent? | South America | Africa | Europe | Asia | Suriname has about 600,000 people.
+2 lang | What is the English-based creole spoken as a lingua franca in Suriname? | Sranan Tongo | Papiamento | Kriol | Krio | Sranan Tongo means "Suriname tongue".
+3 cult | Suriname has large communities descended from contract labourers brought from which two places? | India and Java | Japan and Korea | Ireland and Scotland | Lebanon and Syria | Many Surinamese speak Hindi, Javanese and Sranan Tongo.
+3 land | Paramaribo's UNESCO-listed historic centre is famous for colonial buildings made mostly of what? | Wood | Marble | Coral stone | Mud brick | Paramaribo's wooden buildings mix Dutch and local styles.
+4 econ | Which aluminium ore was historically Suriname's most important export? | Bauxite | Copper | Tin | Coal | Bauxite is used to make aluminium.
+4 nature | Which vast protected area covers about 12% of Suriname's land? | Central Suriname Nature Reserve | Manú National Park | Yasuní National Park | Iwokrama Forest | The reserve is a UNESCO World Heritage Site.
