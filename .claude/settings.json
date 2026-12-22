@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./data/questions.json)",
+      "Read(./data/world.json)",
+      "Read(./js/vendor/**)"
+    ]
+  }
+}
